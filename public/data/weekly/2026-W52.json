@@ -1,15 +1,16 @@
 {
  "complete": true,
  "counts": {
-  "agent": 13,
+  "agent": 15,
   "company": 11,
   "eval": 8,
   "model": 2,
   "paper": 86,
+  "release": 13,
   "voice": 3
  },
  "end": "2026-12-27",
- "generated_at": "2026-12-28T04:50:00Z",
+ "generated_at": "2026-12-28T05:15:52Z",
  "highlights": {
   "agents": [
    {
@@ -40,22 +41,22 @@
     "what": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get."
    },
    {
-    "class": "Important update",
-    "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-    "id": "99f446d029ba78",
-    "org": "Amazon",
-    "published": "2026-12-24T01:38:04Z",
-    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-    "what": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+    "class": "Major release",
+    "headline": "openai-agents-python v0.29.0 released",
+    "id": "6136d8e5eb5182",
+    "org": "OpenAI",
+    "published": "2026-12-21T21:11:58Z",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+    "what": "[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) Features add an optional A2A Agent executor ([6670](https://github.com/openai/openai-agents-python/issues/6670)) ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15)) add camera-assisted clothing stock checks to the GPT-Live example ([c671013](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8)) add cooperative cancellation for non-streaming Runner tasks ([6778](https://github.com/openai/openai-agents-python/issues/6778))…"
    },
    {
-    "class": "Important update",
-    "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "id": "c74e3303a4ae4f",
-    "org": "Hugging Face",
-    "published": "2026-12-21T17:08:49Z",
-    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "what": ""
+    "class": "Major release",
+    "headline": "langfuse v4.103.0 released",
+    "id": "5f365b96d4b193",
+    "org": "Langfuse",
+    "published": "2026-12-22T14:15:22Z",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0",
+    "what": "What's Changed feat(blob-export): export organization audit logs to blob storage by @tomas-karnagel in https://github.com/langfuse/langfuse/pull/22565 feat(evals): add session starter, contract and completions to code evaluators by @marliessophie in https://github.com/langfuse/langfuse/pull/22709 feat(in-app-agent): make the docs MCP server URL configurable by @tobi12345 in https://github.com/langfuse/langfuse/pull/22808 feat(blob-export): add the org audit log export UI and public API by @tomas-karnagel in https://github.com/langfuse/langfuse/pull/22586 fix(ai-gateway): match plain words in MCP access policies on tool names only by @wochinge in…"
    }
   ],
   "companies": [
@@ -268,38 +269,50 @@
   ]
  },
  "id": "2026-W52",
- "previous_total": 71,
+ "previous_total": 92,
  "start": "2026-12-21",
  "topics": [
   {
-   "count": 77,
+   "count": 84,
    "id": "agents",
    "label": "AI agents",
-   "previous": 24
+   "previous": 36
   },
   {
-   "count": 41,
+   "count": 46,
    "id": "evaluation",
    "label": "Evaluation",
-   "previous": 8
+   "previous": 11
   },
   {
    "count": 36,
    "id": "benchmarks",
    "label": "Benchmark design",
-   "previous": 2
+   "previous": 3
+  },
+  {
+   "count": 20,
+   "id": "models",
+   "label": "Model releases",
+   "previous": 15
   },
   {
    "count": 19,
    "id": "planning",
    "label": "Planning and reasoning",
-   "previous": 3
+   "previous": 4
   },
   {
-   "count": 19,
-   "id": "models",
-   "label": "Model releases",
-   "previous": 12
+   "count": 15,
+   "id": "safety",
+   "label": "Safety and red teaming",
+   "previous": 6
+  },
+  {
+   "count": 15,
+   "id": "coding-agents",
+   "label": "Coding agents",
+   "previous": 14
   },
   {
    "count": 15,
@@ -308,29 +321,17 @@
    "previous": 1
   },
   {
-   "count": 14,
-   "id": "safety",
-   "label": "Safety and red teaming",
-   "previous": 3
-  },
-  {
-   "count": 14,
-   "id": "coding-agents",
-   "label": "Coding agents",
-   "previous": 12
-  },
-  {
-   "count": 12,
+   "count": 13,
    "id": "voice",
    "label": "Voice agents and speech",
-   "previous": 5
+   "previous": 6
   },
   {
    "count": 10,
    "id": "tool-calling",
    "label": "Tool calling",
-   "previous": 2
+   "previous": 4
   }
  ],
- "total": 123
+ "total": 138
 }

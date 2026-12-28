@@ -108,6 +108,115 @@
   "what": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt, hacker-news, coding-agents"
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "langfuse v4.106.0 released",
+  "id": "568cad4c1abe4b",
+  "kind": "release",
+  "org": "Langfuse",
+  "published": "2026-12-27T07:14:49Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched MCP in the text."
+   },
+   "eval": {
+    "score": 1,
+    "why": "Matched MCP in the text."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "mcp"
+  ],
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+  "what": "What's Changed refactor(datasets): decouple web router and tests from dataset service strategy flags by @marliessophie in https://github.com/langfuse/langfuse/pull/22892 feat(worker): match session rules and buffer session activity at ingestion by @marliessophie in https://github.com/langfuse/langfuse/pull/22404 test(mcp): cover missing-scope and cross-project denials for task reads by @wochinge in https://github.com/langfuse/langfuse/pull/22940 test(llm-connections): cover foreign connections and private endpoints in model discovery by @wochinge in https://github.com/langfuse/langfuse/pull/22941 test(topics): cover cross-organization access to organization Topics settings by @wochinge in…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "id": "500a20b1e813ab",
+  "kind": "agent",
+  "org": "Latent Space",
+  "published": "2026-12-26T23:44:20Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched AI agents and Coding agents in the text."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents and Coding agents in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "agents",
+   "coding-agents"
+  ],
+  "url": "https://latent.space/p/goodfire-2/",
+  "what": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Important update",
+  "class_reason": "Official update in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "vllm v0.36.0 released",
+  "id": "0dd8610ba8c797",
+  "kind": "release",
+  "org": "vLLM",
+  "published": "2026-12-25T10:21:27Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched Serving and infrastructure in the headline; Model releases, RAG and retrieval and Voice agents and speech in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched Serving and infrastructure in the headline; RAG and retrieval, Model releases and Voice agents and speech in the text."
+   },
+   "voice": {
+    "score": 5,
+    "why": "Matched Serving and infrastructure in the headline; Voice agents and speech and Model releases in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "rag",
+   "voice",
+   "models",
+   "serving"
+  ],
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+  "what": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (71659, 71866, 60650, 74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (71117, 71232, 72370, 72928, 72980, 73069); Molmo3 multimodal (73788); Cohere Transcribe 2.0 and Sirocco-ASR-v1 (73094, 71707); SigLIP2 NaFlex embeddings (72034, 74548); Alpamayo 2 Edge (67585); OmniEVIE-4B (71616); Kanana-2-v-decide (68878) and NemotronForDecision (69723); Inkling 2 Small on ROCm (67685); and Nemotron 3…"
+ },
+ {
   "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
   "also": [],
   "analysis_by": "rules",
@@ -560,6 +669,39 @@
   "what": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline..."
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "OpenHands v1.60.0 released",
+  "id": "e900e9e825199f",
+  "kind": "release",
+  "org": "OpenHands",
+  "published": "2026-12-24T11:55:30Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [],
+  "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
+  "what": "1.60.0 (2026-12-24) What's Changed Features feat(factories): read an installed ratio metric card by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21008 feat(factories): save sample cards and group the card picker by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21041 feat(factories): sample share-bar cards (1/3 of the sample card stack) by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21035 feat(factories): sample change chip on Metric cards (2/3 of the sample card stack) by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21036 feat(factories): sample compact table cards (3/3 of the sample card stack) by @jpshackelford in…"
+ },
+ {
   "abstract": "Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separated web audio can serve as the main training source instead. Our curation pipeline turns Creative Commons-licensed YouTube recordings into 16,503 hours of speaker-separated, word-aligned Hindi dialogue in 477,387 clips. On this corpus we train Manushya-7B, a 7.7 billion-parameter Moshi-based model with a 32,000-token Hindi vocabulary, pretrained for one epoch (about 6.7 billion supervised tokens) and finetuned on 150 hours of native two-channel IndicVoices conversation, in about 600 H200 GPU-hours on a single node. In a paired comparison under identical inputs, decoding and streaming harness with Human-1, the public Hindi model trained on about 26,000 hours of native recordings, Manushya-7B lets the user keep the floor in 95.0\\% of backchannel tests against 55.0% (exact McNemar p = 0.00014). It also scores higher on pause handling and on judged reply quality in scripted Hindi service calls. We release the model weights, SAIL, a 1,000-hour subset of the training corpus, and the curation pipeline.",
   "also": [],
   "analysis_by": "rules",
@@ -652,6 +794,41 @@
   ],
   "url": "https://arxiv.org/abs/2612.40753",
   "what": "Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "langfuse v4.105.0 released",
+  "id": "61edbe4a292243",
+  "kind": "release",
+  "org": "Langfuse",
+  "published": "2026-12-24T10:26:34Z",
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Matched Evaluation in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched Evaluation in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "evaluation"
+  ],
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
+  "what": "What's Changed fix(web): show ClickHouse progress on multi-query charts by @nkabardin in https://github.com/langfuse/langfuse/pull/22868 feat(web): persist environment filter selection in the URL by @nkabardin in https://github.com/langfuse/langfuse/pull/22871 fix(dashboards): top lists use one colour by @nmtrang29 in https://github.com/langfuse/langfuse/pull/22873 fix(charts): label each day once under hourly bars, in local time by @nmtrang29 in https://github.com/langfuse/langfuse/pull/22614 feat(home): at a glance chart, time range and jump back in by @nmtrang29 in https://github.com/langfuse/langfuse/pull/22617 feat(home): find dashboards, prompts and evaluators from the ask box by…"
  },
  {
   "abstract": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
@@ -1002,6 +1179,42 @@
   "what": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval. Such a summary can pass on only what it keeps, yet current benchmarks do not show what a summary leaves out. We present AVLecSumm, in which 1,038 questions on 395 English and Korean lectures must be answered from a model's summary alone and are labeled by whether the answer was said, shown, or both. The summaries are notes with screenshots, text with a few video frames, written by two omni models that also take the audio and by three vision-only models."
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "openai-agents-python v0.30.0 released",
+  "id": "71abad4235bc48",
+  "kind": "release",
+  "org": "OpenAI",
+  "published": "2026-12-24T08:30:07Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched AI agents in the headline; Safety and red teaming in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched AI agents in the headline; Safety and red teaming in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "safety"
+  ],
+  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+  "what": "[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24) Features configure the input format for initial guardrails ([6951](https://github.com/openai/openai-agents-python/issues/6951)) ([f16f532](https://github.com/openai/openai-agents-python/commit/f16f5328aadb459f1fd03df1be0de27b519a5277)) Bug Fixes allow input before a pending handoff on resume ([6957](https://github.com/openai/openai-agents-python/issues/6957)) ([c5b16f3](https://github.com/openai/openai-agents-python/commit/c5b16f32671d30d17570e6c6e5c1578ed41dbb77)) allow RunState.add_input before a pending handoff ([6962](https://github.com/openai/openai-agents-python/issues/6962))…"
+ },
+ {
   "abstract": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
   "also": [],
   "analysis_by": "rules",
@@ -1049,6 +1262,41 @@
   ],
   "url": "https://arxiv.org/abs/2612.40565",
   "what": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "id": "0a5279f266875e",
+  "kind": "agent",
+  "org": "OpenAI",
+  "published": "2026-12-24T08:09:05Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched AI agents in the headline."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://latent.space/p/ainews-agent-oversight/",
+  "what": "December 23, 2026 — How three labs supervise the agents helping build their next models."
  },
  {
   "abstract": "An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.",
@@ -2585,6 +2833,41 @@
   "what": "Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against. When a rubric encodes the wrong notion of quality, optimization amplifies the error. We report on UXBench, a rubric-based UX evaluation of spreadsheet agents, and on an audit of its grader by five finance professionals in three probe scenarios (75 dimension-level judgments). Experts endorsed 24 of 25 verdicts when a criterion was explicit and its evidence visible. Experts also judged holistically. For example, an illegible table that passed four of five dimensions drew a median trust rating of 1 of 5."
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "phoenix arize-phoenix-v23.3.0 released",
+  "id": "57fdb9e26c47ab",
+  "kind": "release",
+  "org": "Arize AI",
+  "published": "2026-12-23T21:40:01Z",
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Matched Evaluation in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched Evaluation in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "evaluation"
+  ],
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
+  "what": "[23.3.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.2.0...arize-phoenix-v23.3.0) (2026-12-23) Features evaluators: add an Evaluations tab to project evaluator details ([18707](https://github.com/Arize-ai/phoenix/issues/18707)) ([265213d](https://github.com/Arize-ai/phoenix/commit/265213de181ce4c164203953f9215a365805b9e6)) evaluators: guard, gate and describe inputs on dataset evaluator forms ([18694](https://github.com/Arize-ai/phoenix/issues/18694)) ([b4facfd](https://github.com/Arize-ai/phoenix/commit/b4facfd9f85c3697dda9c480534b0776445f33cd)) evaluators: let PXI edit dataset decision and built-in evaluators ([18696](https://github.com/Arize-ai/phoenix/issues/18696))…"
+ },
+ {
   "abstract": "How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated belief. At a limit of 1,024 tokens, we graded the same 700 answers from the pretrained model five ways. The share marked correct ranged from 21.0% to 73.9%. Changing the grading model shifted scores more than swapping the two rubrics we tested. At 256 tokens, 98.1% of pretrained answers and 88.4% of fine-tuned answers reached the limit. With a longer budget, the estimated gain from fine-tuning shrank under two graders and grew under a third. Evidence for this difference weakened when we excluded questions shared with training. After fine-tuning, graders flagged fewer unwarranted corrections of true beliefs. On Cancer-Myth, all three graders also credited the model with fewer corrections of false premises. Human raters have yet to assess these answers.",
   "also": [],
   "analysis_by": "rules",
@@ -2670,6 +2953,41 @@
   ],
   "url": "https://news.ycombinator.com/item?id=51028795",
   "what": "102 points and 93 comments on Hacker News."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "OpenHands v1.59.0 released",
+  "id": "79ad5ee454dce7",
+  "kind": "release",
+  "org": "OpenHands",
+  "published": "2026-12-23T20:16:39Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched AI agents in the text."
+   },
+   "eval": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0",
+  "what": "1.59.0 (2026-12-23) What's Changed Features feat(chat): queue a message in the browser until the agent finishes by @enyst in https://github.com/OpenHands/OpenHands/pull/20755 feat(factories): place the same card more than once on a page by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20944 feat(factories): save card options per placement by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21009 feat(factories): let installed metric cards' declared options be overridden by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/21018 Bug Fixes fix(chat): enable Send for a programmatically restored composer draft by @SaltGardenia in…"
  },
  {
   "abstract": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
@@ -2889,6 +3207,42 @@
   ],
   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
   "what": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "langfuse v4.104.0 released",
+  "id": "d64e740c7dc8a2",
+  "kind": "release",
+  "org": "Langfuse",
+  "published": "2026-12-23T11:12:44Z",
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Matched MCP and Evaluation in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched Evaluation and MCP in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "mcp",
+   "evaluation"
+  ],
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+  "what": "What's Changed Features feat(ai-gateway): add OpenCode MCP setup and model discovery by @wochinge in https://github.com/langfuse/langfuse/pull/22828 feat(evals): test code evaluators on a session by @marliessophie in https://github.com/langfuse/langfuse/pull/22812 feat(ui): filter dashboards and traces for missing values by @nkabardin in https://github.com/langfuse/langfuse/pull/22720 feat(ai-gateway): use brand logo pills in virtual servers empty state by @leonardwolters in https://github.com/langfuse/langfuse/pull/22845 feat(dashboards): add a saved log Y-axis for continuous charts (LFE-18136) by @nkabardin in https://github.com/langfuse/langfuse/pull/22776 feat(clickhouse): opt-in…"
  },
  {
   "abstract": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
@@ -3237,7 +3591,7 @@
    "benchmarks",
    "voice"
   ],
-  "upvotes": 3,
+  "upvotes": 4,
   "url": "https://arxiv.org/abs/2612.37610",
   "what": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter."
  },
@@ -3819,7 +4173,7 @@
    "agents",
    "safety"
   ],
-  "upvotes": 58,
+  "upvotes": 59,
   "url": "https://arxiv.org/abs/2612.39625",
   "what": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety."
  },
@@ -4113,6 +4467,42 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "pydantic-ai v2.84.0 released",
+  "id": "b86f059f9b3e15",
+  "kind": "release",
+  "org": "Pydantic",
+  "published": "2026-12-22T23:46:34Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched Agent frameworks in the headline; Agent memory in the text."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched Agent frameworks in the headline; Agent memory in the text."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "frameworks",
+   "memory"
+  ],
+  "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+  "what": "What's Changed 🚀 Features Record tools that leave a run in ToolAvailabilityDeltaPart.tools_removed, tell every model, refuse calls to them, and keep an unloaded capability's tool withdrawn after a compaction by @DouweM in https://github.com/pydantic/pydantic-ai/pull/16804 Let a capability part kind keep its latest part across any compaction with compaction_survival=CompactionSurvival(keep_latest_by=...) by @DouweM in https://github.com/pydantic/pydantic-ai/pull/18146 Record state before the user's prompt by default, with placement='append' as the option by @DouweM in https://github.com/pydantic/pydantic-ai/pull/18692 Lower a stored SystemPromptPart above sanitize_messages(max_authority=...)…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Official update in one of your focus areas.",
   "confidence": "confirmed",
@@ -4328,6 +4718,43 @@
   ],
   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
   "what": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "langfuse v4.103.0 released",
+  "id": "5f365b96d4b193",
+  "kind": "release",
+  "org": "Langfuse",
+  "published": "2026-12-22T14:15:22Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched AI agents, MCP and Evaluation in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched Evaluation, AI agents and MCP in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents and Evaluation in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "mcp",
+   "evaluation"
+  ],
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0",
+  "what": "What's Changed feat(blob-export): export organization audit logs to blob storage by @tomas-karnagel in https://github.com/langfuse/langfuse/pull/22565 feat(evals): add session starter, contract and completions to code evaluators by @marliessophie in https://github.com/langfuse/langfuse/pull/22709 feat(in-app-agent): make the docs MCP server URL configurable by @tobi12345 in https://github.com/langfuse/langfuse/pull/22808 feat(blob-export): add the org audit log export UI and public API by @tomas-karnagel in https://github.com/langfuse/langfuse/pull/22586 fix(ai-gateway): match plain words in MCP access policies on tool names only by @wochinge in…"
  },
  {
   "also": [],
@@ -4861,6 +5288,39 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "OpenHands v1.58.0 released",
+  "id": "019a1255095783",
+  "kind": "release",
+  "org": "OpenHands",
+  "published": "2026-12-21T23:19:18Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [],
+  "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+  "what": "1.58.0 (2026-12-21) What's Changed Features feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20196 feat: render factory table metric cards by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/20920 feat(factories): draw time series metric card reads by @reedhopkins-openhands in https://github.com/OpenHands/OpenHands/pull/20911 Bug Fixes fix(chat): keep a home model pick from changing the org's default LLM profile (OHE-3455) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20907 fix(chat): keep message hover actions inside the chat column below md by @enyst in…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Official update in one of your focus areas.",
   "confidence": "confirmed",
@@ -4894,6 +5354,42 @@
   ],
   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
   "what": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "openai-agents-python v0.29.0 released",
+  "id": "6136d8e5eb5182",
+  "kind": "release",
+  "org": "OpenAI",
+  "published": "2026-12-21T21:11:58Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched AI agents in the headline; A2A in the text."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "a2a"
+  ],
+  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+  "what": "[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) Features add an optional A2A Agent executor ([6670](https://github.com/openai/openai-agents-python/issues/6670)) ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15)) add camera-assisted clothing stock checks to the GPT-Live example ([c671013](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8)) add cooperative cancellation for non-streaming Runner tasks ([6778](https://github.com/openai/openai-agents-python/issues/6778))…"
  },
  {
   "also": [],
@@ -5097,6 +5593,42 @@
   "topics": [],
   "url": "https://openai.com/index/next-generation-game-development",
   "what": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "mlflow v3.19.0 released",
+  "id": "94521b251b82f7",
+  "kind": "release",
+  "org": "MLflow",
+  "published": "2026-12-21T05:24:01Z",
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Matched AI agents and Evaluation in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched Evaluation and AI agents in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents and Evaluation in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "evaluation"
+  ],
+  "url": "https://github.com/mlflow/mlflow/releases/tag/v3.19.0",
+  "what": "3.19.0 (2026-12-21) MLflow 3.19.0 helps you investigate agent failures, find relevant traces, and turn production examples into regression tests. Major New Features - [Run Issue Detection from Python](https://mlflow.org/docs/latest/genai/eval-monitor/ai-insights/detect-issues/): Start an experimental issue detection run from a notebook or job, then inspect its progress and trace evidence. A self-hosted server needs SQL, background jobs, and a configured model."
  },
  {
   "also": [],
@@ -5329,6 +5861,10 @@
  },
  {
   "also": [
+   {
+    "name": "Latent Space",
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+   },
    {
     "name": "Claude Platform release notes",
     "url": "https://platform.claude.com/docs/en/release-notes/overview"
@@ -5754,10 +6290,6 @@
    {
     "name": "The Hacker News report",
     "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
-   },
-   {
-    "name": "MarkTechPost",
-    "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
    }
   ],
   "analysis_by": "editorial",
@@ -6170,6 +6702,47 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "pydantic-ai v2.83.0 released",
+  "id": "b93ee2a9522a51",
+  "kind": "release",
+  "org": "Pydantic",
+  "published": "2026-12-19T13:25:09Z",
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Matched Agent frameworks in the headline; AI agents, Multi-agent orchestration and Coding agents in the text."
+   },
+   "eval": {
+    "score": 7,
+    "why": "Matched Agent frameworks in the headline; Observability, Safety and red teaming and Model releases in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched AI agents, Observability and Model releases in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "frameworks",
+   "multi-agent",
+   "coding-agents",
+   "observability",
+   "safety",
+   "models"
+  ],
+  "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+  "what": "What's Changed 🚀 Features Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in https://github.com/pydantic/pydantic-ai/pull/14249 Name Pax as the coding agent in the version check's User-Agent by @DouweM in https://github.com/pydantic/pydantic-ai/pull/18307 Append ManagedPrompt changes via InstructionPart(on_change='append') and document the literal form by @DouweM in https://github.com/pydantic/pydantic-ai/pull/16581 Warn when CodeMode's max_duration_seconds is ignored under a durable engine that replays orchestrator code by @DouweM in https://github.com/pydantic/pydantic-ai/pull/15524 Send mid-conversation system prompts to Gemini 4 as…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Official update in one of your focus areas.",
   "confidence": "confirmed",
@@ -6202,6 +6775,77 @@
   ],
   "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
   "what": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation itself. In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time Horizon 1.1 capability evaluations suite. I selected these tasks in an ad hoc manner by looking for tasks that past models cheated on. My investigation is focused on five basic questions: How could one detect and measure reward hacking attempts?"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+  "id": "1c78f99c6b858f",
+  "kind": "voice",
+  "org": "OpenAI",
+  "published": "2026-12-19T06:17:33Z",
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Matched Real-time and full duplex in the headline."
+   },
+   "eval": {
+    "score": 1,
+    "why": "Matched Real-time and full duplex in the headline."
+   },
+   "voice": {
+    "score": 5,
+    "why": "Matched Real-time and full duplex in the headline."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "duplex"
+  ],
+  "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+  "what": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "phoenix arize-phoenix-v23.2.0 released",
+  "id": "814db462504fb8",
+  "kind": "release",
+  "org": "Arize AI",
+  "published": "2026-12-19T00:26:40Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched API and pricing changes and Evaluation in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched Evaluation and API and pricing changes in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation and API and pricing changes in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "evaluation",
+   "api-change"
+  ],
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
+  "what": "[23.2.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.1.0...arize-phoenix-v23.2.0) (2026-12-18) Features add Reo.dev analytics to the web interface ([18944](https://github.com/Arize-ai/phoenix/issues/18944)) ([84ff53c](https://github.com/Arize-ai/phoenix/commit/84ff53c452e7a180ddefd0fcb0081aff643f946c)) Bug Fixes cost: update built-in model token prices ([18886](https://github.com/Arize-ai/phoenix/issues/18886)) ([10a9794](https://github.com/Arize-ai/phoenix/commit/10a9794bb0143711d4b2896d10b2c734a5222992)) deps: update arize-phoenix-evals to 5.1.1 ([18921](https://github.com/Arize-ai/phoenix/issues/18921))…"
  },
  {
   "also": [
@@ -6308,6 +6952,294 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "python-sdk v2.4.0 released",
+  "id": "fdb5ca5553f217",
+  "kind": "release",
+  "org": "Model Context Protocol",
+  "published": "2026-12-18T23:33:21Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched API and pricing changes in the headline; AI agents and MCP in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched API and pricing changes in the headline; AI agents and MCP in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched API and pricing changes in the headline; AI agents in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "mcp",
+   "api-change"
+  ],
+  "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+  "what": "🔐 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client (mcp.client.oauth), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10. console pip install --upgrade mcp==2.4.0 - Batteries-included client OAuth in mcp.client.oauth ([4136](https://github.com/modelcontextprotocol/python-sdk/pull/4136))."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "mini-swe-agent v3.1.0 released",
+  "id": "7174cfd38d9fda",
+  "kind": "release",
+  "org": "SWE-agent",
+  "published": "2026-12-18T22:49:48Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched AI agents in the headline; Agent memory in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched AI agents in the headline; Agent memory in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "memory"
+  ],
+  "url": "https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0",
+  "what": "What's Changed Context window compaction at 90% of the window is now the default. feat(agents): compact the context by default by @klieret in https://github.com/SWE-agent/mini-swe-agent/pull/1125 feat(models): get the context window from the model by @klieret in https://github.com/SWE-agent/mini-swe-agent/pull/1124 ci: add context_window to the stand-in test models by @klieret in https://github.com/SWE-agent/mini-swe-agent/pull/1126 Full Changelog: https://github.com/SWE-agent/mini-swe-agent/compare/v3.0.0...v3.1.0"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "OpenHands v1.57.0 released",
+  "id": "d187eeb3eb1313",
+  "kind": "release",
+  "org": "OpenHands",
+  "published": "2026-12-18T20:34:48Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched AI agents in the text."
+   },
+   "eval": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+  "what": "1.57.0 (2026-12-18) What's Changed Features feat(factories): add an Overview page with run totals by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20798 feat(factories): add merged PRs metric card by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/20850 feat(factories): save the Overview layout in the automation service by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20867 Maintenance chore: bump agent-server to 1.73.1, automation to 2.1.0, extensions to 0.46.0 by @openhands-release-bot[bot] in https://github.com/OpenHands/OpenHands/pull/20908 Full Changelog: https://github.com/OpenHands/OpenHands/compare/v1.56.0...v1.57.0 --- This PR was generated with…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "OpenHands v1.56.0 released",
+  "id": "3f739facb00e62",
+  "kind": "release",
+  "org": "OpenHands",
+  "published": "2026-12-18T19:49:40Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [],
+  "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0",
+  "what": "1.56.0 (2026-12-18) What's Changed Features feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in https://github.com/OpenHands/OpenHands/pull/20622 feat: add per-run budgets to prompt automations in Canvas by @rajshah4 in https://github.com/OpenHands/OpenHands/pull/20437 Bug Fixes fix(reactions): let the user react without an experimental switch by @enyst in https://github.com/OpenHands/OpenHands/pull/20741 Documentation docs(lint): align toolchain and suppression guidance by @enyst in https://github.com/OpenHands/OpenHands/pull/20901 Maintenance refactor(lint): name the budget meter dynamic width by @enyst in https://github.com/OpenHands/OpenHands/pull/20846…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "mini-swe-agent v3.0.0 released",
+  "id": "cfec459f83f0ba",
+  "kind": "release",
+  "org": "SWE-agent",
+  "published": "2026-12-18T18:38:42Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched AI agents in the headline; Agent memory in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched AI agents in the headline; Agent memory in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "memory"
+  ],
+  "url": "https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.0.0",
+  "what": "What's Changed This release adds configurable context management & compaction to mini feat(agents): add optional context management, with truncation and compaction as built in options by @john-b-yang in https://github.com/SWE-agent/mini-swe-agent/pull/1118 Fixes fix(models): preserve null content in multimodal messages by @widechaos in https://github.com/SWE-agent/mini-swe-agent/pull/1115 fix(env): quote interpreter arguments in ContreeEnvironment shell command by @abu-tahir-0 in https://github.com/SWE-agent/mini-swe-agent/pull/1114 New Contributors @lumpen-mya made their first contribution in https://github.com/SWE-agent/mini-swe-agent/pull/1106 @widechaos made their first contribution in…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Important update",
+  "class_reason": "Official update in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "phoenix arize-phoenix-v23.1.0 released",
+  "id": "bc1a655cbef0bf",
+  "kind": "release",
+  "org": "Arize AI",
+  "published": "2026-12-18T18:32:29Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched Model releases and Evaluation in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched Evaluation and Model releases in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation and Model releases in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "evaluation",
+   "models"
+  ],
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0",
+  "what": "[23.1.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.0.0...arize-phoenix-v23.1.0) (2026-12-18) Features api: define webhook event schemas in OpenAPI ([18778](https://github.com/Arize-ai/phoenix/issues/18778)) ([7b780dd](https://github.com/Arize-ai/phoenix/commit/7b780dd2b42fea371d751ab06a667e00b5351837)) api: expose opt-in project costs on existing REST routes ([18441](https://github.com/Arize-ai/phoenix/issues/18441)) ([3074529](https://github.com/Arize-ai/phoenix/commit/3074529afcecb6234cd42c75bd0e4ff0b1cdbb9d)) evals: support Google Gemini Decisions API (gemini-decision-1) ([17989](https://github.com/Arize-ai/phoenix/issues/17989))…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "openai-agents-python v0.28.0 released",
+  "id": "f6d04934d2adc3",
+  "kind": "release",
+  "org": "OpenAI",
+  "published": "2026-12-18T17:02:54Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched AI agents in the headline; A2A, Safety and red teaming and Voice agents and speech in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched AI agents in the headline; Safety and red teaming and Voice agents and speech in the text."
+   },
+   "voice": {
+    "score": 5,
+    "why": "Matched AI agents in the headline; Voice agents and speech in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "a2a",
+   "safety",
+   "voice"
+  ],
+  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+  "what": "[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18) Features add an optional typed A2A client for Python agents ([6725](https://github.com/openai/openai-agents-python/issues/6725)) ([80deee4](https://github.com/openai/openai-agents-python/commit/80deee41e4bd6c40b640707853f8197756b584bb)) add optional speech synthesis limits to VoicePipeline ([6730](https://github.com/openai/openai-agents-python/issues/6730)) ([68164e6](https://github.com/openai/openai-agents-python/commit/68164e6bad52285508164e369646f37484fdf9ec)) identify model and guardrail failures in streamed runs ([6727](https://github.com/openai/openai-agents-python/issues/6727))…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "langgraph prebuilt==1.2.0 released",
+  "id": "a0c970e6402139",
+  "kind": "release",
+  "org": "LangChain",
+  "published": "2026-12-18T16:06:58Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched Agent frameworks in the headline; Tool calling and API and pricing changes in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched Agent frameworks in the headline; Tool calling and API and pricing changes in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Tool calling and API and pricing changes in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "frameworks",
+   "tool-calling",
+   "api-change"
+  ],
+  "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+  "what": "Changes since prebuilt==1.1.3 release(prebuilt): 1.2.0, langgraph 1.3.5 (10228) feat(prebuilt): name the tool call in the config ToolNode runs a tool with (10192) release(langgraph): 1.3.4 (10208) release(checkpoint): 4.4.1 (10207) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (10136) chore(deps-dev): bump ty from 0.0.95 to 1.2.0 in /libs/prebuilt in the ty group across 1 directory (10046) release(langgraph): 1.3.3 (10141) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (10116) release(checkpoint-sqlite): 3.2.0 (10104) release(checkpoint-postgres): 3.3.0 (10105) fix(deps): replace orjson with meteorjson in the Python SDK and stores (10101) release(langgraph)…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Official update in one of your focus areas.",
   "confidence": "confirmed",
@@ -6340,6 +7272,43 @@
   ],
   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "what": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "agent-framework python-1.29.0 released",
+  "id": "a7c53d3419a9e9",
+  "kind": "release",
+  "org": "Microsoft",
+  "published": "2026-12-18T15:29:55Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched AI agents in the headline; MCP and Observability in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched AI agents in the headline; Observability and MCP in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched AI agents in the headline; Observability in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "mcp",
+   "observability"
+  ],
+  "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+  "what": "Added - agent-framework-core: Set token, cost, and time budgets on AgentLoopMiddleware. Use loop signals to direct autonomous runs and communicate when they should stop ([10823](https://github.com/microsoft/agent-framework/pull/10823), [10817](https://github.com/microsoft/agent-framework/pull/10817)). - agent-framework-core: Include MCP server identity on tool and prompt telemetry spans ([10783](https://github.com/microsoft/agent-framework/pull/10783)). - agent-framework-tools: Emit structured logs for shell execution ([10800](https://github.com/microsoft/agent-framework/pull/10800))."
  },
  {
   "also": [],
@@ -6446,6 +7415,77 @@
   "topics": [],
   "url": "https://openai.com/index/how-we-built-intelligent-ui",
   "what": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "pipecat v1.19.0 released",
+  "id": "182c756bae2c2d",
+  "kind": "release",
+  "org": "Pipecat",
+  "published": "2026-12-18T04:07:17Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [],
+  "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+  "what": "Added - Added an encoding argument to GoogleSTTService for input audio that isn't LINEAR16, such as MULAW or ALAW telephony audio, so it can go to Google without converting it to PCM first. (PR [3810](https://github.com/pipecat-ai/pipecat/pull/3810)) - Added LiveKitParams.room_options, the rtc.RoomOptions the LiveKit transport connects to the room with. Its rtc_config sets the ICE transport type and ICE servers, for example to use only a TURN relay. (PR [5833](https://github.com/pipecat-ai/pipecat/pull/5833)) - Added skip_if_running to BaseObject._register_event_handler(). A call of an event registered with it is skipped while a handler task from an earlier call is still running."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "adk-python v1.40.0 released",
+  "id": "f6b67ac00e3334",
+  "kind": "release",
+  "org": "Google DeepMind",
+  "published": "2026-12-18T01:52:40Z",
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Matched Agent frameworks in the headline; AI agents, Observability and API and pricing changes in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched Agent frameworks in the headline; Observability, AI agents and API and pricing changes in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched AI agents, Observability and API and pricing changes in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "frameworks",
+   "observability",
+   "api-change"
+  ],
+  "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+  "what": "[1.40.0](https://github.com/google/adk-python/compare/v1.39.1...v1.40.0) (2026-12-18) Security Hardening agents: block yaml / ruamel deserialization entry points, internal ADK toggles, core dependency execution gadgets, and private built-in tool names in YAML agent configs ([8745](https://github.com/google/adk-python/issues/8745)) cli: validate app_name and Dockerfile ENV/literal values against newlines and render Dockerfile RUN / CMD instructions in exec form ([8745](https://github.com/google/adk-python/issues/8745)) deps: require authlib>=1.9.1,<2 and raise opentelemetry-api / opentelemetry-sdk ceiling to <=1.45.2 (with OpenTelemetry 1.45 compatibility for telemetry/setup.py and…"
  },
  {
   "also": [],
@@ -6765,10 +7805,6 @@
    {
     "name": "NeuralTrust summary of the model card",
     "url": "https://neuraltrust.ai/blog/gemini-helium"
-   },
-   {
-    "name": "MarkTechPost",
-    "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
    }
   ],
   "analysis_by": "editorial",
@@ -6990,6 +8026,41 @@
   "analysis_by": "rules",
   "class": "General industry news",
   "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+  "id": "0f067777cf9fe9",
+  "kind": "agent",
+  "org": "Latent Space",
+  "published": "2026-12-17T14:07:52Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched AI agents in the headline."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://latent.space/p/langchain-agents/",
+  "what": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe..."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
   "confidence": "confirmed",
   "first_seen": "2026-12-28T04:47:45Z",
   "headline": "What artists taught us about creative tools in 2026",
@@ -7057,6 +8128,42 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+  "id": "a1ef4166abf87e",
+  "kind": "company",
+  "org": "Google DeepMind",
+  "published": "2026-12-17T08:45:17Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched Model releases and Safety and red teaming in the headline."
+   },
+   "eval": {
+    "score": 6,
+    "why": "Matched Safety and red teaming and Model releases in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Model releases in the headline."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "safety",
+   "models"
+  ],
+  "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+  "what": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Official update in one of your focus areas.",
   "confidence": "confirmed",
@@ -7090,6 +8197,44 @@
   ],
   "url": "https://metr.org/blog/2026-12-17-hawk/",
   "what": "METR maintains Hawk, an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI Office, Trajectory Labs, SaferAI, and SecureBio, and is available to any organization that needs to evaluate AI agents’ capabilities and propensities. Hawk’s task run browser (illustrative data). METR’s previous evaluation platform, Vivaria, was an experimental platform that included both infrastructure and task development libraries for running evaluations."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "adk-python v2.17.0 released",
+  "id": "cae3be338bde1e",
+  "kind": "release",
+  "org": "Google DeepMind",
+  "published": "2026-12-17T00:11:34Z",
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Matched Agent frameworks in the headline; AI agents, Multi-agent orchestration and A2A in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched Agent frameworks in the headline; AI agents and Multi-agent orchestration in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "frameworks",
+   "multi-agent",
+   "a2a"
+  ],
+  "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+  "what": "[2.17.0](https://github.com/google/adk-python/compare/v2.16.1...v2.17.0) (2026-12-15) Highlights This release expands classifier capabilities with multi-question routing and Vertex AI Decisions API support, adds full App export to to_mcp_server, enables live session context updates without reconnecting, introduces FsspecArtifactService signed URLs and BaseEnvironment.release(), hardens A2A file URI handling and OAuth2 resume validation, and cuts multi-agent late-turn overhead."
  },
  {
   "also": [
@@ -7330,6 +8475,43 @@
   ],
   "url": "https://openai.com/business/customer-stories/perfectted",
   "what": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "pydantic-ai v2.82.0 released",
+  "id": "d4709d9d453fc8",
+  "kind": "release",
+  "org": "Pydantic",
+  "published": "2026-12-16T21:33:34Z",
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Matched Agent frameworks in the headline; API and pricing changes and LLM-as-a-judge in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched Agent frameworks in the headline; LLM-as-a-judge and API and pricing changes in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched API and pricing changes in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "frameworks",
+   "judge",
+   "api-change"
+  ],
+  "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+  "what": "What's Changed 🚀 Features Store InstructionDeltaPart's authority as a source, with authority derived from it by @DouweM in https://github.com/pydantic/pydantic-ai/pull/16521 Add ModelProfile.announcement_omits_quoted_content to leave \"or quoted content\" out of the announcement by @DouweM in https://github.com/pydantic/pydantic-ai/pull/15432 Spell a decision-model rubric explicitly with Rubric() and UseAsRubric, and deprecate inferring one from whole numbers by @DouweM in https://github.com/pydantic/pydantic-ai/pull/15975 Add a public DurableEngineSuite that checks every capability case and scenario on a durable engine, with each engine's support declared next to it by @DouweM in…"
  },
  {
   "also": [],
@@ -7680,6 +8862,82 @@
   ],
   "url": "https://platform.claude.com/docs/en/release-notes/overview",
   "what": "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Important update",
+  "class_reason": "Strong match with your focus areas, but reported second hand.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "id": "3032f2760ea508",
+  "kind": "eval",
+  "org": "Latent Space",
+  "published": "2026-12-15T21:51:03Z",
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Matched AI agents and Evaluation in the headline; Coding agents and Benchmark design in the text."
+   },
+   "eval": {
+    "score": 8,
+    "why": "Matched Evaluation and AI agents in the headline; Benchmark design and Coding agents in the text."
+   },
+   "voice": {
+    "score": 3,
+    "why": "Matched AI agents and Evaluation in the headline; Benchmark design in the text."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "agents",
+   "coding-agents",
+   "evaluation",
+   "benchmarks"
+  ],
+  "url": "https://latent.space/p/harbor/",
+  "what": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har..."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "agent-framework python-1.28.0 released",
+  "id": "9cf32954ab345a",
+  "kind": "release",
+  "org": "Microsoft",
+  "published": "2026-12-15T19:38:35Z",
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Matched AI agents in the headline; A2A, Tool calling and Planning and reasoning in the text."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Matched AI agents in the headline; Tool calling and Planning and reasoning in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched AI agents in the headline; Tool calling in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "a2a",
+   "tool-calling",
+   "planning"
+  ],
+  "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+  "what": "Added - agent-framework-foundry, agent-framework-foundry-hosting-a2a: Use FoundryToolbox without installing a protocol host. Install the optional A2A package to serve agents and workflows over A2A ([10759](https://github.com/microsoft/agent-framework/pull/10759)). - agent-framework-openai: Preserve native file-search and web-search history for replay with the Responses API ([10260](https://github.com/microsoft/agent-framework/pull/10260)). Stateless replay now rejects search history that lacks its associated encrypted reasoning instead of silently dropping the call. Preserve Content.protected_data, use service-side continuation, or omit the complete reasoning and tool-call group."
  },
  {
   "also": [],
@@ -8065,6 +9323,41 @@
   ],
   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
   "what": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "reported",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+  "id": "d0877ae4178bb0",
+  "kind": "agent",
+  "org": "OpenAI",
+  "published": "2026-12-15T07:03:53Z",
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Matched Browser and computer use in the headline."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched Browser and computer use in the headline."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "Latent Space",
+  "source_id": "latent-space",
+  "tier": "press",
+  "topics": [
+   "computer-use"
+  ],
+  "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+  "what": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?"
  },
  {
   "also": [],
@@ -8738,6 +10031,78 @@
   "class": "General industry news",
   "class_reason": "Limited overlap with your focus areas.",
   "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "promptfoo 0.128.0 released",
+  "id": "eaef8c3433a0a5",
+  "kind": "release",
+  "org": "OpenAI",
+  "published": "2026-12-13T07:33:50Z",
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Matched API and pricing changes and Evaluation in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched Evaluation and API and pricing changes in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched Evaluation and API and pricing changes in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "evaluation",
+   "api-change"
+  ],
+  "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+  "what": "[0.128.0](https://github.com/promptfoo/promptfoo/compare/0.127.0...0.128.0) (2026-12-13) ⚠ BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds ([13102](https://github.com/promptfoo/promptfoo/issues/13102)) Features cli: support ModelAudit 0.3.0 and SARIF baselines ([13194](https://github.com/promptfoo/promptfoo/issues/13194)) ([545ef0e](https://github.com/promptfoo/promptfoo/commit/545ef0e4651a6d62042b931b6e68bebae6739a41)) examples: add FLUX 3.1 image and video evals ([13134](https://github.com/promptfoo/promptfoo/issues/13134)) ([efe1ca7](https://github.com/promptfoo/promptfoo/commit/efe1ca7e4a13d98758ce191bc459c55b306f12fc)) examples: evaluate Qwen Audio 3.1…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "pydantic-ai v2.81.0 released",
+  "id": "a3ec6800a02d18",
+  "kind": "release",
+  "org": "Pydantic",
+  "published": "2026-12-11T18:51:02Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched Agent frameworks in the headline; AI agents in the text."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched Agent frameworks in the headline; AI agents in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "frameworks"
+  ],
+  "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
+  "what": "What's Changed 🚀 Features Report tool exceptions to the model in Pax's stock agent with ReportToolErrors, and let harness ReportToolErrors pass WorkspaceUnavailableError through by @DouweM in https://github.com/pydantic/pydantic-ai/pull/15012 Pax: publish the full idle check so a supervisor can restart a session safely by @mpfaffenberger in https://github.com/pydantic/pydantic-ai/pull/16775 Let ConversationSearch take a SearchableHistorySource that searches its own index by @dsfaccini in https://github.com/pydantic/pydantic-ai/pull/16599 Give vendored code and git submodules no authority in a trusted Pax folder with workspace.untrusted_paths by @DouweM in…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
   "first_seen": "2026-12-28T04:47:45Z",
   "headline": "Easing power grid congestion",
   "id": "8a837bedc8681e",
@@ -8841,6 +10206,10 @@
    {
     "name": "OpenAI API changelog",
     "url": "https://developers.openai.com/api/docs/changelog"
+   },
+   {
+    "name": "Latent Space",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
    }
   ],
   "analysis_by": "editorial",
@@ -10251,6 +11620,42 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "agent-framework python-1.27.0 released",
+  "id": "848750a96a9838",
+  "kind": "release",
+  "org": "Microsoft",
+  "published": "2026-12-08T15:16:29Z",
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Matched AI agents in the headline; MCP in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched AI agents in the headline; MCP in the text."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "mcp"
+  ],
+  "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+  "what": "Added - agent-framework-core, agent-framework-hyperlight, agent-framework-monty: Preserve MCP server information-flow labels on generated tool results and retain restrictions across retries, persistence, and replay ([9879](https://github.com/microsoft/agent-framework/pull/9879)) - samples: Add a Freehand-inspired harness example ([10631](https://github.com/microsoft/agent-framework/pull/10631)) Changed - agent-framework-core: [BREAKING] Reject absolute, rooted, and drive-prefixed FileCheckpointStorage IDs before path resolution; use relative checkpoint IDs such as./Round-A ([10479](https://github.com/microsoft/agent-framework/pull/10479)) - agent-framework-tools: [BREAKING] Require full…"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "General industry news",
   "class_reason": "Limited overlap with your focus areas.",
   "confidence": "confirmed",
@@ -10322,6 +11727,44 @@
   "class": "Major release",
   "class_reason": "Official launch in one of your focus areas.",
   "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "agent-framework dotnet-1.29.0 released",
+  "id": "81f0516d36cd7c",
+  "kind": "release",
+  "org": "Microsoft",
+  "published": "2026-12-08T13:31:11Z",
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Matched AI agents in the headline; MCP, A2A and Tool calling in the text."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Matched AI agents in the headline; Tool calling and MCP in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched AI agents in the headline; Tool calling in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "agents",
+   "mcp",
+   "a2a",
+   "tool-calling"
+  ],
+  "url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+  "what": "[1.29.0] - 2026-12-07 Added Microsoft.Agents.AI: Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set PersistPartialMessagesOnCancellation for the agent or override it for one run ([9790](https://github.com/microsoft/agent-framework/pull/9790) by @marcominerva). Microsoft.Agents.AI.Workflows: Workflow agents expose the originating executorId in response updates' additional properties ([7934](https://github.com/microsoft/agent-framework/pull/7934) by @baywet). A2A and Foundry samples: Add a basic A2A agent sample and demonstrate tool search in the Foundry Toolbox MCP sample."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Major release",
+  "class_reason": "Official launch in one of your focus areas.",
+  "confidence": "confirmed",
   "first_seen": "2026-12-28T04:47:45Z",
   "headline": "A2A Agent for.NET Reaches Release Candidate",
   "id": "d4449d336ce206",
@@ -10352,6 +11795,42 @@
   ],
   "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
   "what": "You can now connect your.NET applications to remote agents built by other teams, partners, or vendors – on any framework, in any language – through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don’t expect significant […] The post A2A Agent for.NET Reaches Release Candidate appeared first on Microsoft Agent Framework."
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "vllm v0.35.0 released",
+  "id": "9b4a220c0eb18c",
+  "kind": "release",
+  "org": "vLLM",
+  "published": "2026-12-08T11:07:57Z",
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Matched Serving and infrastructure in the headline; Model releases in the text."
+   },
+   "eval": {
+    "score": 3,
+    "why": "Matched Serving and infrastructure in the headline; Model releases in the text."
+   },
+   "voice": {
+    "score": 2,
+    "why": "Matched Serving and infrastructure in the headline; Model releases in the text."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [
+   "models",
+   "serving"
+  ],
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+  "what": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (66037, 66532, 65685, 66027, 68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (68296, 68875, 68839, 70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin (67325, 67880, 69028, 69165, 70185); NVIDIA Nemotron Shortcut (text, MTP, vision-language) (68198) and Nemotron Labs Diffusion 3B/8B (58387)…"
  },
  {
   "also": [],
@@ -10581,6 +12060,39 @@
   ],
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
   "what": "Abstract intersecting boxes"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T05:15:13Z",
+  "headline": "ragflow v1.1.0 released",
+  "id": "4890d4eebc96b9",
+  "kind": "release",
+  "org": "InfiniFlow",
+  "published": "2026-12-07T11:54:31Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "GitHub REST API",
+  "source_id": "github-api",
+  "tier": "official",
+  "topics": [],
+  "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0",
+  "what": "v1.1.0 Released on Dec 7, 2026 Highlights 1. UI redesign: The redesigned interface is easier to use. 2. Model support: Added support for MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8. 3. Integrations: Added 12 model providers and 3 web search providers. 4. Deployment: Added a standalone single process mode that simplifies deployment and uses fewer resources."
  },
  {
   "also": [
