@@ -1,0 +1,78 @@
+name: Collect data
+
+on:
+  schedule:
+    - cron: '47 1 * * *'
+    - cron: '17 4,7,10,13,16,19,22 * * *'
+    - cron: '37 2 * * 1'
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: Which sources to read
+        type: choice
+        options: [daily, frequent]
+        default: daily
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install '.[llm]'
+      - name: Collect
+        if: github.event.schedule != '37 2 * * 1'
+        env:
+          AIHUB_ROOT: ${{ github.workspace }}
+          GITHUB_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AIHUB_LLM_MODEL: ${{ vars.AIHUB_LLM_MODEL }}
+          TIER: ${{ inputs.tier || (github.event.schedule == '47 1 * * *' && 'daily') || 'frequent' }}
+        run: aihub collect --tier "$TIER"
+      - name: Update weekly summaries and check the result
+        env:
+          AIHUB_ROOT: ${{ github.workspace }}
+        run: |
+          aihub weekly
+          aihub validate
+      - name: Commit data
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data data/state
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -q -m "data: collection $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
