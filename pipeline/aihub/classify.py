@@ -7,8 +7,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import yaml
-
-ROOT = Path(__file__).resolve().parents[2]
+from .store import ROOT
 ROLES = {"agent": "AI Agent Engineer", "eval": "AI Evaluation Engineer", "voice": "Voice AI Engineer"}
 CLASSES = ["Critical breakthrough", "Major release", "Important update", "Interesting research",
            "Experimental project", "General industry news"]
