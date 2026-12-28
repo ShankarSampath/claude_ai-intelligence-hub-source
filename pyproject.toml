@@ -1,0 +1,33 @@
+[project]
+name = "aihub-pipeline"
+version = "1.0.0"
+description = "Data collection pipeline for the AI Intelligence Hub"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.32", "feedparser>=6.0.11", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=2.0,<3", "pydantic>=2"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+aihub = "aihub.cli:main"
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["pipeline"]
+include = ["aihub*"]
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]
+pythonpath = ["pipeline"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP"]
+ignore = ["E501"]

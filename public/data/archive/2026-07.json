@@ -1,0 +1,42 @@
+[
+ {
+  "also": [],
+  "analysis_by": "editorial",
+  "changed": "Roots, Sampling and Logging are deprecated with at least twelve months of support. Tasks moved into an extension.",
+  "class": "Major release",
+  "class_reason": "The largest change to the protocol most agents use for tools.",
+  "confidence": "confirmed",
+  "date_only": true,
+  "first_seen": "2026-12-28T04:30:00Z",
+  "headline": "MCP specification 2026-07-28 makes the protocol stateless",
+  "id": "420f06d690a9fa",
+  "implications": "Write new servers against this version. If a tool needs state, return an explicit handle and take it back as an argument.",
+  "kind": "agent",
+  "org": "Model Context Protocol",
+  "published": "2026-07-28T00:00:00Z",
+  "relevance": {
+   "agent": {
+    "score": 10,
+    "why": "Every MCP server and client is affected."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Deterministic list order makes tool-selection tests repeatable."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "source": "MCP blog",
+  "source_id": "editorial",
+  "technical": "Server-initiated requests are replaced by multi round-trip requests: the server returns input_required and the client retries with answers. Method and tool names move into HTTP headers for routing.",
+  "tier": "official",
+  "topics": [
+   "mcp"
+  ],
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+  "what": "The 2026-07-28 specification removes the initialize handshake and session header. Each request now carries its own protocol version, identity and capabilities.",
+  "why": "MCP servers can sit behind an ordinary load balancer, which removes the main obstacle to running them at scale."
+ }
+]

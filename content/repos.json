@@ -1,0 +1,308 @@
+[
+ {
+  "repo": "langchain-ai/langgraph",
+  "topic": "agent-frameworks",
+  "org": "LangChain",
+  "why": "Explicit, resumable control flow for agents.",
+  "install": "pip install -U langgraph",
+  "first": "Build a two-node graph that drafts and then reviews a paragraph.",
+  "releases": true
+ },
+ {
+  "repo": "openai/openai-agents-python",
+  "topic": "agent-frameworks",
+  "org": "OpenAI",
+  "why": "A small agent loop with tracing on by default.",
+  "install": "pip install openai-agents",
+  "first": "Give one agent a single function tool and read its trace.",
+  "releases": true
+ },
+ {
+  "repo": "microsoft/agent-framework",
+  "topic": "agent-frameworks",
+  "org": "Microsoft",
+  "why": "The supported successor to AutoGen and Semantic Kernel.",
+  "install": "pip install agent-framework",
+  "first": "Run the sequential workflow sample and add a checkpoint.",
+  "releases": true
+ },
+ {
+  "repo": "google/adk-python",
+  "topic": "agent-frameworks",
+  "org": "Google DeepMind",
+  "why": "Includes trajectory evaluation and a local debugging UI.",
+  "install": "pip install google-adk",
+  "first": "Create an agent and test its tool order with three cases.",
+  "releases": true
+ },
+ {
+  "repo": "crewAIInc/crewAI",
+  "topic": "agent-frameworks",
+  "org": "CrewAI",
+  "why": "Fast way to try role-based teams of agents.",
+  "install": "pip install crewai",
+  "first": "Build a two-agent crew and compare it with one agent.",
+  "releases": true
+ },
+ {
+  "repo": "pydantic/pydantic-ai",
+  "topic": "agent-frameworks",
+  "org": "Pydantic",
+  "why": "Typed agent outputs with a matching evaluation package.",
+  "install": "pip install pydantic-ai",
+  "first": "Extract typed fields from ten emails.",
+  "releases": true
+ },
+ {
+  "repo": "huggingface/smolagents",
+  "topic": "agents",
+  "org": "Hugging Face",
+  "why": "Small enough to read the whole agent loop.",
+  "install": "pip install smolagents",
+  "first": "Read agents.py, then add a step limit.",
+  "releases": true
+ },
+ {
+  "repo": "browser-use/browser-use",
+  "topic": "agents",
+  "org": "Browser Use",
+  "why": "A real browser agent with a very small core.",
+  "install": "pip install browser-use",
+  "first": "Automate a form on a page you host locally.",
+  "releases": true
+ },
+ {
+  "repo": "OpenHands/OpenHands",
+  "topic": "agents",
+  "org": "OpenHands",
+  "why": "Runs several coding agents on your own machines.",
+  "install": "See the quickstart in the README",
+  "first": "Point it at one small issue in a test repository.",
+  "releases": true
+ },
+ {
+  "repo": "SWE-agent/mini-swe-agent",
+  "topic": "agents",
+  "org": "SWE-agent",
+  "why": "The fair baseline behind many SWE-bench comparisons.",
+  "install": "pip install mini-swe-agent",
+  "first": "Solve one toy bug and read the full transcript.",
+  "releases": true
+ },
+ {
+  "repo": "mem0ai/mem0",
+  "topic": "agents",
+  "org": "Mem0",
+  "why": "Adds long-term memory to an existing agent.",
+  "install": "pip install mem0ai",
+  "first": "Store ten facts, change two, and test recall.",
+  "releases": true
+ },
+ {
+  "repo": "modelcontextprotocol/python-sdk",
+  "topic": "mcp",
+  "org": "Model Context Protocol",
+  "why": "The official way to write MCP servers in Python.",
+  "install": "pip install mcp",
+  "first": "Write a server with one read-only tool.",
+  "releases": true
+ },
+ {
+  "repo": "modelcontextprotocol/servers",
+  "topic": "mcp",
+  "org": "Model Context Protocol",
+  "why": "Reference servers that show good structure.",
+  "install": "See each server's README",
+  "first": "Run the filesystem server against a test folder.",
+  "releases": false
+ },
+ {
+  "repo": "a2aproject/A2A",
+  "topic": "mcp",
+  "org": "A2A",
+  "why": "The specification for agents that call other agents.",
+  "install": "pip install a2a-sdk",
+  "first": "Publish an Agent Card and fetch it from a second script.",
+  "releases": true
+ },
+ {
+  "repo": "confident-ai/deepeval",
+  "topic": "evaluation",
+  "org": "Confident AI",
+  "why": "Unit tests for LLM apps, in Pytest style.",
+  "install": "pip install -U deepeval",
+  "first": "Write five test cases for one prompt.",
+  "releases": true
+ },
+ {
+  "repo": "explodinggradients/ragas",
+  "topic": "evaluation",
+  "org": "Ragas",
+  "why": "Clear metrics for retrieval and grounded answers.",
+  "install": "pip install ragas",
+  "first": "Score faithfulness on ten RAG answers.",
+  "releases": true
+ },
+ {
+  "repo": "promptfoo/promptfoo",
+  "topic": "evaluation",
+  "org": "OpenAI",
+  "why": "File-based evals and red teaming that fit into CI.",
+  "install": "npm install -g promptfoo",
+  "first": "Compare two prompts on ten cases in YAML.",
+  "releases": true
+ },
+ {
+  "repo": "UKGovernmentBEIS/inspect_ai",
+  "topic": "evaluation",
+  "org": "UK AI Security Institute",
+  "why": "Rigorous agent evaluations with sandboxes and logs.",
+  "install": "pip install inspect-ai",
+  "first": "Write a three-sample task and open the log viewer.",
+  "releases": true
+ },
+ {
+  "repo": "EleutherAI/lm-evaluation-harness",
+  "topic": "evaluation",
+  "org": "EleutherAI",
+  "why": "The common reference for testing open models.",
+  "install": "pip install \"lm_eval[hf]\"",
+  "first": "Run one benchmark on a small model with a limit of 20.",
+  "releases": true
+ },
+ {
+  "repo": "sierra-research/tau2-bench",
+  "topic": "evaluation",
+  "org": "Sierra",
+  "why": "Tests agents against policy with a simulated customer, now in voice.",
+  "install": "git clone, then uv sync",
+  "first": "Run it with --dry-run, then one airline task.",
+  "releases": true
+ },
+ {
+  "repo": "SWE-bench/SWE-bench",
+  "topic": "evaluation",
+  "org": "SWE-bench",
+  "why": "The best-known test of real bug fixing.",
+  "install": "pip install swebench",
+  "first": "Evaluate the gold patch for one task to learn the harness.",
+  "releases": true
+ },
+ {
+  "repo": "harbor-framework/terminal-bench",
+  "topic": "evaluation",
+  "org": "Terminal-Bench",
+  "why": "A continuously updated benchmark for terminal agents.",
+  "install": "uv tool install 'harbor[modal]'",
+  "first": "Read three tasks and their tests before running anything.",
+  "releases": true
+ },
+ {
+  "repo": "Arize-ai/phoenix",
+  "topic": "observability",
+  "org": "Arize AI",
+  "why": "Local tracing and evaluation built on OpenTelemetry.",
+  "install": "pip install arize-phoenix",
+  "first": "Trace one agent run and find the slowest span.",
+  "releases": true
+ },
+ {
+  "repo": "langfuse/langfuse",
+  "topic": "observability",
+  "org": "Langfuse",
+  "why": "Self-hosted tracing, prompts and datasets.",
+  "install": "docker compose up",
+  "first": "Send one trace and attach a score to it.",
+  "releases": true
+ },
+ {
+  "repo": "mlflow/mlflow",
+  "topic": "observability",
+  "org": "MLflow",
+  "why": "One place for ML experiments and LLM evaluation.",
+  "install": "pip install mlflow",
+  "first": "Log three prompt versions and compare them.",
+  "releases": true
+ },
+ {
+  "repo": "infiniflow/ragflow",
+  "topic": "rag",
+  "org": "InfiniFlow",
+  "why": "A complete RAG engine with strong document parsing.",
+  "install": "See the Docker instructions in the README",
+  "first": "Load two PDFs and check where the answers came from.",
+  "releases": true
+ },
+ {
+  "repo": "run-llama/llama_index",
+  "topic": "rag",
+  "org": "LlamaIndex",
+  "why": "Many connectors and retrieval strategies.",
+  "install": "pip install llama-index",
+  "first": "Compare two chunk sizes on the same 20 questions.",
+  "releases": true
+ },
+ {
+  "repo": "pipecat-ai/pipecat",
+  "topic": "voice",
+  "org": "Pipecat",
+  "why": "Composable real-time voice pipelines.",
+  "install": "pip install pipecat-ai",
+  "first": "Run a local voice bot and measure response delay.",
+  "releases": true
+ },
+ {
+  "repo": "livekit/agents",
+  "topic": "voice",
+  "org": "LiveKit",
+  "why": "Voice agents over WebRTC, with telephony.",
+  "install": "pip install livekit-agents",
+  "first": "Build an agent that takes a name and spells it back.",
+  "releases": true
+ },
+ {
+  "repo": "kyutai-labs/moshi",
+  "topic": "voice",
+  "org": "Kyutai",
+  "why": "An open full-duplex speech model.",
+  "install": "pip install moshi",
+  "first": "Talk over it and note how it reacts.",
+  "releases": true
+ },
+ {
+  "repo": "huggingface/open_asr_leaderboard",
+  "topic": "voice",
+  "org": "Hugging Face",
+  "why": "Shows how to compare speech recognition fairly.",
+  "install": "Clone the repository",
+  "first": "Reproduce one model on one short dataset.",
+  "releases": false
+ },
+ {
+  "repo": "vllm-project/vllm",
+  "topic": "serving",
+  "org": "vLLM",
+  "why": "High-throughput serving for open models.",
+  "install": "pip install vllm",
+  "first": "Serve a small model and plot delay against load.",
+  "releases": true
+ },
+ {
+  "repo": "sgl-project/sglang",
+  "topic": "serving",
+  "org": "SGLang",
+  "why": "Fast serving with structured generation and prefix caching.",
+  "install": "pip install sglang",
+  "first": "Measure speed with and without a shared prefix.",
+  "releases": true
+ },
+ {
+  "repo": "NVIDIA/garak",
+  "topic": "evaluation",
+  "org": "NVIDIA",
+  "why": "A security scanner for language models.",
+  "install": "pip install garak",
+  "first": "Run one probe on a local model you own.",
+  "releases": true
+ }
+]

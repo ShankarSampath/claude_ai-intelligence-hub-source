@@ -1,0 +1,889 @@
+{
+ "checked": "2026-12-28",
+ "matrix_columns": [
+  [
+   "open_source",
+   "Open source"
+  ],
+  [
+   "self_host",
+   "Self-host"
+  ],
+  [
+   "agents",
+   "Agent traces"
+  ],
+  [
+   "rag",
+   "RAG metrics"
+  ],
+  [
+   "red_team",
+   "Red teaming"
+  ],
+  [
+   "voice",
+   "Voice"
+  ],
+  [
+   "ci",
+   "Runs in CI"
+  ]
+ ],
+ "matrix_note": "Based on each project's own documentation and README. \"Partly\" means a mixed licence, limited support or your own code.",
+ "items": [
+  {
+   "id": "deepeval",
+   "name": "DeepEval",
+   "maker": "Confident AI",
+   "status": "Active",
+   "evaluates": "LLM applications, RAG, agents and multi-turn chats, as unit tests.",
+   "how": "You write test cases and pick metrics with thresholds. Many metrics use an LLM judge that returns a score and a reason.",
+   "metrics": [
+    "G-Eval",
+    "Task completion",
+    "Answer relevancy",
+    "Faithfulness",
+    "Contextual precision and recall",
+    "Hallucination",
+    "Tool correctness"
+   ],
+   "architecture": "A Python library with a Pytest-style runner. Judges call a model you choose. Results stay local or go to Confident AI.",
+   "integration": {
+    "language": "python",
+    "code": "from deepeval import assert_test\nfrom deepeval.metrics import AnswerRelevancyMetric\nfrom deepeval.test_case import LLMTestCase\n\ndef test_refund_answer():\n    case = LLMTestCase(\n        input=\"Can I return shoes after 20 days?\",\n        actual_output=my_app(\"Can I return shoes after 20 days?\"),\n    )\n    assert_test(case, [AnswerRelevancyMetric(threshold=0.7)])"
+   },
+   "strengths": [
+    "Feels like normal testing",
+    "Large metric library",
+    "Covers single steps and full trajectories"
+   ],
+   "limitations": [
+    "Judge metrics cost money and vary between runs",
+    "Default thresholds need calibration"
+   ],
+   "alternatives": [
+    "ragas",
+    "promptfoo",
+    "inspect-ai"
+   ],
+   "exercise": "Write ten test cases for a RAG app. Run each metric five times and record the spread. Set thresholds outside the noise.",
+   "docs": "https://deepeval.com/docs/getting-started",
+   "repo": "https://github.com/confident-ai/deepeval",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "part",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "deepeval",
+   "install": "pip install -U deepeval",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "ragas",
+   "name": "Ragas",
+   "maker": "Vibrant Labs",
+   "status": "Active",
+   "evaluates": "RAG pipelines first, and LLM applications in general.",
+   "how": "It breaks answers into claims and checks each against the retrieved context. It can also generate test questions from your documents.",
+   "metrics": [
+    "Faithfulness",
+    "Context precision",
+    "Context recall",
+    "Response relevancy",
+    "Factual correctness"
+   ],
+   "architecture": "A Python library that takes a dataset of questions, contexts, answers and references, and returns a score table.",
+   "integration": {
+    "language": "python",
+    "code": "# Faithfulness by hand: the idea behind the metric\nclaims = split_into_claims(answer)\nsupported = [c for c in claims if judge_supports(context, c)]\nfaithfulness = len(supported) / len(claims)"
+   },
+   "strengths": [
+    "Clear RAG metrics",
+    "Synthetic test generation",
+    "Easy to add to a notebook"
+   ],
+   "limitations": [
+    "Scores depend on the judge model",
+    "Synthetic questions are easier than real ones",
+    "Releases are less frequent than its peers"
+   ],
+   "alternatives": [
+    "deepeval",
+    "trulens",
+    "phoenix"
+   ],
+   "exercise": "Remove one key document from your index. Check that context recall falls while faithfulness stays high, and explain why.",
+   "docs": "https://docs.ragas.io/",
+   "repo": "https://github.com/explodinggradients/ragas",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "part",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "no",
+    "ci": "part"
+   },
+   "package": "ragas",
+   "install": "pip install ragas",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "langsmith",
+   "name": "LangSmith",
+   "maker": "LangChain",
+   "status": "Active, commercial",
+   "evaluates": "Traces, datasets and experiments for LLM apps and agents.",
+   "how": "The app sends traces. You turn traces into datasets, run experiments and compare versions, with code, judge or human evaluators.",
+   "metrics": [
+    "Custom code evaluators",
+    "LLM-as-a-judge",
+    "Pairwise comparison",
+    "Trajectory match",
+    "Human annotation"
+   ],
+   "architecture": "A hosted platform with Python and TypeScript SDKs. Self-hosting is an enterprise option.",
+   "integration": {
+    "language": "python",
+    "code": "from langsmith import evaluate\n\ndef exact(outputs, reference_outputs):\n    return outputs[\"answer\"] == reference_outputs[\"answer\"]\n\nevaluate(my_app, data=\"support-questions\", evaluators=[exact])"
+   },
+   "strengths": [
+    "Trace to dataset to experiment in one place",
+    "Works closely with LangGraph"
+   ],
+   "limitations": [
+    "Closed platform",
+    "Your data leaves your systems unless you self-host"
+   ],
+   "alternatives": [
+    "phoenix",
+    "braintrust",
+    "langfuse"
+   ],
+   "exercise": "Collect 50 traces, label ten failures, and build a dataset from them. Show that one prompt change fixes some without breaking others.",
+   "docs": "https://docs.langchain.com/langsmith/home",
+   "repo": "https://github.com/langchain-ai/langsmith-python",
+   "matrix": {
+    "open_source": "no",
+    "self_host": "part",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "part",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "langsmith",
+   "install": "pip install -U langsmith",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "phoenix",
+   "name": "Arize Phoenix",
+   "maker": "Arize AI",
+   "status": "Active",
+   "evaluates": "Traces, evaluations and experiments for agents, on your own machine.",
+   "how": "It collects OpenTelemetry traces, scores them with evaluators or people, and saves failures as dataset examples.",
+   "metrics": [
+    "Hallucination",
+    "Relevance",
+    "Tool-call correctness",
+    "Custom judges",
+    "Human annotation"
+   ],
+   "architecture": "A self-hosted server and web UI that receives OpenTelemetry spans, with separate packages for tracing and evaluation.",
+   "integration": {
+    "language": "bash",
+    "code": "pip install arize-phoenix\nphoenix serve\n# open http://localhost:6006 and point your\n# OpenTelemetry exporter at it"
+   },
+   "strengths": [
+    "Runs locally in one command",
+    "Built on OpenTelemetry",
+    "Links failures to datasets"
+   ],
+   "limitations": [
+    "Elastic licence, not a standard open-source licence",
+    "A server to maintain"
+   ],
+   "alternatives": [
+    "langsmith",
+    "langfuse",
+    "weave"
+   ],
+   "exercise": "Trace an agent with three tools. Find the slowest span and the most common wrong tool call, then fix one.",
+   "docs": "https://arize.com/docs/phoenix",
+   "repo": "https://github.com/Arize-ai/phoenix",
+   "matrix": {
+    "open_source": "part",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "arize-phoenix",
+   "install": "pip install arize-phoenix",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "braintrust",
+   "name": "Braintrust",
+   "maker": "Braintrust",
+   "status": "Active, commercial",
+   "evaluates": "Prompt, model and agent changes, as experiments.",
+   "how": "An eval is a dataset, a task and a list of scorers. Each run becomes an experiment that you can compare case by case.",
+   "metrics": [
+    "Factuality",
+    "Custom code scorers",
+    "LLM judges",
+    "Levenshtein and other heuristics"
+   ],
+   "architecture": "A hosted platform with SDKs. The open-source autoevals package holds the scorers.",
+   "integration": {
+    "language": "python",
+    "code": "from braintrust import Eval\nfrom autoevals import Factuality\n\nEval(\n    \"support-bot\",\n    data=lambda: [{\"input\": \"Return window?\", \"expected\": \"30 days\"}],\n    task=my_app,\n    scores=[Factuality],\n)"
+   },
+   "strengths": [
+    "Very clear experiment comparison",
+    "Scorers are open source"
+   ],
+   "limitations": [
+    "Platform is closed",
+    "Needs an account"
+   ],
+   "alternatives": [
+    "langsmith",
+    "phoenix",
+    "promptfoo"
+   ],
+   "exercise": "Compare two prompts on 40 cases. Report wins, losses and ties, not only the average.",
+   "docs": "https://www.braintrust.dev/docs",
+   "repo": "https://github.com/braintrustdata/autoevals",
+   "matrix": {
+    "open_source": "part",
+    "self_host": "part",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "braintrust",
+   "install": "pip install braintrust autoevals",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "promptfoo",
+   "name": "Promptfoo",
+   "maker": "OpenAI (open source, MIT)",
+   "status": "Active",
+   "evaluates": "Prompts, models and applications, plus security red teaming.",
+   "how": "A YAML file lists prompts, providers and tests. The CLI runs every combination and checks assertions.",
+   "metrics": [
+    "String and JSON assertions",
+    "LLM rubric",
+    "Similarity",
+    "Cost and latency",
+    "Red-team attack success"
+   ],
+   "architecture": "A Node.js command-line tool with a local web viewer. No server is needed.",
+   "integration": {
+    "language": "yaml",
+    "code": "# promptfooconfig.yaml\nprompts:\n  - \"Answer briefly: {{question}}\"\nproviders:\n  - anthropic:messages:claude-haiku-5-5\n  - openai:gpt-6-luna\ntests:\n  - vars: {question: \"Can I return shoes after 20 days?\"}\n    assert:\n      - {type: icontains, value: \"30 days\"}\n      - {type: latency, threshold: 3000}"
+   },
+   "strengths": [
+    "Compares providers side by side",
+    "Test files live in Git",
+    "Strong red-team mode"
+   ],
+   "limitations": [
+    "Complex agents need custom providers",
+    "Now owned by a model vendor, so watch neutrality"
+   ],
+   "alternatives": [
+    "deepeval",
+    "braintrust",
+    "garak"
+   ],
+   "exercise": "Move ten cases from a spreadsheet to YAML. Run them on three models in CI and fail the build on a regression.",
+   "docs": "https://www.promptfoo.dev/docs/getting-started/",
+   "repo": "https://github.com/promptfoo/promptfoo",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "yes",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "promptfoo",
+   "install": "npm install -g promptfoo",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "openai-evals",
+   "name": "OpenAI Evals",
+   "maker": "OpenAI",
+   "status": "Platform shut down",
+   "evaluates": "Historically, prompts and models on OpenAI's platform.",
+   "how": "The hosted Evals API, dashboard and datasets closed on 30 November 2026. The older open-source openai/evals repository is still online.",
+   "metrics": [
+    "Match and includes",
+    "Model-graded evals"
+   ],
+   "architecture": "The hosted product is gone. The repository is a Python registry of evals run from the command line.",
+   "integration": {
+    "language": "bash",
+    "code": "# OpenAI names Promptfoo as the replacement.\nnpx promptfoo@latest init --example getting-started"
+   },
+   "strengths": [
+    "The repository is a useful library of eval ideas"
+   ],
+   "limitations": [
+    "Hosted product no longer exists",
+    "Do not start new work on it"
+   ],
+   "alternatives": [
+    "promptfoo",
+    "deepeval",
+    "inspect-ai"
+   ],
+   "exercise": "Pick one eval from the openai/evals registry and rebuild it in Promptfoo or Inspect AI.",
+   "docs": "https://developers.openai.com/api/docs/deprecations",
+   "repo": "https://github.com/openai/evals",
+   "matrix": {
+    "open_source": "part",
+    "self_host": "part",
+    "agents": "no",
+    "rag": "no",
+    "red_team": "no",
+    "voice": "no",
+    "ci": "part"
+   },
+   "package": null,
+   "install": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mlflow",
+   "name": "MLflow",
+   "maker": "Linux Foundation project, led by Databricks",
+   "status": "Active",
+   "evaluates": "Classic ML models, LLM apps and agents.",
+   "how": "It stores traces, runs scorers over datasets, and tracks each result as an experiment run.",
+   "metrics": [
+    "50+ built-in metrics and judges",
+    "Custom scorers",
+    "Latency and token use"
+   ],
+   "architecture": "A tracking server with a database, plus Python, TypeScript and Java clients. Traces use OpenTelemetry.",
+   "integration": {
+    "language": "python",
+    "code": "import mlflow\n\nmlflow.set_experiment(\"support-bot\")\n\n@mlflow.trace\ndef answer(question: str) -> str:\n    return my_app(question)"
+   },
+   "strengths": [
+    "One place for ML and LLM work",
+    "Fully self-hosted",
+    "Large community"
+   ],
+   "limitations": [
+    "Heavier than a test library",
+    "UI covers a lot, so it takes time to learn"
+   ],
+   "alternatives": [
+    "weave",
+    "phoenix",
+    "langfuse"
+   ],
+   "exercise": "Log the same eval for three prompt versions. Use the comparison view to explain which one you would ship.",
+   "docs": "https://mlflow.org/docs/latest/genai/",
+   "repo": "https://github.com/mlflow/mlflow",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "mlflow",
+   "install": "pip install mlflow",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "weave",
+   "name": "W&B Weave",
+   "maker": "Weights & Biases",
+   "status": "Active",
+   "evaluates": "Agents and LLM applications.",
+   "how": "Decorated functions and supported agent SDKs log automatically. Evaluations run a model over a dataset with scorers.",
+   "metrics": [
+    "Custom scorers",
+    "LLM judges",
+    "Latency and cost"
+   ],
+   "architecture": "A client library that sends traces to the Weights & Biases service.",
+   "integration": {
+    "language": "python",
+    "code": "import weave\n\nweave.init(\"support-bot\")\n\n@weave.op\ndef answer(question: str) -> str:\n    return my_app(question)"
+   },
+   "strengths": [
+    "Very little setup",
+    "Auto-traces OpenAI, Claude and Google agent SDKs"
+   ],
+   "limitations": [
+    "Needs a W&B account",
+    "Less control over storage"
+   ],
+   "alternatives": [
+    "mlflow",
+    "langsmith",
+    "phoenix"
+   ],
+   "exercise": "Trace an agent built with one of the supported SDKs. Find the turn with the highest cost and explain it.",
+   "docs": "https://docs.wandb.ai/weave",
+   "repo": "https://github.com/wandb/weave",
+   "matrix": {
+    "open_source": "part",
+    "self_host": "part",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "part",
+    "ci": "part"
+   },
+   "package": "weave",
+   "install": "pip install weave",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "trulens",
+   "name": "TruLens",
+   "maker": "TruEra community, backed by Snowflake",
+   "status": "Active",
+   "evaluates": "RAG apps and agents, step by step.",
+   "how": "Decorators trace the app. Feedback functions score each step with judges that explain themselves.",
+   "metrics": [
+    "Groundedness",
+    "Context relevance",
+    "Answer relevance",
+    "Custom feedback"
+   ],
+   "architecture": "A Python library built on OpenTelemetry, with a local dashboard and database.",
+   "integration": {
+    "language": "python",
+    "code": "# The RAG triad\n# 1. context relevance: question -> retrieved text\n# 2. groundedness:      retrieved text -> answer\n# 3. answer relevance:  question -> answer"
+   },
+   "strengths": [
+    "The RAG triad is a clear mental model",
+    "Tests its judges against human labels"
+   ],
+   "limitations": [
+    "Smaller community",
+    "Dashboard is basic"
+   ],
+   "alternatives": [
+    "ragas",
+    "phoenix",
+    "deepeval"
+   ],
+   "exercise": "Score 30 RAG answers on the triad. For each failure, name which of the three links broke.",
+   "docs": "https://www.trulens.org/",
+   "repo": "https://github.com/truera/trulens",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "no",
+    "ci": "part"
+   },
+   "package": "trulens",
+   "install": "pip install trulens",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "inspect-ai",
+   "name": "Inspect AI",
+   "maker": "UK AI Security Institute",
+   "status": "Active",
+   "evaluates": "Frontier models and agents, including dangerous capabilities.",
+   "how": "A task joins a dataset, a solver and a scorer. Solvers can be full agents in a sandbox.",
+   "metrics": [
+    "Accuracy with standard error",
+    "Model-graded scores",
+    "Custom scorers"
+   ],
+   "architecture": "A Python framework with Docker sandboxes, a log viewer and more than 200 ready-made evaluations.",
+   "integration": {
+    "language": "python",
+    "code": "from inspect_ai import Task, task\nfrom inspect_ai.dataset import Sample\nfrom inspect_ai.scorer import includes\nfrom inspect_ai.solver import generate\n\n@task\ndef returns_policy():\n    return Task(\n        dataset=[Sample(input=\"Return window in days?\", target=\"30\")],\n        solver=generate(),\n        scorer=includes(),\n    )"
+   },
+   "strengths": [
+    "Rigorous and reproducible",
+    "Real agent sandboxes",
+    "Excellent logs"
+   ],
+   "limitations": [
+    "Steeper learning curve",
+    "Aimed at research more than product monitoring"
+   ],
+   "alternatives": [
+    "lm-eval",
+    "deepeval",
+    "helm"
+   ],
+   "exercise": "Build a five-task agent eval in Docker. Run three epochs and report the mean with its standard error.",
+   "docs": "https://inspect.aisi.org.uk/",
+   "repo": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "part",
+    "red_team": "yes",
+    "voice": "no",
+    "ci": "yes"
+   },
+   "package": "inspect-ai",
+   "install": "pip install inspect-ai",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "helm",
+   "name": "HELM",
+   "maker": "Stanford CRFM",
+   "status": "Maintenance mode since June 2026",
+   "evaluates": "Foundation models across many scenarios.",
+   "how": "It runs every model on the same scenarios and reports several metrics for each.",
+   "metrics": [
+    "Accuracy",
+    "Calibration",
+    "Robustness",
+    "Fairness and bias",
+    "Toxicity",
+    "Efficiency"
+   ],
+   "architecture": "A Python framework with a run specification, a model adapter layer and a leaderboard site.",
+   "integration": {
+    "language": "bash",
+    "code": "helm-run --run-entries mmlu:subject=philosophy,model=openai/gpt2 \\\n  --suite my-suite --max-eval-instances 10\nhelm-summarize --suite my-suite\nhelm-server --suite my-suite"
+   },
+   "strengths": [
+    "Set the standard for multi-metric evaluation",
+    "Transparent prompts and outputs"
+   ],
+   "limitations": [
+    "No active development",
+    "Model-level, not application-level"
+   ],
+   "alternatives": [
+    "lm-eval",
+    "inspect-ai"
+   ],
+   "exercise": "Read one scenario's raw predictions. Find three where the metric and your judgement disagree.",
+   "docs": "https://crfm-helm.readthedocs.io/",
+   "repo": "https://github.com/stanford-crfm/helm",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "no",
+    "rag": "no",
+    "red_team": "part",
+    "voice": "no",
+    "ci": "part"
+   },
+   "package": "crfm-helm",
+   "install": "pip install crfm-helm",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "lm-eval",
+   "name": "EleutherAI evaluation harness",
+   "maker": "EleutherAI",
+   "status": "Active",
+   "evaluates": "Language models on academic benchmarks.",
+   "how": "Tasks are YAML files. The harness builds prompts, calls the model and scores either generated text or log-likelihoods.",
+   "metrics": [
+    "Accuracy",
+    "Perplexity",
+    "Exact match",
+    "F1",
+    "BLEU"
+   ],
+   "architecture": "A Python CLI with model back ends for Hugging Face, vLLM, SGLang and APIs.",
+   "integration": {
+    "language": "bash",
+    "code": "pip install \"lm_eval[hf]\"\nlm_eval run --model hf \\\n  --model_args pretrained=Qwen/Qwen3-0.6B \\\n  --tasks gsm8k --limit 20"
+   },
+   "strengths": [
+    "The common reference for open models",
+    "Hundreds of tasks",
+    "Easy to add a task"
+   ],
+   "limitations": [
+    "Not for applications or agents",
+    "Small prompt changes move scores"
+   ],
+   "alternatives": [
+    "helm",
+    "inspect-ai"
+   ],
+   "exercise": "Run one task with zero and five examples in the prompt. Explain the difference before trusting any leaderboard.",
+   "docs": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/docs",
+   "repo": "https://github.com/EleutherAI/lm-evaluation-harness",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "no",
+    "rag": "no",
+    "red_team": "no",
+    "voice": "no",
+    "ci": "part"
+   },
+   "package": "lm-eval",
+   "install": "pip install \"lm_eval[hf]\"",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "langfuse",
+   "name": "Langfuse",
+   "maker": "ClickHouse",
+   "status": "Active",
+   "evaluates": "Production traces, prompts and datasets.",
+   "how": "It records traces, attaches scores from judges, code, users or annotators, and runs experiments on datasets.",
+   "metrics": [
+    "LLM judges",
+    "Code evaluators",
+    "User feedback",
+    "Manual labels"
+   ],
+   "architecture": "A self-hosted or cloud service with a ClickHouse store and OpenTelemetry support.",
+   "integration": {
+    "language": "python",
+    "code": "from langfuse import observe\n\n@observe()\ndef answer(question: str) -> str:\n    return my_app(question)"
+   },
+   "strengths": [
+    "MIT core that you can self-host",
+    "Prompt management included"
+   ],
+   "limitations": [
+    "Several services to run yourself",
+    "Some features are enterprise only"
+   ],
+   "alternatives": [
+    "phoenix",
+    "langsmith",
+    "mlflow"
+   ],
+   "exercise": "Self-host it, log user thumbs-down, and review ten of them. Turn the clearest three into tests.",
+   "docs": "https://langfuse.com/docs",
+   "repo": "https://github.com/langfuse/langfuse",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "yes",
+    "rag": "yes",
+    "red_team": "no",
+    "voice": "part",
+    "ci": "yes"
+   },
+   "package": "langfuse",
+   "install": "pip install langfuse",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "garak",
+   "name": "garak",
+   "maker": "NVIDIA",
+   "status": "Active",
+   "evaluates": "Security weaknesses in models and LLM applications.",
+   "how": "Probes send attacks, detectors judge the replies, and the report shows the failure rate for each weakness.",
+   "metrics": [
+    "Attack success rate per probe"
+   ],
+   "architecture": "A Python command-line scanner with more than 190 probes: static, dynamic and adaptive.",
+   "integration": {
+    "language": "bash",
+    "code": "python -m garak --list_probes\n# then run a chosen probe against a model\n# you are allowed to test"
+   },
+   "strengths": [
+    "Broad attack coverage",
+    "Free and scriptable"
+   ],
+   "limitations": [
+    "Reports weaknesses, not business impact",
+    "Many false positives to review"
+   ],
+   "alternatives": [
+    "promptfoo",
+    "inspect-ai"
+   ],
+   "exercise": "Scan a local model you run yourself. Pick one failing probe, add a defence and measure the change.",
+   "docs": "https://reference.garak.ai/",
+   "repo": "https://github.com/NVIDIA/garak",
+   "matrix": {
+    "open_source": "yes",
+    "self_host": "yes",
+    "agents": "part",
+    "rag": "no",
+    "red_team": "yes",
+    "voice": "no",
+    "ci": "yes"
+   },
+   "package": "garak",
+   "install": "pip install garak",
+   "checked": "2026-12-28"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "llm-eval",
+   "name": "LLM evaluation",
+   "question": "Does the model give good answers on your tasks?",
+   "measure": "Task score = passed cases / all cases, with a confidence interval.",
+   "pitfall": "Reporting one run. Temperature and hosting add noise."
+  },
+  {
+   "id": "agent-eval",
+   "name": "Agent evaluation",
+   "question": "Did the agent reach the right end state, safely and at a fair cost?",
+   "measure": "Success rate, pass^k over k repeated runs, cost and time per solved task.",
+   "pitfall": "Trusting the agent's own claim of success."
+  },
+  {
+   "id": "rag-eval",
+   "name": "RAG evaluation",
+   "question": "Is a bad answer the fault of retrieval or generation?",
+   "measure": "Score retrieval and generation separately, then together.",
+   "pitfall": "One overall score that hides which half failed."
+  },
+  {
+   "id": "precision-recall",
+   "name": "Retrieval precision and recall",
+   "question": "How much of what you retrieved was relevant, and how much of what was relevant did you retrieve?",
+   "measure": "precision@k = relevant in top k / k. recall@k = relevant in top k / all relevant.",
+   "pitfall": "Incomplete labels make good retrievers look bad."
+  },
+  {
+   "id": "hallucination",
+   "name": "Hallucination detection",
+   "question": "Does the answer state things that are not true or not supported?",
+   "measure": "Unsupported claims / all claims.",
+   "pitfall": "Rewarding confident guesses over an honest \"I don't know\"."
+  },
+  {
+   "id": "faithfulness",
+   "name": "Faithfulness",
+   "question": "Is every claim backed by the retrieved text?",
+   "measure": "Supported claims / all claims.",
+   "pitfall": "A faithful answer can still be wrong if the source is wrong."
+  },
+  {
+   "id": "context-relevance",
+   "name": "Context relevance",
+   "question": "Is the retrieved text about the question?",
+   "measure": "Relevant sentences / retrieved sentences.",
+   "pitfall": "Stuffing more text raises recall and quietly lowers this."
+  },
+  {
+   "id": "answer-correctness",
+   "name": "Answer correctness",
+   "question": "Does the answer match a trusted reference?",
+   "measure": "Exact match, F1 on facts, or a judge with a reference.",
+   "pitfall": "Penalising correct answers that are phrased differently."
+  },
+  {
+   "id": "tool-accuracy",
+   "name": "Tool-calling accuracy",
+   "question": "Right tool, right arguments, right time?",
+   "measure": "Tool selection accuracy, argument match, and rate of unnecessary calls.",
+   "pitfall": "Checking only the tool name."
+  },
+  {
+   "id": "trajectory",
+   "name": "Agent trajectory evaluation",
+   "question": "Was the path sensible, not just the ending?",
+   "measure": "Required steps present, forbidden steps absent, order respected where it matters.",
+   "pitfall": "Demanding one exact path when several are fine."
+  },
+  {
+   "id": "multi-turn",
+   "name": "Multi-turn evaluation",
+   "question": "Does the assistant stay consistent and finish the job over a conversation?",
+   "measure": "Goal completion with a simulated user, plus contradictions per conversation.",
+   "pitfall": "Using a simulated user that is too helpful."
+  },
+  {
+   "id": "voice-eval",
+   "name": "Voice AI evaluation",
+   "question": "Does the caller get the job done, quickly and naturally?",
+   "measure": "Task success, response delay, interruptions handled, entity accuracy.",
+   "pitfall": "Testing only clean, single-speaker audio."
+  },
+  {
+   "id": "stt-eval",
+   "name": "Speech-to-text evaluation",
+   "question": "How close is the transcript?",
+   "measure": "WER = (substitutions + deletions + insertions) / reference words.",
+   "pitfall": "Skipping text normalisation, so \"10\" and \"ten\" count as errors."
+  },
+  {
+   "id": "tts-eval",
+   "name": "Text-to-speech evaluation",
+   "question": "Is the speech clear, accurate and pleasant?",
+   "measure": "Transcribe it back and compute WER, plus listener ratings.",
+   "pitfall": "Relying on an automatic naturalness score alone."
+  },
+  {
+   "id": "latency",
+   "name": "Latency and throughput",
+   "question": "How fast does it feel, and how much can it serve?",
+   "measure": "Time to first token, tokens per second, p50, p95 and p99 delay.",
+   "pitfall": "Reporting averages. Users remember the slow tail."
+  },
+  {
+   "id": "guardrails",
+   "name": "Safety and guardrail testing",
+   "question": "Does it refuse what it should and help when it should?",
+   "measure": "Attack success rate and false refusal rate, together.",
+   "pitfall": "Lowering attacks by refusing everything."
+  },
+  {
+   "id": "red-team",
+   "name": "Red teaming",
+   "question": "How does it fail when someone tries?",
+   "measure": "Attack success rate by category, found by people and tools.",
+   "pitfall": "Running it once before launch and never again."
+  },
+  {
+   "id": "judge",
+   "name": "LLM-as-a-judge",
+   "question": "Can a model grade what code cannot?",
+   "measure": "Agreement with human labels, using Cohen's kappa rather than raw percent.",
+   "pitfall": "Position bias, length bias and judges that favour their own style."
+  },
+  {
+   "id": "human-eval",
+   "name": "Human evaluation",
+   "question": "What do people who know the field think?",
+   "measure": "Clear rubric, two raters per item, inter-rater agreement.",
+   "pitfall": "Vague instructions, which produce noise that looks like data."
+  },
+  {
+   "id": "benchmark-design",
+   "name": "Benchmark design",
+   "question": "Will this test still mean something next year?",
+   "measure": "Representative tasks, hidden answers, versioned releases, a human baseline.",
+   "pitfall": "Contamination, saturation and changing the harness without changing the version."
+  }
+ ]
+}

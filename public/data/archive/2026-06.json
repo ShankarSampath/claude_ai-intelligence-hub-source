@@ -1,0 +1,40 @@
+[
+ {
+  "also": [],
+  "analysis_by": "editorial",
+  "changed": "The last PyPI release was 0.5.16 on 30 April 2026.",
+  "class": "Important update",
+  "class_reason": "A reference evaluation project has stopped active development.",
+  "confidence": "confirmed",
+  "date_only": true,
+  "first_seen": "2026-12-28T04:30:00Z",
+  "headline": "Stanford's HELM enters maintenance mode",
+  "id": "20f0df51d2e672",
+  "implications": "Learn the design from HELM, then build on an actively maintained harness such as Inspect AI or lm-evaluation-harness.",
+  "kind": "eval",
+  "org": "Stanford CRFM",
+  "published": "2026-06-01T00:00:00Z",
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Little direct effect on agent work."
+   },
+   "eval": {
+    "score": 7,
+    "why": "HELM shaped how many teams think about multi-metric evaluation."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "source": "HELM documentation",
+  "source_id": "editorial",
+  "technical": "HELM standardises scenarios, models and metrics so that accuracy is reported next to calibration, robustness, bias, toxicity and efficiency.",
+  "tier": "official",
+  "topics": [],
+  "url": "https://crfm-helm.readthedocs.io/en/latest/maintenance_mode/",
+  "what": "HELM entered maintenance mode on 1 June 2026, according to its repository.",
+  "why": "It is still worth studying for its method, but it is a risky base for new work."
+ }
+]

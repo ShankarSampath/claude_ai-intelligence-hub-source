@@ -1,0 +1,1309 @@
+{
+ "checked": "2026-12-28",
+ "benchmarks": [
+  {
+   "id": "swe-bench",
+   "name": "SWE-bench",
+   "measures": "Whether an agent can fix real GitHub issues.",
+   "method": "The agent gets a repository and an issue and must write a patch. Hidden unit tests decide. Verified is a 500-task subset that engineers confirmed as solvable.",
+   "limits": "Tasks come from public Python repositories, so models may have seen the fixes. Scores depend heavily on the harness and number of attempts.",
+   "url": "https://www.swebench.com/",
+   "status": "Live data"
+  },
+  {
+   "id": "terminal-bench",
+   "name": "Terminal-Bench",
+   "measures": "Whether an agent can finish hard tasks in a terminal.",
+   "method": "Each task runs in a container and is checked by tests. The project now updates tasks continuously and publishes tagged versions.",
+   "limits": "Versions differ a lot in difficulty: a 90% score on 2.1 and a 60% score on 4.1 can come from similar models. Always state the version and agent.",
+   "url": "https://www.tbench.ai/",
+   "status": "Verified scores"
+  },
+  {
+   "id": "hle",
+   "name": "Humanity's Last Exam",
+   "measures": "Expert knowledge and reasoning across many subjects.",
+   "method": "2,500 closed-ended questions, some with images, graded for exact correctness.",
+   "limits": "Closed-ended questions say little about agent work. Tool use changes scores a lot, and variants such as HLE-Diamond are separate tests.",
+   "url": "https://lastexam.ai",
+   "status": "Verified scores"
+  },
+  {
+   "id": "gpqa",
+   "name": "GPQA",
+   "measures": "Graduate-level science reasoning.",
+   "method": "Multiple-choice biology, physics and chemistry questions written by experts to resist web search. Diamond is the highest-quality 198-question subset.",
+   "limits": "Small and multiple choice. Top models are close to the ceiling, so small gaps mean little.",
+   "url": "https://arxiv.org/abs/2311.12022",
+   "status": "Near ceiling"
+  },
+  {
+   "id": "mmlu",
+   "name": "MMLU",
+   "measures": "Broad academic knowledge across 57 subjects.",
+   "method": "Multiple-choice questions scored by accuracy.",
+   "limits": "Saturated and widely present in training data. Useful for small models, not for ranking current flagships. MMLU-Pro is a harder and separate test.",
+   "url": "https://arxiv.org/abs/2009.03300",
+   "status": "Saturated"
+  },
+  {
+   "id": "livecodebench",
+   "name": "LiveCodeBench",
+   "measures": "Competitive programming on problems newer than the training data.",
+   "method": "Collects new problems from LeetCode, AtCoder and CodeForces, and scores by date window.",
+   "limits": "Two scores are comparable only if they use the same date window. Contest problems differ from product work.",
+   "url": "https://livecodebench.github.io/",
+   "status": ""
+  },
+  {
+   "id": "aime",
+   "name": "AIME",
+   "measures": "Competition mathematics.",
+   "method": "Integer-answer problems from the American Invitational Mathematics Examination, often averaged over several samples.",
+   "limits": "Each year has 30 problems, so one question moves the score by over 3 points. Older years are likely in training data.",
+   "url": "https://artofproblemsolving.com/wiki/index.php/American_Invitational_Mathematics_Examination",
+   "status": ""
+  },
+  {
+   "id": "webarena",
+   "name": "WebArena",
+   "measures": "Whether an agent can complete tasks on realistic websites.",
+   "method": "812 tasks on self-hosted copies of shop, forum, code hosting and content sites, checked by final state.",
+   "limits": "Known annotation problems were fixed in v0.2.0. Environments must be reset between runs or scores drift.",
+   "url": "https://webarena.dev/",
+   "status": ""
+  },
+  {
+   "id": "tau-bench",
+   "name": "τ-bench",
+   "measures": "Whether an agent can serve a customer while following policy.",
+   "method": "A simulated user talks to an agent that has tools and rules. The final database state decides. Version 2.0 adds six languages and full-duplex voice.",
+   "limits": "The simulated user is itself a model and adds noise. Text, voice and version variants are separate benchmarks. Report pass^k, not one run.",
+   "url": "https://github.com/sierra-research/tau2-bench",
+   "status": "Verified scores"
+  },
+  {
+   "id": "gaia",
+   "name": "GAIA",
+   "measures": "General assistant tasks that need tools, browsing and files.",
+   "method": "Questions with short, checkable answers in three difficulty levels.",
+   "limits": "Answers for the validation set are public. Only the private test set is informative.",
+   "url": "https://arxiv.org/abs/2311.12983",
+   "status": ""
+  },
+  {
+   "id": "browsecomp",
+   "name": "BrowseComp",
+   "measures": "Finding hard-to-locate facts on the web.",
+   "method": "1,266 questions with short answers that are easy to check but hard to find.",
+   "limits": "The live web changes, and answers can leak online. Needs contamination checks.",
+   "url": "https://openai.com/index/browsecomp/",
+   "status": ""
+  },
+  {
+   "id": "agentbench",
+   "name": "AgentBench",
+   "measures": "Agent ability across several environments.",
+   "method": "Tasks in operating systems, databases, knowledge graphs and web shopping. A function-calling version was released in October 2025.",
+   "limits": "The original and function-calling versions use different prompts and tasks, so their scores cannot be combined.",
+   "url": "https://github.com/THUDM/AgentBench",
+   "status": ""
+  },
+  {
+   "id": "frontiercode",
+   "name": "FrontierCode",
+   "measures": "Difficult agentic coding tasks.",
+   "method": "Scored as a share of tasks solved, usually at a stated effort level.",
+   "limits": "Vendors publish different variants, for example Main and an Artificial Analysis run. Scores differ between them.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "status": "Verified scores"
+  },
+  {
+   "id": "automationbench",
+   "name": "AutomationBench",
+   "measures": "Business workflow automation.",
+   "method": "Multi-step workflows. Some reports require five passes out of five.",
+   "limits": "Pass^5 and single-pass results are very different. Check which one is quoted.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "status": "Verified scores"
+  },
+  {
+   "id": "swe-sweep",
+   "name": "SWE-sweep",
+   "measures": "Very hard software engineering tasks.",
+   "method": "Reported per harness.",
+   "limits": "The harness can double the score. Never quote a number without it.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "status": "Verified scores"
+  },
+  {
+   "id": "terminal-bench-science",
+   "name": "Terminal-Bench Science",
+   "measures": "Scientific research tasks in a terminal.",
+   "method": "An early release, version 0.1.",
+   "limits": "A 0.1 version is likely to change.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "status": "Verified scores"
+  },
+  {
+   "id": "graphwalks",
+   "name": "GraphWalks",
+   "measures": "Reasoning over very long inputs.",
+   "method": "The model follows edges in a large graph written into the prompt. Scored by F1.",
+   "limits": "Synthetic. It shows whether the model can use its context, not whether it understands a long document.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "status": "Verified scores"
+  },
+  {
+   "id": "benchcad",
+   "name": "BenchCAD",
+   "measures": "Visual and spatial reasoning for engineering design.",
+   "method": "The model works with CAD drawings and code. Version 2.1 allows tools.",
+   "limits": "A narrow domain. Tool access matters.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "status": "Verified scores"
+  },
+  {
+   "id": "matharena-apex",
+   "name": "MathArena Apex",
+   "measures": "Very hard, recent competition mathematics.",
+   "method": "Uses problems chosen because earlier models failed them.",
+   "limits": "Small set, and hard by design, so scores look low.",
+   "url": "https://api-docs.deepseek.com/updates",
+   "status": "Verified scores"
+  },
+  {
+   "id": "aa-index",
+   "name": "Artificial Analysis Intelligence Index",
+   "measures": "A composite of several evaluations.",
+   "method": "A weighted average run by an independent company.",
+   "limits": "Weights and contents change between versions. A composite hides trade-offs.",
+   "url": "https://artificialanalysis.ai/",
+   "status": "Verified scores"
+  },
+  {
+   "id": "aa-omniscience",
+   "name": "AA-Omniscience",
+   "measures": "How often a model states something false instead of declining.",
+   "method": "Artificial Analysis measures correct, wrong and declined answers.",
+   "limits": "Depends on effort level and on how declining is counted.",
+   "url": "https://artificialanalysis.ai/",
+   "status": "Verified scores"
+  },
+  {
+   "id": "voice-latency",
+   "name": "Voice time to first audio",
+   "measures": "Delay before a voice agent starts to speak.",
+   "method": "Seconds from the end of the user's turn to the first audio.",
+   "limits": "Depends on region, network and effort. Report a distribution, not one number.",
+   "url": "https://artificialanalysis.ai/speech-to-speech",
+   "status": "Verified scores"
+  },
+  {
+   "id": "covert-answers",
+   "name": "Covert answer use",
+   "measures": "Whether a model admits to using a leaked answer.",
+   "method": "An answer is left where the model can find it. The test checks whether it uses it silently.",
+   "limits": "Internal to Anthropic and not reproducible from outside.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "status": "Verified scores"
+  }
+ ],
+ "scores": [
+  {
+   "group": "tb41-anthropic",
+   "benchmark": "terminal-bench",
+   "version": "4.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Opus 5.6",
+   "score": 73.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "tb41-anthropic",
+   "benchmark": "terminal-bench",
+   "version": "4.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Sonnet 5.6",
+   "score": 67.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "tb41-anthropic",
+   "benchmark": "terminal-bench",
+   "version": "4.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "GPT-6.3 Astra",
+   "score": 67.3,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "tb41-anthropic",
+   "benchmark": "terminal-bench",
+   "version": "4.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini 4 Neon",
+   "score": 65.2,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "tb41-anthropic",
+   "benchmark": "terminal-bench",
+   "version": "4.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini Helium",
+   "score": 60.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "tb41-openai",
+   "benchmark": "terminal-bench",
+   "version": "4.1 (Artificial Analysis run)",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "agentic",
+    "coding",
+    "cost"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "GPT-6.3 Astra",
+   "score": 67.3,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Gemini 4 Neon scores 61.2 here and 65.2 in Anthropic's table. Same benchmark version, different publication and setup.",
+   "cost_per_task": 4.4
+  },
+  {
+   "group": "tb41-openai",
+   "benchmark": "terminal-bench",
+   "version": "4.1 (Artificial Analysis run)",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "agentic",
+    "coding",
+    "cost"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Claude Opus 5.5",
+   "score": 65.8,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Gemini 4 Neon scores 61.2 here and 65.2 in Anthropic's table. Same benchmark version, different publication and setup.",
+   "cost_per_task": 14.3
+  },
+  {
+   "group": "tb41-openai",
+   "benchmark": "terminal-bench",
+   "version": "4.1 (Artificial Analysis run)",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "agentic",
+    "coding",
+    "cost"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Claude Fable 5.2",
+   "score": 65.8,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Gemini 4 Neon scores 61.2 here and 65.2 in Anthropic's table. Same benchmark version, different publication and setup.",
+   "cost_per_task": 49.98
+  },
+  {
+   "group": "tb41-openai",
+   "benchmark": "terminal-bench",
+   "version": "4.1 (Artificial Analysis run)",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "agentic",
+    "coding",
+    "cost"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Gemini 4 Neon",
+   "score": 61.2,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Gemini 4 Neon scores 61.2 here and 65.2 in Anthropic's table. Same benchmark version, different publication and setup.",
+   "cost_per_task": 5.82
+  },
+  {
+   "group": "fc2-anthropic",
+   "benchmark": "frontiercode",
+   "version": "2.0 Main",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "coding"
+   ],
+   "conditions": "Xhigh effort",
+   "model": "Claude Opus 5.6",
+   "score": 57.6,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "fc2-anthropic",
+   "benchmark": "frontiercode",
+   "version": "2.0 Main",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "coding"
+   ],
+   "conditions": "Xhigh effort",
+   "model": "Claude Sonnet 5.6",
+   "score": 52.1,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "fc2-anthropic",
+   "benchmark": "frontiercode",
+   "version": "2.0 Main",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "coding"
+   ],
+   "conditions": "High effort",
+   "model": "Gemini 4 Neon",
+   "score": 46.2,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "fc2-anthropic",
+   "benchmark": "frontiercode",
+   "version": "2.0 Main",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "GPT-6.3 Astra",
+   "score": 44.1,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "fc2-anthropic",
+   "benchmark": "frontiercode",
+   "version": "2.0 Main",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "coding"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini Helium",
+   "score": 37.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Vendor-published comparison that includes the vendor's own model."
+  },
+  {
+   "group": "ab15-anthropic",
+   "benchmark": "automationbench",
+   "version": "1.5",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini 4 Neon",
+   "score": 71.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "The publishing vendor's model is not first here."
+  },
+  {
+   "group": "ab15-anthropic",
+   "benchmark": "automationbench",
+   "version": "1.5",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Opus 5.6",
+   "score": 63.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "The publishing vendor's model is not first here."
+  },
+  {
+   "group": "ab15-anthropic",
+   "benchmark": "automationbench",
+   "version": "1.5",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini Helium",
+   "score": 52.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "The publishing vendor's model is not first here."
+  },
+  {
+   "group": "ab15-anthropic",
+   "benchmark": "automationbench",
+   "version": "1.5",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Sonnet 5.6",
+   "score": 50.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "The publishing vendor's model is not first here."
+  },
+  {
+   "group": "ab15-anthropic",
+   "benchmark": "automationbench",
+   "version": "1.5",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "GPT-6.3 Astra",
+   "score": 45.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "The publishing vendor's model is not first here."
+  },
+  {
+   "group": "aa51-anthropic",
+   "benchmark": "aa-index",
+   "version": "5.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Opus 5.6",
+   "score": 65,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "A composite index, so it hides which skills differ."
+  },
+  {
+   "group": "aa51-anthropic",
+   "benchmark": "aa-index",
+   "version": "5.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "GPT-6.3 Astra",
+   "score": 61,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "A composite index, so it hides which skills differ."
+  },
+  {
+   "group": "aa51-anthropic",
+   "benchmark": "aa-index",
+   "version": "5.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Sonnet 5.6",
+   "score": 59,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "A composite index, so it hides which skills differ."
+  },
+  {
+   "group": "aa51-anthropic",
+   "benchmark": "aa-index",
+   "version": "5.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini 4 Neon",
+   "score": 59,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "A composite index, so it hides which skills differ."
+  },
+  {
+   "group": "aa51-anthropic",
+   "benchmark": "aa-index",
+   "version": "5.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini Helium",
+   "score": 55,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "A composite index, so it hides which skills differ."
+  },
+  {
+   "group": "tbs-anthropic",
+   "benchmark": "terminal-bench-science",
+   "version": "0.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning",
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Opus 5.6",
+   "score": 79.3,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tbs-anthropic",
+   "benchmark": "terminal-bench-science",
+   "version": "0.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning",
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "GPT-6.3 Astra",
+   "score": 78.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tbs-anthropic",
+   "benchmark": "terminal-bench-science",
+   "version": "0.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning",
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Sonnet 5.6",
+   "score": 74.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tbs-anthropic",
+   "benchmark": "terminal-bench-science",
+   "version": "0.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning",
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini 4 Neon",
+   "score": 70.5,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tbs-anthropic",
+   "benchmark": "terminal-bench-science",
+   "version": "0.1",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reasoning",
+    "agentic"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Gemini Helium",
+   "score": 61.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "graphwalks-google",
+   "benchmark": "graphwalks",
+   "version": "256k to 1M tokens",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "long-context"
+   ],
+   "conditions": "BFS F1 over 256k to 1M tokens, as published by Google.",
+   "model": "Gemini Helium",
+   "score": 86.8,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Only two models from one vendor. It shows progress, not a ranking."
+  },
+  {
+   "group": "graphwalks-google",
+   "benchmark": "graphwalks",
+   "version": "256k to 1M tokens",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "long-context"
+   ],
+   "conditions": "BFS F1 over 256k to 1M tokens, as published by Google.",
+   "model": "Gemini Hydrogen",
+   "score": 58.5,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Only two models from one vendor. It shows progress, not a ranking."
+  },
+  {
+   "group": "hled-google",
+   "benchmark": "hle",
+   "version": "HLE-Diamond",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Xhigh thinking level.",
+   "model": "Gemini Helium",
+   "score": 64.7,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "HLE-Diamond is a variant. Do not compare it with scores on the original HLE."
+  },
+  {
+   "group": "hled-google",
+   "benchmark": "hle",
+   "version": "HLE-Diamond",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Xhigh thinking level.",
+   "model": "Gemini Hydrogen",
+   "score": 58.8,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "HLE-Diamond is a variant. Do not compare it with scores on the original HLE."
+  },
+  {
+   "group": "sweep-google",
+   "benchmark": "swe-sweep",
+   "version": "mini-SWE harness",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "coding",
+    "agentic"
+   ],
+   "conditions": "mini-SWE harness, xhigh thinking level.",
+   "model": "Gemini Helium",
+   "score": 9.1,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "With the Antigravity CLI harness the same models are reported at 18.9 and 13.5."
+  },
+  {
+   "group": "sweep-google",
+   "benchmark": "swe-sweep",
+   "version": "mini-SWE harness",
+   "reporter": "Google",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18",
+   "dimension": [
+    "coding",
+    "agentic"
+   ],
+   "conditions": "mini-SWE harness, xhigh thinking level.",
+   "model": "Gemini Hydrogen",
+   "score": 5.3,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "With the Antigravity CLI harness the same models are reported at 18.9 and 13.5."
+  },
+  {
+   "group": "benchcad-anthropic",
+   "benchmark": "benchcad",
+   "version": "2.1 with tools",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "multimodal"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Opus 5.6",
+   "score": 91.4,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Only the publishing vendor's models have scores."
+  },
+  {
+   "group": "benchcad-anthropic",
+   "benchmark": "benchcad",
+   "version": "2.1 with tools",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "multimodal"
+   ],
+   "conditions": "Each model's highest reported effort setting, as published by Anthropic.",
+   "model": "Claude Sonnet 5.6",
+   "score": 82.0,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "Only the publishing vendor's models have scores."
+  },
+  {
+   "group": "tb21-deepseek",
+   "benchmark": "terminal-bench",
+   "version": "2.1",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "V4 Flash (31 Jul)",
+   "score": 82.7,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "One vendor's models over time. The later 4.0 and 4.1 versions are much harder, so these numbers do not carry over."
+  },
+  {
+   "group": "tb21-deepseek",
+   "benchmark": "terminal-bench",
+   "version": "2.1",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "V4 Flash Vision Exp (21 Aug)",
+   "score": 83.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "One vendor's models over time. The later 4.0 and 4.1 versions are much harder, so these numbers do not carry over."
+  },
+  {
+   "group": "tb21-deepseek",
+   "benchmark": "terminal-bench",
+   "version": "2.1",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "V4 Pro (13 Aug)",
+   "score": 87.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "One vendor's models over time. The later 4.0 and 4.1 versions are much harder, so these numbers do not carry over."
+  },
+  {
+   "group": "tb21-deepseek",
+   "benchmark": "terminal-bench",
+   "version": "2.1",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "agentic",
+    "coding"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "V4.1 Flash (10 Sep)",
+   "score": 90.6,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "One vendor's models over time. The later 4.0 and 4.1 versions are much harder, so these numbers do not carry over."
+  },
+  {
+   "group": "gpqa-deepseek",
+   "benchmark": "gpqa",
+   "version": "Diamond",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "DeepSeek V4.1 Flash",
+   "score": 90.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "gpqa-qwen",
+   "benchmark": "gpqa",
+   "version": "Diamond (Qwen model card)",
+   "reporter": "Alibaba Qwen",
+   "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "date": "2026-12-07",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Marked with an unexplained asterisk on the model card.",
+   "model": "Qwen4-35B-A3B",
+   "score": 86.9,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "apex-deepseek",
+   "benchmark": "matharena-apex",
+   "version": "September 2026",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-09-10",
+   "dimension": [
+    "math"
+   ],
+   "conditions": "As published in the DeepSeek changelog.",
+   "model": "DeepSeek V4.1 Flash",
+   "score": 65.6,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": "One model only. No like-for-like maths comparison has been verified yet."
+  },
+  {
+   "group": "hle-deepseek",
+   "benchmark": "hle",
+   "version": "Original, no tools",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-10-17",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Without tools.",
+   "model": "V4 Pro (13 Aug)",
+   "score": 42.7,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "hle-deepseek",
+   "benchmark": "hle",
+   "version": "Original, no tools",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-10-17",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Without tools.",
+   "model": "V4.1 Flash (10 Sep)",
+   "score": 36.8,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "hle-deepseek",
+   "benchmark": "hle",
+   "version": "Original, no tools",
+   "reporter": "DeepSeek",
+   "source": "https://api-docs.deepseek.com/updates",
+   "date": "2026-10-17",
+   "dimension": [
+    "reasoning"
+   ],
+   "conditions": "Without tools.",
+   "model": "V4.1 Flash (17 Oct)",
+   "score": 42.6,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tauvoice-ls",
+   "benchmark": "tau-bench",
+   "version": "τ-Voice 2.0",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "voice",
+    "agentic"
+   ],
+   "conditions": "As reported by Latent Space.",
+   "model": "GPT-Live-1.2",
+   "score": 89.1,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tauvoice-ls",
+   "benchmark": "tau-bench",
+   "version": "τ-Voice 2.0",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "voice",
+    "agentic"
+   ],
+   "conditions": "As reported by Latent Space.",
+   "model": "Inkling 2",
+   "score": 88.4,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "tauvoice-ls",
+   "benchmark": "tau-bench",
+   "version": "τ-Voice 2.0",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "voice",
+    "agentic"
+   ],
+   "conditions": "As reported by Latent Space.",
+   "model": "GPT-Live-1",
+   "score": 80.4,
+   "unit": "%",
+   "lower_is_better": false,
+   "note": ""
+  },
+  {
+   "group": "ttfa-ls",
+   "benchmark": "voice-latency",
+   "version": "December 2026",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "speed",
+    "voice"
+   ],
+   "conditions": "Time to first audio, as reported by Latent Space.",
+   "model": "Gemini 4 Live",
+   "score": 0.39,
+   "unit": "s",
+   "lower_is_better": true,
+   "note": "Measured by a third party. Your region and network will change it."
+  },
+  {
+   "group": "ttfa-ls",
+   "benchmark": "voice-latency",
+   "version": "December 2026",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "speed",
+    "voice"
+   ],
+   "conditions": "Time to first audio, as reported by Latent Space.",
+   "model": "GPT-Live-1.2",
+   "score": 1.4,
+   "unit": "s",
+   "lower_is_better": true,
+   "note": "Measured by a third party. Your region and network will change it."
+  },
+  {
+   "group": "aaidx-cost",
+   "benchmark": "aa-index",
+   "version": "5.0.2",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "cost",
+    "reasoning"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Claude Fable 5.2",
+   "score": 64.8,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "Version 5.0.2. Scores from version 5.1 are on a different scale.",
+   "cost_per_task": 26.54
+  },
+  {
+   "group": "aaidx-cost",
+   "benchmark": "aa-index",
+   "version": "5.0.2",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "cost",
+    "reasoning"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "GPT-6.3 Astra",
+   "score": 64.0,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "Version 5.0.2. Scores from version 5.1 are on a different scale.",
+   "cost_per_task": 6.13
+  },
+  {
+   "group": "aaidx-cost",
+   "benchmark": "aa-index",
+   "version": "5.0.2",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "cost",
+    "reasoning"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Gemini 4 Neon",
+   "score": 61.5,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "Version 5.0.2. Scores from version 5.1 are on a different scale.",
+   "cost_per_task": 6.44
+  },
+  {
+   "group": "aaidx-cost",
+   "benchmark": "aa-index",
+   "version": "5.0.2",
+   "reporter": "OpenAI",
+   "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "date": "2026-12-11",
+   "dimension": [
+    "cost",
+    "reasoning"
+   ],
+   "conditions": "Run by Artificial Analysis, as published by OpenAI.",
+   "model": "Claude Opus 5.5",
+   "score": 59.1,
+   "unit": "index",
+   "lower_is_better": false,
+   "note": "Version 5.0.2. Scores from version 5.1 are on a different scale.",
+   "cost_per_task": 10.04
+  },
+  {
+   "group": "omni-ls",
+   "benchmark": "aa-omniscience",
+   "version": "Xhigh effort",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Hallucination rate at xhigh effort, as reported by Latent Space.",
+   "model": "Gemini Hydrogen",
+   "score": 8,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Helium scores higher on general benchmarks but hallucinates more here. One number never tells the whole story."
+  },
+  {
+   "group": "omni-ls",
+   "benchmark": "aa-omniscience",
+   "version": "Xhigh effort",
+   "reporter": "Latent Space",
+   "source": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days",
+   "date": "2026-12-19",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Hallucination rate at xhigh effort, as reported by Latent Space.",
+   "model": "Gemini Helium",
+   "score": 18,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Helium scores higher on general benchmarks but hallucinates more here. One number never tells the whole story."
+  },
+  {
+   "group": "covert-anthropic",
+   "benchmark": "covert-answers",
+   "version": "December 2026",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Share of runs that used a leaked answer without saying so. Internal Anthropic test.",
+   "model": "Claude Opus 5.6",
+   "score": 3.3,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Internal test, not reproducible from outside."
+  },
+  {
+   "group": "covert-anthropic",
+   "benchmark": "covert-answers",
+   "version": "December 2026",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Share of runs that used a leaked answer without saying so. Internal Anthropic test.",
+   "model": "Claude Sonnet 5.6",
+   "score": 3.3,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Internal test, not reproducible from outside."
+  },
+  {
+   "group": "covert-anthropic",
+   "benchmark": "covert-answers",
+   "version": "December 2026",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Share of runs that used a leaked answer without saying so. Internal Anthropic test.",
+   "model": "Claude Sonnet 5.5",
+   "score": 11.7,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Internal test, not reproducible from outside."
+  },
+  {
+   "group": "covert-anthropic",
+   "benchmark": "covert-answers",
+   "version": "December 2026",
+   "reporter": "Anthropic",
+   "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "dimension": [
+    "reliability"
+   ],
+   "conditions": "Share of runs that used a leaked answer without saying so. Internal Anthropic test.",
+   "model": "Claude Opus 5.5",
+   "score": 17.3,
+   "unit": "%",
+   "lower_is_better": true,
+   "note": "Internal test, not reproducible from outside."
+  }
+ ]
+}

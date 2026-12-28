@@ -1,0 +1,2055 @@
+{
+ "Lite": {
+  "history": [
+   {
+    "date": "2023-10-10",
+    "name": "RAG + ChatGPT 3.5",
+    "score": 0.33
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + SWE-Llama 13B",
+    "score": 1.0
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + SWE-Llama 7B",
+    "score": 1.33
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + Claude 2",
+    "score": 3.0
+   },
+   {
+    "date": "2024-04-02",
+    "name": "RAG + Claude 3 Opus",
+    "score": 4.33
+   },
+   {
+    "date": "2024-04-02",
+    "name": "SWE-agent + Claude 3 Opus",
+    "score": 11.67
+   },
+   {
+    "date": "2024-04-02",
+    "name": "SWE-agent + GPT 4 (1106)",
+    "score": 18.0
+   },
+   {
+    "date": "2024-05-09",
+    "name": "Amazon Q Developer Agent (v20240430-dev)",
+    "score": 20.33
+   },
+   {
+    "date": "2024-05-23",
+    "name": "Aider + GPT 4o & Claude 3 Opus",
+    "score": 26.33
+   },
+   {
+    "date": "2024-06-04",
+    "name": "CodeR + GPT 4 (1106)",
+    "score": 28.33
+   },
+   {
+    "date": "2024-06-17",
+    "name": "Factory Code Droid",
+    "score": 31.33
+   },
+   {
+    "date": "2024-06-22",
+    "name": "Alibaba Lingma Agent",
+    "score": 33.0
+   },
+   {
+    "date": "2024-06-27",
+    "name": "AbanteAI MentatBot + GPT 4o (2024-05-13)",
+    "score": 38.0
+   },
+   {
+    "date": "2024-07-02",
+    "name": "CodeStory Aide + Mixed Models",
+    "score": 43.0
+   },
+   {
+    "date": "2024-11-22",
+    "name": "devlo",
+    "score": 47.33
+   },
+   {
+    "date": "2024-11-27",
+    "name": "Globant Code Fixer Agent",
+    "score": 48.33
+   },
+   {
+    "date": "2024-12-08",
+    "name": "Gru(2024-12-08)",
+    "score": 48.67
+   },
+   {
+    "date": "2024-12-20",
+    "name": "Blackbox AI Agent",
+    "score": 49.0
+   },
+   {
+    "date": "2025-01-14",
+    "name": "Isoform",
+    "score": 55.0
+   },
+   {
+    "date": "2025-04-25",
+    "name": "Refact.ai Agent",
+    "score": 60.0
+   },
+   {
+    "date": "2025-06-25",
+    "name": "ExpeRepair-v1.0 + Claude 4 Sonnet",
+    "score": 60.33
+   }
+  ],
+  "latest": "2025-09-11",
+  "same_harness": [],
+  "submissions": 84,
+  "top": [
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-06-25",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250514",
+     "o3-mini",
+     "o4-mini"
+    ],
+    "name": "ExpeRepair-v1.0 + Claude 4 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "",
+    "score": 60.33,
+    "url": "https://github.com/ExpeRepair/ExpeRepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-04-25",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219",
+     "o4-mini"
+    ],
+    "name": "Refact.ai Agent",
+    "open_model": false,
+    "open_system": true,
+    "org": "Refact.ai",
+    "score": 60.0,
+    "url": "https://refact.ai"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-09-06",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250514"
+    ],
+    "name": "KGCompass + Claude 4 Sonnet (20250514)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GLEAM-Lab",
+    "score": 58.33,
+    "url": "https://github.com/GLEAM-Lab/KGCompass"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-26",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250514"
+    ],
+    "name": "SWE-agent + Claude 4 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 56.67,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-01-14",
+    "harness": null,
+    "models": [],
+    "name": "Isoform",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 55.0,
+    "url": "https://www.isoform.ai"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-06-25",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219",
+     "gemini-2.5-pro-preview-05-06"
+    ],
+    "name": "SemAgent_Multi-v1.0",
+    "open_model": false,
+    "open_system": false,
+    "org": "Columbia, SemAgent",
+    "score": 51.67,
+    "url": "https://arxiv.org/abs/2506.16650"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-09-11",
+    "harness": null,
+    "models": [
+     "claude-3.5-sonnet-20241022"
+    ],
+    "name": "Isea",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 51.33,
+    "url": null
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-09-01",
+    "harness": null,
+    "models": [
+     "Qwen3-Coder-30B-A3B-Instruct"
+    ],
+    "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
+    "open_model": true,
+    "open_system": true,
+    "org": "42-b3yond-6ug",
+    "score": 49.67,
+    "url": "https://github.com/sherdencooper/R2E-Gym"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2024-12-20",
+    "harness": null,
+    "models": [],
+    "name": "Blackbox AI Agent",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 49.0,
+    "url": "https://www.blackbox.ai/"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-28",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219",
+     "claude-3-5-haiku-20241022",
+     "gemini-2.5-pro-preview-05-06",
+     "gemini-2.5-flash-preview-04-17",
+     "o4-mini-2025-04-16",
+     "gpt-4o-mini",
+     "text-embedding-3-small"
+    ],
+    "name": "Codev",
+    "open_model": false,
+    "open_system": false,
+    "org": "co-dev.ai",
+    "score": 49.0,
+    "url": "https://www.co-dev.ai"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2024-12-08",
+    "harness": null,
+    "models": [],
+    "name": "Gru(2024-12-08)",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 48.67,
+    "url": "https://gru.ai"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2024-11-27",
+    "harness": null,
+    "models": [],
+    "name": "Globant Code Fixer Agent",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 48.33,
+    "url": "https://ai.globant.com/us-en/"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-06-13",
+    "harness": null,
+    "models": [
+     "claude-3.5-sonnet-20241022",
+     "o3-mini",
+     "o4-mini"
+    ],
+    "name": "ExpeRepair-v1.0",
+    "open_model": false,
+    "open_system": true,
+    "org": "",
+    "score": 48.33,
+    "url": "https://github.com/ExpeRepair/ExpeRepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-02-26",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219"
+    ],
+    "name": "SWE-agent + Claude 3.7 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 48.0,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2024-11-22",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "devlo",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 47.33,
+    "url": "https://devlo.ai/?utm_source=swe-bench"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2025-02-05",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022",
+     "deepseek-reasoner"
+    ],
+    "name": "DARS Agent",
+    "open_model": false,
+    "open_system": true,
+    "org": "",
+    "score": 47.0,
+    "url": "https://github.com/darsagent/DARS-Agent"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-06-19",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "KGCompass + Claude 3.5 Sonnet (20241022)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GLEAM-Lab",
+    "score": 46.0,
+    "url": "https://github.com/GLEAM-Lab/KGCompass"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-09-01",
+    "harness": null,
+    "models": [
+     "Qwen3-Coder-30B-A3B-Instruct"
+    ],
+    "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
+    "open_model": true,
+    "open_system": true,
+    "org": "42-b3yond-6ug",
+    "score": 45.0,
+    "url": "https://github.com/sherdencooper/R2E-Gym"
+   },
+   {
+    "attempts": null,
+    "cost": null,
+    "date": "2024-12-07",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "Kodu-v1 + Claude-3.5 Sonnet (20241022)",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 44.67,
+    "url": "https://www.kodu.ai/"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-03-10",
+    "harness": null,
+    "models": [],
+    "name": "CodeFuse-CGM",
+    "open_model": true,
+    "open_system": true,
+    "org": "Ant Group",
+    "score": 44.0,
+    "url": "https://github.com/codefuse-ai/CodeFuse-CGM"
+   }
+  ]
+ },
+ "Multilingual": {
+  "history": [
+   {
+    "date": "2026-02-13",
+    "name": "GPT 5 mini",
+    "score": 39.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "DeepSeek V3.2",
+    "score": 59.0
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Claude 4.5 Haiku",
+    "score": 64.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "GPT 5.2 (high)",
+    "score": 66.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Claude 4.5 Sonnet",
+    "score": 67.0
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Kimi K2.5",
+    "score": 67.3
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Gemini 3 Pro",
+    "score": 68.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "GLM 5",
+    "score": 69.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Claude 4.5 Opus",
+    "score": 70.7
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Claude 4.6 Opus",
+    "score": 72.0
+   },
+   {
+    "date": "2026-02-13",
+    "name": "Gemini 3 Flash",
+    "score": 72.7
+   }
+  ],
+  "latest": "2026-02-20",
+  "same_harness": [
+   {
+    "attempts": "1",
+    "cost": 105.55067604999999,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gemini-3-flash"
+    ],
+    "name": "Gemini 3 Flash",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 72.7,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 198.892073,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-opus-4-6"
+    ],
+    "name": "Claude 4.6 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 72.0,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 250.06589275,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-opus-4-5-20251101"
+    ],
+    "name": "Claude 4.5 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 70.7,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 192.74231006,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "glm-5"
+    ],
+    "name": "GLM 5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Z.ai",
+    "score": 69.7,
+    "url": "https://z.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": 306.3256754,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gemini-3-pro"
+    ],
+    "name": "Gemini 3 Pro",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 68.7,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 30.05951837,
+    "date": "2026-02-16",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "minimax-2.5"
+    ],
+    "name": "MiniMax M2.5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Minimax",
+    "score": 68.3,
+    "url": "https://www.minimax.io"
+   },
+   {
+    "attempts": "1",
+    "cost": 207.85105504,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "kimi-k2.5"
+    ],
+    "name": "Kimi K2.5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Moonshot AI",
+    "score": 67.3,
+    "url": "https://moonshotai.github.io/Kimi-K2/"
+   },
+   {
+    "attempts": "1",
+    "cost": 200.8596708,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-sonnet-4-5-20250929"
+    ],
+    "name": "Claude 4.5 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 67.0,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 160.92329715,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gpt-5.2-2025-12-11"
+    ],
+    "name": "GPT 5.2 (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.7,
+    "url": "https://platform.openai.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 198.65146735,
+    "date": "2026-02-20",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gpt-5-2-codex"
+    ],
+    "name": "GPT 5.2 Codex",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.3,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 113.8470847,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "name": "Claude 4.5 Haiku",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 64.7,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 115.14765747,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "deepseek-v3.2"
+    ],
+    "name": "DeepSeek V3.2",
+    "open_model": true,
+    "open_system": true,
+    "org": "DeepSeek",
+    "score": 59.0,
+    "url": "https://api-docs.deepseek.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 15.489864099999998,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gpt-5-mini-2025-08-07"
+    ],
+    "name": "GPT 5 mini",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 39.7,
+    "url": "https://platform.openai.com"
+   }
+  ],
+  "submissions": 13,
+  "top": [
+   {
+    "attempts": "1",
+    "cost": 105.55067604999999,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gemini-3-flash"
+    ],
+    "name": "Gemini 3 Flash",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 72.7,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 198.892073,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-opus-4-6"
+    ],
+    "name": "Claude 4.6 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 72.0,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 250.06589275,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-opus-4-5-20251101"
+    ],
+    "name": "Claude 4.5 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 70.7,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 192.74231006,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "glm-5"
+    ],
+    "name": "GLM 5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Z.ai",
+    "score": 69.7,
+    "url": "https://z.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": 306.3256754,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gemini-3-pro"
+    ],
+    "name": "Gemini 3 Pro",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 68.7,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 30.05951837,
+    "date": "2026-02-16",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "minimax-2.5"
+    ],
+    "name": "MiniMax M2.5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Minimax",
+    "score": 68.3,
+    "url": "https://www.minimax.io"
+   },
+   {
+    "attempts": "1",
+    "cost": 207.85105504,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "kimi-k2.5"
+    ],
+    "name": "Kimi K2.5",
+    "open_model": true,
+    "open_system": true,
+    "org": "Moonshot AI",
+    "score": 67.3,
+    "url": "https://moonshotai.github.io/Kimi-K2/"
+   },
+   {
+    "attempts": "1",
+    "cost": 200.8596708,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-sonnet-4-5-20250929"
+    ],
+    "name": "Claude 4.5 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 67.0,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 160.92329715,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gpt-5.2-2025-12-11"
+    ],
+    "name": "GPT 5.2 (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.7,
+    "url": "https://platform.openai.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 198.65146735,
+    "date": "2026-02-20",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gpt-5-2-codex"
+    ],
+    "name": "GPT 5.2 Codex",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.3,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 113.8470847,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "name": "Claude 4.5 Haiku",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 64.7,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 115.14765747,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "deepseek-v3.2"
+    ],
+    "name": "DeepSeek V3.2",
+    "open_model": true,
+    "open_system": true,
+    "org": "DeepSeek",
+    "score": 59.0,
+    "url": "https://api-docs.deepseek.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 15.489864099999998,
+    "date": "2026-02-13",
+    "harness": "mini-SWE-agent 2.0.0a0",
+    "models": [
+     "gpt-5-mini-2025-08-07"
+    ],
+    "name": "GPT 5 mini",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 39.7,
+    "url": "https://platform.openai.com"
+   }
+  ]
+ },
+ "Multimodal": {
+  "history": [
+   {
+    "date": "2024-10-06",
+    "name": "Agentless + GPT 4o (2024-08-06)",
+    "score": 3.09
+   },
+   {
+    "date": "2024-10-06",
+    "name": "RAG + Claude 3.5 Sonnet",
+    "score": 5.03
+   },
+   {
+    "date": "2024-10-06",
+    "name": "RAG + GPT 4o (2024-08-06)",
+    "score": 6.0
+   },
+   {
+    "date": "2024-10-06",
+    "name": "Agentless + Claude 3.5 Sonnet",
+    "score": 6.19
+   },
+   {
+    "date": "2024-10-06",
+    "name": "SWE-agent JavaScript + GPT 4o (2024-08-06)",
+    "score": 9.28
+   },
+   {
+    "date": "2024-10-06",
+    "name": "SWE-agent Multimodal + Claude 3.5 Sonnet",
+    "score": 11.41
+   },
+   {
+    "date": "2024-10-06",
+    "name": "SWE-agent JavaScript + Claude Sonnet 3.5",
+    "score": 11.99
+   },
+   {
+    "date": "2024-10-06",
+    "name": "SWE-agent Multimodal + GPT 4o (2024-08-06)",
+    "score": 12.19
+   },
+   {
+    "date": "2025-02-26",
+    "name": "Agentless Lite + Claude-3.5 Sonnet",
+    "score": 25.34
+   },
+   {
+    "date": "2025-03-11",
+    "name": "Zencoder (2025-03-10)",
+    "score": 27.08
+   },
+   {
+    "date": "2025-03-25",
+    "name": "Globant Code Fixer Agent",
+    "score": 29.59
+   },
+   {
+    "date": "2025-04-01",
+    "name": "Zencoder (2025-04-01)",
+    "score": 30.56
+   },
+   {
+    "date": "2025-05-09",
+    "name": "OpenHands-Versa (Claude-3.7 Sonnet)",
+    "score": 31.33
+   },
+   {
+    "date": "2025-05-28",
+    "name": "OpenHands-Versa (Claude-Sonnet 4)",
+    "score": 34.43
+   },
+   {
+    "date": "2025-06-11",
+    "name": "Refact.ai Agent",
+    "score": 35.59
+   },
+   {
+    "date": "2025-07-01",
+    "name": "GUIRepair + o3 (2025-04-16)",
+    "score": 35.98
+   }
+  ],
+  "latest": "2025-11-17",
+  "same_harness": [],
+  "submissions": 22,
+  "top": [
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-07-01",
+    "harness": null,
+    "models": [
+     "o3-2025-04-16"
+    ],
+    "name": "GUIRepair + o3 (2025-04-16)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GUIRepair",
+    "score": 35.98,
+    "url": "https://sites.google.com/view/guirepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-11-17",
+    "harness": null,
+    "models": [
+     "o3-2025-04-16"
+    ],
+    "name": "Codefuse_Pycfuse_SVR",
+    "open_model": false,
+    "open_system": false,
+    "org": "Codefuse",
+    "score": 35.98,
+    "url": "https://github.com/codefuse-ai/codefuse-svr?tab=readme-ov-file"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-06-11",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet"
+    ],
+    "name": "Refact.ai Agent",
+    "open_model": false,
+    "open_system": true,
+    "org": "Refact.ai",
+    "score": 35.59,
+    "url": "https://refact.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-28",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250514"
+    ],
+    "name": "OpenHands-Versa (Claude-Sonnet 4)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenHands",
+    "score": 34.43,
+    "url": "https://github.com/adityasoni9998/OpenHands-Versa"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-31",
+    "harness": null,
+    "models": [
+     "o4-mini-2025-04-16"
+    ],
+    "name": "GUIRepair + o4-mini (2025-04-16)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GUIRepair",
+    "score": 33.85,
+    "url": "https://sites.google.com/view/guirepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-09",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219"
+    ],
+    "name": "OpenHands-Versa (Claude-3.7 Sonnet)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenHands",
+    "score": 31.33,
+    "url": "https://github.com/adityasoni9998/OpenHands-Versa"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-31",
+    "harness": null,
+    "models": [
+     "gpt-4.1-2025-04-14"
+    ],
+    "name": "GUIRepair + GPT 4.1 (2025-04-14)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GUIRepair",
+    "score": 31.14,
+    "url": "https://sites.google.com/view/guirepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-04-01",
+    "harness": null,
+    "models": [
+     "claude-3-7-sonnet-20250219"
+    ],
+    "name": "Zencoder (2025-04-01)",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 30.56,
+    "url": "https://zencoder.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-05-31",
+    "harness": null,
+    "models": [
+     "gpt-4o-2024-08-06"
+    ],
+    "name": "GUIRepair + GPT 4o (2024-08-06)",
+    "open_model": false,
+    "open_system": true,
+    "org": "GUIRepair",
+    "score": 30.37,
+    "url": "https://sites.google.com/view/guirepair"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-03-25",
+    "harness": null,
+    "models": [],
+    "name": "Globant Code Fixer Agent",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 29.59,
+    "url": "https://ai.globant.com/us-en/"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-03-11",
+    "harness": null,
+    "models": [],
+    "name": "Zencoder (2025-03-10)",
+    "open_model": false,
+    "open_system": false,
+    "org": "",
+    "score": 27.08,
+    "url": "https://zencoder.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-02-26",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "Agentless Lite + Claude-3.5 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "Agentless",
+    "score": 25.34,
+    "url": "https://github.com/sorendunn/Agentless-Lite"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [],
+    "name": "SWE-agent Multimodal + GPT 4o (2024-08-06)",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 12.19,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [],
+    "name": "SWE-agent + Claude Sonnet 3.5",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 12.19,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [],
+    "name": "SWE-agent JavaScript + Claude Sonnet 3.5",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 11.99,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [],
+    "name": "SWE-agent + GPT 4o (2024-08-06)",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 11.99,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "SWE-agent Multimodal + Claude 3.5 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 11.41,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [],
+    "name": "SWE-agent JavaScript + GPT 4o (2024-08-06)",
+    "open_model": false,
+    "open_system": true,
+    "org": "SWE-agent",
+    "score": 9.28,
+    "url": "https://github.com/SWE-agent/SWE-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [
+     "claude-3-5-sonnet-20241022"
+    ],
+    "name": "Agentless + Claude 3.5 Sonnet",
+    "open_model": false,
+    "open_system": true,
+    "org": "Agentless",
+    "score": 6.19,
+    "url": "https://github.com/OpenAutoCoder/Agentless"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2024-10-06",
+    "harness": null,
+    "models": [
+     "gpt-4o-2024-08-06"
+    ],
+    "name": "RAG + GPT 4o (2024-08-06)",
+    "open_model": false,
+    "open_system": true,
+    "org": "",
+    "score": 6.0,
+    "url": "https://github.com/SWE-bench/SWE-bench"
+   }
+  ]
+ },
+ "Verified": {
+  "history": [
+   {
+    "date": "2023-10-10",
+    "name": "RAG + ChatGPT 3.5",
+    "score": 0.4
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + SWE-Llama 13B",
+    "score": 1.2
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + SWE-Llama 7B",
+    "score": 1.4
+   },
+   {
+    "date": "2023-10-10",
+    "name": "RAG + Claude 2",
+    "score": 4.4
+   },
+   {
+    "date": "2024-04-02",
+    "name": "RAG + Claude 3 Opus",
+    "score": 7.0
+   },
+   {
+    "date": "2024-04-02",
+    "name": "SWE-agent + Claude 3 Opus",
+    "score": 15.8
+   },
+   {
+    "date": "2024-04-02",
+    "name": "SWE-agent + GPT 4 (1106)",
+    "score": 22.4
+   },
+   {
+    "date": "2024-05-09",
+    "name": "Amazon Q Developer Agent (v20240430-dev)",
+    "score": 25.6
+   },
+   {
+    "date": "2024-06-12",
+    "name": "MASAI + GPT 4o (2024-06-12)",
+    "score": 32.6
+   },
+   {
+    "date": "2024-06-17",
+    "name": "Factory Code Droid",
+    "score": 37.0
+   },
+   {
+    "date": "2024-06-28",
+    "name": "AutoCodeRover (v20240620) + GPT 4o (2024-05-13)",
+    "score": 38.4
+   },
+   {
+    "date": "2024-07-21",
+    "name": "Amazon Q Developer Agent (v20240719-dev)",
+    "score": 38.8
+   },
+   {
+    "date": "2024-08-20",
+    "name": "Honeycomb",
+    "score": 40.6
+   },
+   {
+    "date": "2024-08-24",
+    "name": "Gru(2024-08-24)",
+    "score": 45.2
+   },
+   {
+    "date": "2024-09-24",
+    "name": "Solver (2024-09-12)",
+    "score": 45.4
+   },
+   {
+    "date": "2024-10-22",
+    "name": "Tools + Claude 3.5 Sonnet (2024-10-22)",
+    "score": 49.0
+   },
+   {
+    "date": "2024-10-28",
+    "name": "Solver (2024-10-28)",
+    "score": 50.0
+   },
+   {
+    "date": "2024-10-29",
+    "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)",
+    "score": 53.0
+   },
+   {
+    "date": "2024-11-08",
+    "name": "devlo",
+    "score": 54.2
+   },
+   {
+    "date": "2024-12-02",
+    "name": "Amazon Q Developer Agent (v20241202-dev)",
+    "score": 55.0
+   },
+   {
+    "date": "2024-12-08",
+    "name": "Gru(2024-12-08)",
+    "score": 57.0
+   },
+   {
+    "date": "2024-12-13",
+    "name": "devlo",
+    "score": 58.2
+   },
+   {
+    "date": "2024-12-21",
+    "name": "CodeStory Midwit Agent + swe-search",
+    "score": 62.2
+   },
+   {
+    "date": "2025-01-10",
+    "name": "Blackbox AI Agent",
+    "score": 62.8
+   },
+   {
+    "date": "2025-01-17",
+    "name": "W&B Programmer O1 crosscheck5",
+    "score": 64.6
+   },
+   {
+    "date": "2025-03-16",
+    "name": "Augment Agent v0",
+    "score": 65.4
+   },
+   {
+    "date": "2025-04-15",
+    "name": "OpenHands",
+    "score": 65.8
+   },
+   {
+    "date": "2025-04-30",
+    "name": "Zencoder (2025-04-30)",
+    "score": 70.0
+   },
+   {
+    "date": "2025-05-15",
+    "name": "Refact.ai Agent",
+    "score": 70.4
+   },
+   {
+    "date": "2025-05-19",
+    "name": "TRAE",
+    "score": 70.6
+   },
+   {
+    "date": "2025-05-22",
+    "name": "Tools + Claude 4 Sonnet (2025-05-22)",
+    "score": 72.4
+   },
+   {
+    "date": "2025-05-22",
+    "name": "Tools + Claude 4 Opus (2025-05-22)",
+    "score": 73.2
+   },
+   {
+    "date": "2025-06-03",
+    "name": "Refact.ai Agent + Claude 4 Sonnet + o4-mini",
+    "score": 74.4
+   },
+   {
+    "date": "2025-06-12",
+    "name": "TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro",
+    "score": 75.2
+   },
+   {
+    "date": "2025-08-04",
+    "name": "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
+    "score": 76.8
+   },
+   {
+    "date": "2025-09-28",
+    "name": "TRAE + Doubao-Seed-Code",
+    "score": 78.8
+   },
+   {
+    "date": "2025-12-05",
+    "name": "Sonar Foundation Agent + Claude 4.5 Opus",
+    "score": 79.2
+   }
+  ],
+  "latest": "2026-02-26",
+  "same_harness": [
+   {
+    "attempts": "1",
+    "cost": 376.9539985,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-4-5-opus"
+    ],
+    "name": "Claude 4.5 Opus (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 76.8,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "1",
+    "cost": 177.98206539999998,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gemini-3-flash-preview"
+    ],
+    "name": "Gemini 3 Flash (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 75.8,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 36.644993922,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "minimax-m2.5"
+    ],
+    "name": "MiniMax M2.5 (high)",
+    "open_model": true,
+    "open_system": true,
+    "org": "Minimax",
+    "score": 75.8,
+    "url": "https://www.minimax.io"
+   },
+   {
+    "attempts": "1",
+    "cost": 275.76132225,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-opus-4-6"
+    ],
+    "name": "Claude 4.6 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 75.6,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "1",
+    "cost": 360.6224985,
+    "date": "2025-11-24",
+    "harness": "mini-SWE-agent 1.16.0",
+    "models": [
+     "claude-opus-4-5-20251101"
+    ],
+    "name": "Claude 4.5 Opus (20251101) (medium)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 74.4,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 229.978759475,
+    "date": "2025-11-18",
+    "harness": "mini-SWE-agent 1.15.0",
+    "models": [
+     "gemini-3-pro-preview"
+    ],
+    "name": "Gemini 3 Pro Preview (2025-11-18)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 74.2,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 267.19456811,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "glm-5"
+    ],
+    "name": "GLM 5 (high)",
+    "open_model": true,
+    "open_system": true,
+    "org": "Z-AI",
+    "score": 72.8,
+    "url": "https://z.ai"
+   },
+   {
+    "attempts": "1",
+    "cost": 236.78350885,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gpt-5-2"
+    ],
+    "name": "GPT 5.2 (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 72.8,
+    "url": "https://platform.openai.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 224.71194935,
+    "date": "2026-02-19",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gpt-5-2-codex"
+    ],
+    "name": "GPT 5.2 Codex",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 72.8,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 260.1295018,
+    "date": "2025-12-11",
+    "harness": "mini-SWE-agent 1.17.2",
+    "models": [
+     "gpt-5.2-2025-12-11"
+    ],
+    "name": "GPT 5.2 (2025-12-11) (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 71.8,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 328.9482492,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-sonnet-4-5-20250929"
+    ],
+    "name": "Claude 4.5 Sonnet (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 71.4,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "1",
+    "cost": 73.276870372,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "kimi-k2.5"
+    ],
+    "name": "Kimi K2.5 (high)",
+    "open_model": true,
+    "open_system": true,
+    "org": "Moonshot AI",
+    "score": 70.8,
+    "url": "https://moonshotai.github.io/Kimi-K2/"
+   },
+   {
+    "attempts": "1",
+    "cost": 279.16737045,
+    "date": "2025-09-29",
+    "harness": "mini-SWE-agent 1.13.3",
+    "models": [
+     "claude-sonnet-4-5-20250929"
+    ],
+    "name": "Claude 4.5 Sonnet (20250929)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 70.6,
+    "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 223.92324825,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "deepseek-v3.2"
+    ],
+    "name": "DeepSeek V3.2 (high)",
+    "open_model": true,
+    "open_system": true,
+    "org": "DeepSeek",
+    "score": 70.0,
+    "url": "https://api-docs.deepseek.com"
+   },
+   {
+    "attempts": "1",
+    "cost": 480.0099282,
+    "date": "2026-02-26",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gemini-3-pro-preview"
+    ],
+    "name": "Gemini 3 Pro",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 69.6,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 134.8337487,
+    "date": "2025-12-11",
+    "harness": "mini-SWE-agent 1.17.2",
+    "models": [
+     "gpt-5.2-2025-12-11"
+    ],
+    "name": "GPT 5.2 (2025-12-11)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 69.0,
+    "url": "https://platform.openai.com/docs/models/"
+   },
+   {
+    "attempts": "1",
+    "cost": 565.6352234999999,
+    "date": "2025-08-02",
+    "harness": "mini-SWE-agent 1.0.0",
+    "models": [
+     "claude-4-opus-20250514"
+    ],
+    "name": "Claude 4 Opus (20250514)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 67.6,
+    "url": "https://www.anthropic.com/news/claude-4"
+   },
+   {
+    "attempts": "1",
+    "cost": 165.46221805000002,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-haiku-4-5-20251001"
+    ],
+    "name": "Claude 4.5 Haiku (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 66.6,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "1",
+    "cost": 153.07773625000002,
+    "date": "2025-11-20",
+    "harness": "mini-SWE-agent 1.15.0",
+    "models": [
+     "gpt-5.1-2025-11-13"
+    ],
+    "name": "GPT 5.1 (2025-11-13) (medium)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.0,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   },
+   {
+    "attempts": "1",
+    "cost": 294.44117500000004,
+    "date": "2025-11-24",
+    "harness": "mini-SWE-agent 1.16.0",
+    "models": [
+     "gpt-5.1-codex"
+    ],
+    "name": "GPT 5.1 Codex (medium)",
+    "open_model": false,
+    "open_system": true,
+    "org": "OpenAI",
+    "score": 66.0,
+    "url": "https://platform.openai.com/docs/models/gpt-5"
+   }
+  ],
+  "submissions": 180,
+  "top": [
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-12-05",
+    "harness": null,
+    "models": [
+     "claude-opus-4-5"
+    ],
+    "name": "Sonar Foundation Agent + Claude 4.5 Opus",
+    "open_model": false,
+    "open_system": false,
+    "org": "Sonar",
+    "score": 79.2,
+    "url": "https://www.sonarsource.com"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-12-15",
+    "harness": null,
+    "models": [
+     "claude-opus-4-5-20251101"
+    ],
+    "name": "live-SWE-agent + Claude 4.5 Opus medium (20251101)",
+    "open_model": false,
+    "open_system": true,
+    "org": "UIUC",
+    "score": 79.2,
+    "url": "https://github.com/OpenAutoCoder/live-swe-agent"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-09-28",
+    "harness": null,
+    "models": [
+     "Doubao-Seed-Code",
+     "Doubao-Seed-1.6"
+    ],
+    "name": "TRAE + Doubao-Seed-Code",
+    "open_model": false,
+    "open_system": true,
+    "org": "ByteDance",
+    "score": 78.8,
+    "url": "https://github.com/bytedance/trae-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-11-20",
+    "harness": null,
+    "models": [
+     "gemini-3-pro-preview"
+    ],
+    "name": "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
+    "open_model": false,
+    "open_system": true,
+    "org": "UIUC",
+    "score": 77.4,
+    "url": "https://github.com/OpenAutoCoder/live-swe-agent"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-08-04",
+    "harness": null,
+    "models": [
+     "claude-sonnet-4-20250514"
+    ],
+    "name": "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
+    "open_model": false,
+    "open_system": false,
+    "org": "EPAM Systems, Inc.",
+    "score": 76.8,
+    "url": "https://www.epam.com/services/artificial-intelligence"
+   },
+   {
+    "attempts": "2",
+    "cost": null,
+    "date": "2025-09-02",
+    "harness": null,
+    "models": [
+     "claude-sonnet-4-20250514",
+     "gpt-5"
+    ],
+    "name": "Atlassian Rovo Dev (2025-09-02)",
+    "open_model": false,
+    "open_system": false,
+    "org": "Atlassian",
+    "score": 76.8,
+    "url": "https://www.atlassian.com/rovo-dev"
+   },
+   {
+    "attempts": "1",
+    "cost": 376.9539985,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-4-5-opus"
+    ],
+    "name": "Claude 4.5 Opus (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 76.8,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-08-19",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet",
+     "claude-4.1-opus",
+     "gpt-5-0807-global",
+     "gemini-2.5-pro-06-17"
+    ],
+    "name": "ACoder",
+    "open_model": false,
+    "open_system": false,
+    "org": "ACoder",
+    "score": 76.4,
+    "url": "https://github.com/ACoder-AI/ACoder"
+   },
+   {
+    "attempts": "1",
+    "cost": 177.98206539999998,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "gemini-3-flash-preview"
+    ],
+    "name": "Gemini 3 Flash (high)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Google DeepMind",
+    "score": 75.8,
+    "url": "https://ai.google.dev/gemini-api/docs/models"
+   },
+   {
+    "attempts": "1",
+    "cost": 36.644993922,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "minimax-m2.5"
+    ],
+    "name": "MiniMax M2.5 (high)",
+    "open_model": true,
+    "open_system": true,
+    "org": "Minimax",
+    "score": 75.8,
+    "url": "https://www.minimax.io"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-09-01",
+    "harness": null,
+    "models": [
+     "gpt-5",
+     "claude-sonnet-4-20250514"
+    ],
+    "name": "Warp",
+    "open_model": false,
+    "open_system": false,
+    "org": "Warp",
+    "score": 75.6,
+    "url": "https://www.warp.dev"
+   },
+   {
+    "attempts": "1",
+    "cost": 275.76132225,
+    "date": "2026-02-17",
+    "harness": "mini-SWE-agent 2.0.0",
+    "models": [
+     "claude-opus-4-6"
+    ],
+    "name": "Claude 4.6 Opus",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 75.6,
+    "url": "https://www.anthropic.com/claude"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-06-12",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250522",
+     "claude-4-opus-20250522",
+     "claude-3-7-sonnet-20250219",
+     "gemini-2.5-pro-preview-06-05"
+    ],
+    "name": "TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro",
+    "open_model": false,
+    "open_system": true,
+    "org": "TRAE",
+    "score": 75.2,
+    "url": "https://github.com/bytedance/trae-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-07-31",
+    "harness": null,
+    "models": [
+     "claude-sonnet-4-20250514"
+    ],
+    "name": "Harness AI",
+    "open_model": false,
+    "open_system": false,
+    "org": "Harness",
+    "score": 74.8,
+    "url": "https://www.harness.io/"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-11-03",
+    "harness": null,
+    "models": [
+     "claude-sonnet-4-5"
+    ],
+    "name": "Sonar Foundation Agent + Claude 4.5 Sonnet",
+    "open_model": false,
+    "open_system": false,
+    "org": "Sonar",
+    "score": 74.8,
+    "url": "https://www.sonarsource.com"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-07-20",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet-20250514"
+    ],
+    "name": "Lingxi-v1.5_claude-4-sonnet-20250514",
+    "open_model": false,
+    "open_system": true,
+    "org": "Lingxi",
+    "score": 74.6,
+    "url": "https://github.com/nimasteryang/Lingxi"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-09-15",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet",
+     "gpt-4.1"
+    ],
+    "name": "JoyCode + Claude 4 Sonnet + GPT-4.1",
+    "open_model": false,
+    "open_system": true,
+    "org": "JoyCode",
+    "score": 74.6,
+    "url": "https://github.com/jd-opensource/joycode-agent"
+   },
+   {
+    "attempts": "1",
+    "cost": null,
+    "date": "2025-06-03",
+    "harness": null,
+    "models": [
+     "claude-4-sonnet",
+     "o4-mini"
+    ],
+    "name": "Refact.ai Agent + Claude 4 Sonnet + o4-mini",
+    "open_model": false,
+    "open_system": true,
+    "org": "Refact.ai",
+    "score": 74.4,
+    "url": "https://refact.ai"
+   },
+   {
+    "attempts": "2+",
+    "cost": null,
+    "date": "2025-10-15",
+    "harness": null,
+    "models": [
+     "gpt-5-2025-08-07"
+    ],
+    "name": "Prometheus-v1.2.1 + GPT-5",
+    "open_model": false,
+    "open_system": true,
+    "org": "EuniAI, Delysium",
+    "score": 74.4,
+    "url": "https://euni.ai/"
+   },
+   {
+    "attempts": "1",
+    "cost": 360.6224985,
+    "date": "2025-11-24",
+    "harness": "mini-SWE-agent 1.16.0",
+    "models": [
+     "claude-opus-4-5-20251101"
+    ],
+    "name": "Claude 4.5 Opus (20251101) (medium)",
+    "open_model": false,
+    "open_system": true,
+    "org": "Anthropic",
+    "score": 74.4,
+    "url": "https://www.anthropic.com/news/claude-opus-4-5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+# Every source the pipeline reads. Only official feeds, public APIs and openly
+# licensed files belong here: no HTML scraping.
+#
+# tier:     official  = the organisation speaking about its own work
+#           press     = edited third-party reporting (shown as "Reported")
+#           community = discussion and opinion (shown as "Discussion")
+# schedule: frequent  = every collection run; daily = only the daily run
+# sections: which dashboard sections the source keeps fresh
+
+feeds:
+  - {id: openai-news, name: OpenAI News, org: OpenAI, tier: official, schedule: frequent, url: "https://openai.com/news/rss.xml", sections: [briefing, companies, models]}
+  - {id: deepmind-blog, name: Google DeepMind Blog, org: Google DeepMind, tier: official, schedule: frequent, url: "https://deepmind.google/blog/rss.xml", sections: [briefing, companies, models]}
+  - {id: google-ai-blog, name: "Google Blog: AI", org: Google DeepMind, tier: official, schedule: frequent, url: "https://blog.google/technology/ai/rss/", sections: [briefing, companies]}
+  - {id: huggingface-blog, name: Hugging Face Blog, org: Hugging Face, tier: official, schedule: frequent, url: "https://huggingface.co/blog/feed.xml", min_relevance: 4, sections: [briefing, companies]}
+  - {id: microsoft-research, name: Microsoft Research, org: Microsoft, tier: official, schedule: daily, url: "https://www.microsoft.com/en-us/research/feed/", min_relevance: 3, sections: [briefing, companies]}
+  - {id: agent-framework-blog, name: Microsoft Agent Framework Blog, org: Microsoft, tier: official, schedule: daily, url: "https://devblogs.microsoft.com/agent-framework/feed/", sections: [briefing, agents, companies]}
+  - {id: nvidia-developer, name: NVIDIA Technical Blog, org: NVIDIA, tier: official, schedule: daily, url: "https://developer.nvidia.com/blog/feed", min_relevance: 4, sections: [briefing, companies]}
+  - {id: aws-ml, name: AWS Machine Learning Blog, org: Amazon, tier: official, schedule: daily, url: "https://aws.amazon.com/blogs/machine-learning/feed/", min_relevance: 5, sections: [briefing, companies]}
+  - {id: mcp-blog, name: Model Context Protocol Blog, org: Model Context Protocol, tier: official, schedule: daily, url: "https://blog.modelcontextprotocol.io/index.xml", sections: [briefing, agents]}
+  - {id: metr, name: METR, org: METR, tier: official, schedule: daily, url: "https://metr.org/feed.xml", sections: [briefing, evaluation]}
+  - {id: latent-space, name: Latent Space, org: Latent Space, tier: press, schedule: daily, url: "https://www.latent.space/feed", min_relevance: 3, sections: [briefing]}
+  - {id: marktechpost, name: MarkTechPost, org: MarkTechPost, tier: press, schedule: daily, url: "https://www.marktechpost.com/feed/", min_relevance: 5, sections: [briefing]}
+  - {id: tldr-ai, name: TLDR AI, org: TLDR, tier: press, schedule: daily, url: "https://tldr.tech/api/rss/ai", min_relevance: 4, sections: [briefing]}
+  - {id: bens-bites, name: "Ben's Bites", org: "Ben's Bites", tier: press, schedule: daily, url: "https://www.bensbites.com/feed", min_relevance: 4, sections: [briefing]}
+  - {id: simon-willison, name: Simon Willison, org: Simon Willison, tier: community, schedule: daily, url: "https://simonwillison.net/atom/everything/", min_relevance: 5, sections: [briefing]}
+
+# Changelogs the publisher serves as Markdown for machine reading.
+markdown_changelogs:
+  - {id: claude-platform, name: Claude Platform release notes, org: Anthropic, tier: official, schedule: frequent, url: "https://platform.claude.com/docs/en/release-notes/overview.md", public_url: "https://platform.claude.com/docs/en/release-notes/overview", min_relevance: 3, sections: [briefing, models, agents, companies]}
+
+model_registry:
+  id: litellm-registry
+  name: LiteLLM model registry
+  schedule: frequent
+  url: "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+  public_url: "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json"
+  sections: [models]
+
+swebench:
+  id: swebench-leaderboard
+  name: SWE-bench leaderboard data
+  schedule: daily
+  url: "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json"
+  public_url: "https://www.swebench.com/"
+  sections: [benchmarks]
+
+arxiv:
+  id: arxiv
+  name: arXiv API
+  schedule: daily
+  url: "https://export.arxiv.org/api/query"
+  categories: [cs.CL, cs.AI, cs.SE, cs.MA, cs.SD, eess.AS]
+  max_results: 300
+  min_relevance: 6
+  keep: 40
+  sections: [papers, evaluation, voice]
+
+hf_papers:
+  id: hf-daily-papers
+  name: Hugging Face Daily Papers
+  schedule: daily
+  url: "https://huggingface.co/api/daily_papers"
+  min_relevance: 4
+  sections: [papers]
+
+hackernews:
+  id: hacker-news
+  name: Hacker News (Algolia API)
+  schedule: daily
+  url: "https://hn.algolia.com/api/v1/search_by_date"
+  queries: ["LLM evaluation", "AI agent", "MCP server"]
+  min_points: 60
+  min_relevance: 4
+  sections: [briefing]
+
+github:
+  id: github-api
+  name: GitHub REST API
+  schedule: daily
+  sections: [radar, agents]
+  search:
+    - {topic: agents, q: "topic:ai-agents"}
+    - {topic: agent-frameworks, q: "topic:agent-framework"}
+    - {topic: evaluation, q: "topic:llm-evaluation"}
+    - {topic: rag, q: "topic:rag"}
+    - {topic: voice, q: "topic:voice-ai"}
+    - {topic: serving, q: "topic:llm-serving"}
+    - {topic: observability, q: "topic:llm-observability"}
+    - {topic: mcp, q: "topic:mcp-server"}
+  per_query: 6
+  created_within_days: 120
+  min_stars: 150
+
+packages:
+  id: package-indexes
+  name: PyPI and npm
+  schedule: frequent
+  sections: [agents, evaluation, voice]
+  pypi: [openai-agents, claude-agent-sdk, google-adk, agent-framework, autogen-agentchat, semantic-kernel, langgraph, crewai, browser-use, openhands-ai, mini-swe-agent, mcp, a2a-sdk, pydantic-ai, smolagents, strands-agents, mem0ai, deepeval, ragas, langsmith, arize-phoenix, braintrust, mlflow, weave, trulens, inspect-ai, crfm-helm, lm-eval, langfuse, garak, pipecat-ai, livekit-agents, jiwer]
+  npm: [promptfoo, "@anthropic-ai/claude-code", "@openai/codex", "@letta-ai/letta-code"]

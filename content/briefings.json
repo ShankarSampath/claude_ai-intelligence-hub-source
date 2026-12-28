@@ -1,0 +1,1287 @@
+[
+ {
+  "covers": [
+   "anthropic monitors",
+   "control assessment"
+  ],
+  "id": "a926540619c256",
+  "headline": "METR finds gaps in how Anthropic monitors its internal agents",
+  "org": "METR",
+  "published": "2026-12-22T00:00:00Z",
+  "date_only": true,
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "source": "METR",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "eval",
+  "topics": [
+   "agents",
+   "trajectory",
+   "safety"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Shows which agent permissions and self-modifiable scaffolds defeat oversight."
+   },
+   "eval": {
+    "score": 10,
+    "why": "A worked example of red-teaming an agent monitoring system end to end."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "A rare independent test of real agent monitoring inside a frontier lab, with published attack success rates.",
+  "what": "METR researchers were embedded at Anthropic from 8 October to 11 December 2026 and tested whether internal agents could start unmonitored agents without being stopped. In the first round, 735 of 861 injected attacks (85%) got past both blocking classifiers, and human reviewers flagged none of the 861.",
+  "why": "Agent safety depends on the monitoring around the model as much as on the model. This is one of the few public measurements of that layer in a real deployment.",
+  "technical": "METR injected red-team trajectories into two layers: blocking classifiers that stop an action before it runs, and an asynchronous pipeline that scores transcripts afterwards. Median detection delay in the asynchronous layer was about 19 hours.",
+  "changed": "METR's February 2026 pilot found vulnerabilities but judged agents not yet able to exploit them. This report says it is no longer confident of that. METR did not assess whether the agents are motivated to misbehave.",
+  "implications": "Treat your monitor as a system under test. Build a small set of known-bad trajectories, inject them on a schedule, and track catch rate and time to detection. Keep monitor settings out of anything the agent can edit.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "covers": [
+   "opus 5.6",
+   "sonnet 5.6"
+  ],
+  "id": "af0e4e3a375e50",
+  "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+  "org": "Anthropic",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source": "Anthropic",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [
+   "coding-agents",
+   "benchmarks",
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Agentic coding and workflow scores are the headline claims, and API behaviour changes."
+   },
+   "eval": {
+    "score": 8,
+    "why": "Reports several agentic benchmarks with effort levels, and a covert-answer-use rate."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "New flagship and mid-tier models from a major lab.",
+  "what": "Anthropic released Claude Opus 5.6 at $4 input and $20 output per million tokens, and Claude Sonnet 5.6 at $2 and $10. Anthropic reports 73.0% for Opus 5.6 and 67.9% for Sonnet 5.6 on Terminal-Bench 4.1.",
+  "why": "Prices match the 5.5 models, so the question for a builder is whether quality at a given effort level improves enough to change defaults.",
+  "technical": "Thinking is always on, and the effort setting is the main control. Structured outputs can now stop with a new schema_enforcement_failed reason that callers must handle.",
+  "changed": "Anthropic reports Opus 5.6 at medium effort scoring 56% on FrontierCode 2.0, against 31% for Opus 5.5. Default effort for Sonnet 5.6 is medium, where Sonnet 5.5 defaulted to high.",
+  "implications": "Rerun your own evaluation set at two effort levels before switching. Compare cost per solved task, not cost per token, and add a handler for the new stop reason.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Claude Platform release notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview"
+   }
+  ]
+ },
+ {
+  "covers": [
+   "6.2 cyber"
+  ],
+  "id": "447711acbccf77",
+  "headline": "OpenAI limits GPT-6.2 Cyber to approved security organisations",
+  "org": "OpenAI",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "The Hacker News, citing OpenAI",
+  "source_id": "editorial",
+  "tier": "press",
+  "confidence": "reported",
+  "kind": "model",
+  "topics": [
+   "benchmarks",
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Agentic vulnerability research is the target use."
+   },
+   "eval": {
+    "score": 7,
+    "why": "Raises how to evaluate dangerous capabilities before release."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "A specialised model with restricted access.",
+  "what": "OpenAI released GPT-6.2 Cyber to a limited group of approved organisations. The Hacker News reports that it reached arbitrary code execution in 82.7% of cases against Google Chrome on ExploitBench PLUS.",
+  "why": "Access gating is now part of how labs release capable models, and the evidence for that decision is a capability evaluation.",
+  "technical": "The model is served through the Responses API for approved organisations and is aimed at vulnerability investigation and patch verification.",
+  "changed": "Lower access tiers get GPT-6 Astra and GPT-6.1 Sol with fewer refusals rather than this model.",
+  "implications": "You are unlikely to have access. Study the release as an example of a capability threshold being tied to an access decision.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "The Hacker News report",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+   },
+   {
+    "name": "OpenAI API changelog",
+    "url": "https://developers.openai.com/api/docs/changelog"
+   }
+  ]
+ },
+ {
+  "anchor": "voxtral-3-1",
+  "covers": [
+   "voxtral 3.1"
+  ],
+  "id": "1485cd146a8af9",
+  "headline": "Mistral previews the Voxtral 3.1 audio model family",
+  "org": "Mistral",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://docs.mistral.ai/resources/changelogs",
+  "source": "Mistral changelog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "voice",
+  "topics": [
+   "benchmarks",
+   "voice"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Useful as a component of voice agents."
+   },
+   "eval": {
+    "score": 4,
+    "why": "A new candidate to add to a speech comparison."
+   },
+   "voice": {
+    "score": 9,
+    "why": "New speech models available through an API."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "New speech model family from a major lab, in public preview.",
+  "what": "Mistral put the Voxtral 3.1 audio models into public preview on 21 December 2026. The changelog marks it as a major release but gives no benchmark figures.",
+  "why": "It adds a current alternative to test for transcription and speech generation.",
+  "technical": "The changelog entry covers models and API access only. Architecture and accuracy are not stated there.",
+  "changed": "It follows the Voxtral 3 family, which entered public preview on 20 October 2026.",
+  "implications": "Add it to a word error rate comparison on your own recordings before relying on any third-party ranking.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "covers": [
+   "gemini helium"
+  ],
+  "id": "0f88eb478762e3",
+  "headline": "Google releases Gemini Helium with a 1M-token context window",
+  "org": "Google DeepMind",
+  "published": "2026-12-18T00:00:00Z",
+  "date_only": true,
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "source": "Google",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [
+   "models",
+   "serving"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Built for tool calls and parallel subagent work, with a minimal thinking level for fast loops."
+   },
+   "eval": {
+    "score": 8,
+    "why": "Publishes harness and thinking level beside its scores, which makes them easier to interpret."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "New mid-priced model from a major lab with published benchmark conditions.",
+  "what": "Google released Gemini Helium at $1.50 input and $7.50 output per million tokens with a 1 million token context window. Google reports 86.8% on GraphWalks at 256k to 1M tokens, against 58.5% for Gemini Hydrogen.",
+  "why": "Long-context accuracy at this price affects whether an agent needs retrieval or can simply read everything.",
+  "technical": "Google reports most comparisons at the xhigh thinking level. The API brings back a minimal thinking level for latency-sensitive work.",
+  "changed": "On SWE-sweep with the mini-SWE harness, Google reports 9.1% against 5.3% for Gemini Hydrogen. The same model scores 18.9% with the Antigravity CLI harness, according to coverage of the model card.",
+  "implications": "Use the two SWE-sweep numbers as a teaching example: same model, same benchmark, double the score from a different harness. Always record the harness.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "NeuralTrust summary of the model card",
+    "url": "https://neuraltrust.ai/blog/gemini-helium"
+   }
+  ]
+ },
+ {
+  "anchor": "gpt-live-1-2",
+  "covers": [
+   "gpt-live-1.2"
+  ],
+  "id": "6a8bde82ef71e1",
+  "headline": "OpenAI adds live video input to GPT-Live-1.2",
+  "org": "OpenAI",
+  "published": "2026-12-18T00:00:00Z",
+  "date_only": true,
+  "url": "https://developers.openai.com/api/docs/changelog",
+  "source": "OpenAI API changelog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "voice",
+  "topics": [
+   "voice"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Voice sessions can now see a camera or screen."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Third parties report results on task-based and full-duplex voice benchmarks."
+   },
+   "voice": {
+    "score": 10,
+    "why": "Directly changes what a real-time voice agent can do."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "Extends a full-duplex voice API to live video.",
+  "what": "GPT-Live-1.2 accepts live video input during voice sessions, adds ten built-in voices, and adds an optional speech_eagerness setting. Latent Space reports 89.1% on τ-Voice 2.0, up from 80.4%.",
+  "why": "A voice agent that can see a screen can guide a user through a task instead of asking them to describe it.",
+  "technical": "The session stays open in both directions, so the model listens while it speaks. The speech_eagerness setting influences how readily it takes a turn.",
+  "changed": "GPT-Live-1.1 had arrived on 19 November 2026. Reported time to first audio for 1.2 is 1.40 seconds, slower than several rivals on the same index.",
+  "implications": "If you build voice agents, sweep speech_eagerness against a fixed set of interruptions and measure false cut-offs and response delay together.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Latent Space coverage, republished",
+    "url": "https://news.lavx.hu/article/gpt-live-1-2-tops-voice-benchmarks-as-three-labs-ship-duplex-ai-in-three-days"
+   }
+  ]
+ },
+ {
+  "anchor": "mistral-5",
+  "covers": [
+   "mistral 5"
+  ],
+  "id": "c32280121a46fb",
+  "headline": "Mistral 5 Nano and Mistral 5 Flash enter public preview",
+  "org": "Mistral",
+  "published": "2026-12-17T00:00:00Z",
+  "date_only": true,
+  "url": "https://docs.mistral.ai/resources/changelogs",
+  "source": "Mistral changelog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [],
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Low prices suit high-volume agent steps."
+   },
+   "eval": {
+    "score": 5,
+    "why": "New low-cost candidates for a comparison set."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "First models of a new generation from a major lab.",
+  "what": "Mistral put Mistral 5 Nano and Mistral 5 Flash into public preview on 17 December 2026. The LiteLLM registry lists a 1,048,576-token input limit for both.",
+  "why": "Small, cheap models with long context are the usual workhorses inside multi-step agents.",
+  "technical": "Latent Space describes both as mixture-of-experts models: 422B total and 24B active parameters for Flash, 95B and 7B for Nano.",
+  "changed": "They follow Mistral Large 4, which entered public preview on 6 October 2026.",
+  "implications": "Test Nano on routing and extraction steps where you now use a larger model, and measure the drop in task success.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "LiteLLM registry",
+    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json"
+   }
+  ]
+ },
+ {
+  "covers": [
+   "muse realtime voice"
+  ],
+  "id": "a9ef5d93b58dc7",
+  "headline": "Meta launches Muse Realtime Voice",
+  "org": "Meta",
+  "published": "2026-12-17T00:00:00Z",
+  "date_only": true,
+  "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+  "source": "Meta",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "voice",
+  "topics": [
+   "agents",
+   "voice",
+   "duplex",
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Hands work to a background agent while the conversation continues."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Another system to include in voice comparisons."
+   },
+   "voice": {
+    "score": 9,
+    "why": "A low-cost real-time voice option."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "New real-time voice model from a major lab.",
+  "what": "Meta released Muse Realtime Voice on 17 December 2026. MarkTechPost lists it at $0.02 per minute plus delegation tokens, with first audio in 0.88 seconds.",
+  "why": "Price per minute decides whether voice agents make sense for support and scheduling, and this is at the low end of what MarkTechPost lists.",
+  "technical": "It uses an asynchronous back end: the voice model keeps talking while a separate agent does the work.",
+  "changed": "It is one of several real-time voice launches within three days, alongside Google and OpenAI.",
+  "implications": "Prototype the split yourself: one fast conversational loop, one slow worker, and a rule for how results re-enter the conversation.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "MarkTechPost overview",
+    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
+   }
+  ]
+ },
+ {
+  "covers": [
+   "gemini live duplex",
+   "gemini live 1"
+  ],
+  "id": "cfcadceb784535",
+  "headline": "Google ships Gemini Live 1 and the full-duplex Gemini Live Duplex 1",
+  "org": "Google DeepMind",
+  "published": "2026-12-16T00:00:00Z",
+  "date_only": true,
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "source": "Google",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "voice",
+  "topics": [
+   "duplex",
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Can act as the front end for a tool-using agent."
+   },
+   "eval": {
+    "score": 5,
+    "why": "Reported at the top of a third-party speech-to-speech index."
+   },
+   "voice": {
+    "score": 10,
+    "why": "Full-duplex conversation is the core of natural voice agents."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "Full-duplex voice model from a major lab.",
+  "what": "Google launched Gemini Live 1 and Gemini Live Duplex 1 on 16 December 2026. MarkTechPost lists Duplex 1 at $0.09 per minute plus thinking tokens, with first audio in 0.58 seconds.",
+  "why": "Full-duplex models remove the walkie-talkie feel of voice agents, which is where many user complaints come from.",
+  "technical": "A full-duplex model processes incoming audio while it is speaking, so it can react to interruptions without a separate turn detector.",
+  "changed": "Artificial Analysis ranked Duplex 1 first on its speech-to-speech index at 90.9, according to Latent Space.",
+  "implications": "When you compare voice systems, add overlapping speech and background talk to your test calls. Clean, single-speaker audio hides the difference.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "MarkTechPost overview",
+    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/"
+   }
+  ]
+ },
+ {
+  "anchor": "agents-api-outcomes",
+  "id": "92684f1df6e2d7",
+  "headline": "OpenAI Agents API can check a session's outcome and ask for one revision",
+  "org": "OpenAI",
+  "published": "2026-12-14T00:00:00Z",
+  "date_only": true,
+  "url": "https://developers.openai.com/api/docs/changelog",
+  "source": "OpenAI API changelog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "agent",
+  "topics": [
+   "agents",
+   "evaluation"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Adds a built-in quality gate to hosted agent sessions."
+   },
+   "eval": {
+    "score": 9,
+    "why": "An evaluator that can trigger a revision is LLM-as-a-judge in production."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "Puts evaluation inside the agent runtime.",
+  "what": "The Agents API public beta gained session outcomes: an evaluator checks the result and can request one revision.",
+  "why": "Evaluation is moving from an offline report to a step inside the agent loop.",
+  "technical": "You define what a good outcome looks like, a separate evaluator grades the session result, and the agent gets a single chance to improve it.",
+  "changed": "It extends the Agents API beta that gained scheduled automations in October. Claude Managed Agents offers a similar outcomes feature.",
+  "implications": "Try the pattern without the hosted service: grade, revise once, grade again. Track how often the revision helps, because a noisy judge can make results worse.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "covers": [
+   "v4.1-flash",
+   "v4.1 flash"
+  ],
+  "id": "6c710d35d137a3",
+  "headline": "DeepSeek updates V4.1 Flash with parallel tool calls and better computer use",
+  "org": "DeepSeek",
+  "published": "2026-12-14T00:00:00Z",
+  "date_only": true,
+  "url": "https://api-docs.deepseek.com/updates",
+  "source": "DeepSeek changelog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [
+   "tool-calling",
+   "computer-use",
+   "coding-agents",
+   "benchmarks",
+   "models",
+   "api-change"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Parallel tool calls and computer use are the main changes."
+   },
+   "eval": {
+    "score": 6,
+    "why": "Publishes versioned benchmark results, including lower ones."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "An update to an existing model at an unchanged price.",
+  "what": "DeepSeek-V4.1-Flash-1214 replaced the October version behind the deepseek-flash name, with pricing unchanged. DeepSeek reports 61.1 on Terminal-Bench 4.1 and 13.1 on SWE-sweep.",
+  "why": "It is a low-cost option for tool-heavy agents, and the model behind the API name changed without a new name.",
+  "technical": "The update issues tool calls in parallel to shorten tasks, and improves computer use and project building.",
+  "changed": "The October version was reported on Terminal-Bench 4.0, a different benchmark version, so the two scores cannot be compared directly.",
+  "implications": "If you call deepseek-flash, rerun your regression set now. A stable API name does not mean a stable model.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "covers": [
+   "gpt-6.3 astra",
+   "gpt‑6.3 astra"
+  ],
+  "id": "c57d3d86834f69",
+  "headline": "OpenAI releases GPT-6.3 Astra with a persistent mode of up to 24 hours",
+  "org": "OpenAI",
+  "published": "2026-12-11T00:00:00Z",
+  "date_only": true,
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "source": "OpenAI",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [
+   "benchmarks",
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 10,
+    "why": "Persistent reasoning and video understanding change what a single agent can attempt."
+   },
+   "eval": {
+    "score": 8,
+    "why": "Reports cost per task next to scores, a useful reporting habit."
+   },
+   "voice": {
+    "score": 3,
+    "why": "Adds native audio understanding, but it is not a voice agent API."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "New flagship from a major lab with a new long-running mode.",
+  "what": "OpenAI released GPT-6.3 Astra at $8 input and $40 output per million tokens, with native audio and video understanding. A persistent mode in beta can reason for up to 24 hours per turn.",
+  "why": "Day-long runs shift the hard part from prompting to supervision: checkpoints, budgets and judging partial progress.",
+  "technical": "Video frames are encoded with fewer tokens, and the model can recheck a segment at a higher frame rate. OpenAI lists cost per task beside each benchmark score.",
+  "changed": "Prices are unchanged from GPT-6.2 Astra. OpenAI reports 67.3% on Terminal-Bench 4.1 at $4.40 per task.",
+  "implications": "Copy the reporting format: every score in your own evals should carry its cost per task and its harness.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "OpenAI API changelog",
+    "url": "https://developers.openai.com/api/docs/changelog"
+   }
+  ]
+ },
+ {
+  "anchor": "async-tools",
+  "covers": [
+   "async tools"
+  ],
+  "id": "d517712ff1ca43",
+  "headline": "Claude API adds async tools that keep running while the model works",
+  "org": "Anthropic",
+  "published": "2026-12-09T00:00:00Z",
+  "date_only": true,
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "source": "Claude Platform release notes",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "agent",
+  "topics": [
+   "agents",
+   "frameworks",
+   "tool-calling"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Slow tools no longer block the agent loop."
+   },
+   "eval": {
+    "score": 6,
+    "why": "Trajectories now contain overlapping tool calls, which breaks simple step-by-step checks."
+   },
+   "voice": {
+    "score": 4,
+    "why": "Helps voice agents keep talking while work continues."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "New tool-calling behaviour in a widely used API.",
+  "what": "The Messages API accepts a tool result with status \"running\" and adds a wait tool. Claude Managed Agents gained the same feature in beta.",
+  "why": "Real tools are slow. Letting the agent continue while a build or a search runs is a large practical speed-up.",
+  "technical": "Your code returns a placeholder result at once, the model carries on, and the finished result arrives later. The Models API reports which models support it.",
+  "changed": "Previously every tool call had to finish before the model could continue.",
+  "implications": "If you score trajectories, move from exact sequence matching to partial order: check that required calls happened and that dependencies were respected.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "covers": [
+   "langgraph 1.3.0",
+   "langgraph==1.3.0"
+  ],
+  "id": "73e9e58548b9e7",
+  "headline": "LangGraph 1.3 speeds up streaming and drops Python 3.10",
+  "org": "LangChain",
+  "published": "2026-12-08T00:00:00Z",
+  "date_only": true,
+  "url": "https://pypi.org/project/langgraph/1.3.0/",
+  "source": "PyPI and Sthenos release review",
+  "source_id": "editorial",
+  "tier": "press",
+  "confidence": "reported",
+  "kind": "release",
+  "topics": [
+   "frameworks"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "LangGraph is a common base for production agents."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Affects evaluation only through the runtime."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "A breaking platform change in a widely used framework.",
+  "what": "LangGraph 1.3.0 makes message, subgraph and v2 streaming faster and no longer supports Python 3.10, according to a review of its GitHub release notes.",
+  "why": "Teams on Python 3.10 cannot upgrade until they move their runtime.",
+  "technical": "The changes are in the streaming paths. The graph programming model is unchanged in the summary.",
+  "changed": "LangGraph 1.2 still supported Python 3.10.",
+  "implications": "Check your Python version before upgrading, and pin the minor version of agent frameworks in production.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Framework releases, 1 November to 15 December",
+    "url": "https://dev.to/sthenostechnologies/ai-agent-framework-releases-nov-1-to-dec-15-2026-what-changed-and-what-can-break-an-upgrade-2gc0"
+   }
+  ]
+ },
+ {
+  "covers": [
+   "qwen4-35b"
+  ],
+  "id": "169c1d6e2730de",
+  "headline": "Alibaba publishes Qwen4-35B-A3B open weights under Apache 2.0",
+  "org": "Alibaba Qwen",
+  "published": "2026-12-07T00:00:00Z",
+  "date_only": true,
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "source": "Hugging Face model card",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "model",
+  "topics": [
+   "models"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Small enough to run your own agent model."
+   },
+   "eval": {
+    "score": 7,
+    "why": "A local model makes repeatable, low-cost evaluation practical."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "Open weights with a permissive licence and long context.",
+  "what": "Qwen4-35B-A3B is an open-weight mixture-of-experts model with 35B parameters and 3B active, a native context of 1,048,576 tokens and image and video input. The card shows a 7 December 2026 update; it does not state a launch day.",
+  "why": "A capable model you can pin to exact weights removes the biggest source of drift in evaluation: a hosted model changing under you.",
+  "technical": "Layers alternate Gated DeltaNet linear attention with sparse attention and MoE blocks. 8 of 256 experts are routed per token, plus one shared.",
+  "changed": "The card lists 86.9 on GPQA Diamond and 21.2 on Terminal-Bench 4.1, so knowledge questions are strong and long agentic work is much weaker than hosted flagships.",
+  "implications": "Run it locally as a fixed baseline in your eval suite. Any score change then comes from your code, not from the model.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "id": "8e96da55e1a568",
+  "headline": "OpenAI shuts down its Evals API, dashboard and datasets",
+  "org": "OpenAI",
+  "published": "2026-11-30T00:00:00Z",
+  "date_only": true,
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "source": "OpenAI deprecations",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "eval",
+  "topics": [
+   "agents",
+   "evaluation"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Agent Builder and prompt objects closed on the same day."
+   },
+   "eval": {
+    "score": 10,
+    "why": "Changes the default tool choice for teams that evaluated on OpenAI's platform."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "A widely used evaluation platform no longer exists, and its named replacement is open source.",
+  "what": "On 30 November 2026 OpenAI closed the Evals API and dashboard, Datasets, the prompt optimizer and graders for eval workflows. It names Promptfoo as the replacement. Agent Builder closed the same day.",
+  "why": "Evaluation data tied to one vendor's dashboard can disappear. Portable test sets are an engineering requirement, not a preference.",
+  "technical": "Promptfoo is a command-line tool and library that stores test cases and assertions as files. Its repository says it is now part of OpenAI and remains MIT licensed.",
+  "changed": "Notice was given on 3 June 2026. OpenAI points Agent Builder users to the Agents SDK or ChatGPT Workspace Agents.",
+  "implications": "Keep your golden dataset in version control as JSONL or YAML. Practise by moving one evaluation between Promptfoo and DeepEval.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "id": "420f06d690a9fa",
+  "headline": "MCP specification 2026-07-28 makes the protocol stateless",
+  "org": "Model Context Protocol",
+  "published": "2026-07-28T00:00:00Z",
+  "date_only": true,
+  "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+  "source": "MCP blog",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "agent",
+  "topics": [
+   "mcp"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 10,
+    "why": "Every MCP server and client is affected."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Deterministic list order makes tool-selection tests repeatable."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Major release",
+  "class_reason": "The largest change to the protocol most agents use for tools.",
+  "what": "The 2026-07-28 specification removes the initialize handshake and session header. Each request now carries its own protocol version, identity and capabilities.",
+  "why": "MCP servers can sit behind an ordinary load balancer, which removes the main obstacle to running them at scale.",
+  "technical": "Server-initiated requests are replaced by multi round-trip requests: the server returns input_required and the client retries with answers. Method and tool names move into HTTP headers for routing.",
+  "changed": "Roots, Sampling and Logging are deprecated with at least twelve months of support. Tasks moved into an extension.",
+  "implications": "Write new servers against this version. If a tool needs state, return an explicit handle and take it back as an argument.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "id": "20f0df51d2e672",
+  "headline": "Stanford's HELM enters maintenance mode",
+  "org": "Stanford CRFM",
+  "published": "2026-06-01T00:00:00Z",
+  "date_only": true,
+  "url": "https://crfm-helm.readthedocs.io/en/latest/maintenance_mode/",
+  "source": "HELM documentation",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "eval",
+  "topics": [],
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Little direct effect on agent work."
+   },
+   "eval": {
+    "score": 7,
+    "why": "HELM shaped how many teams think about multi-metric evaluation."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Important update",
+  "class_reason": "A reference evaluation project has stopped active development.",
+  "what": "HELM entered maintenance mode on 1 June 2026, according to its repository.",
+  "why": "It is still worth studying for its method, but it is a risky base for new work.",
+  "technical": "HELM standardises scenarios, models and metrics so that accuracy is reported next to calibration, robustness, bias, toxicity and efficiency.",
+  "changed": "The last PyPI release was 0.5.16 on 30 April 2026.",
+  "implications": "Learn the design from HELM, then build on an actively maintained harness such as Inspect AI or lm-evaluation-harness.",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": []
+ },
+ {
+  "id": "f613cca1919e12",
+  "headline": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+  "org": "arXiv",
+  "published": "2026-12-07T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.11019",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "agents",
+   "evaluation",
+   "trajectory"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 7,
+    "why": "Helps choose a model for an agent before running it."
+   },
+   "eval": {
+    "score": 10,
+    "why": "Proposes a much cheaper alternative to full agent rollouts."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Wenkai Chen",
+   "Tianshu Li",
+   "Wenyong Huang",
+   "Yichun Yin",
+   "Lifeng Shang",
+   "Chengwei Qin"
+  ],
+  "code": null,
+  "what": "CATS ranks agentic models by scoring how well they predict verified trajectories, without running the tasks live.",
+  "why": "Ranking models for agent work normally means running every model through live, expensive multi-turn tasks.",
+  "technical": "It finds the spans in teacher trajectories that show a specific capability, scores them with next-token rank signals, and scores only about a tenth of the turns.",
+  "changed": "The authors report a Spearman correlation of 0.975 with the rollout ranking of seven instruction-tuned models, using over 30 times less compute.",
+  "implications": "Use the idea as a cheap first filter, then run full rollouts only for the best two or three candidates.",
+  "limitations": "Seven models is a small sample for a rank correlation, and scoring against teacher trajectories may favour models that act like the teacher. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.11019"
+   }
+  ]
+ },
+ {
+  "id": "8c2f3ffb8e8d91",
+  "headline": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+  "org": "arXiv",
+  "published": "2026-12-22T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.36354",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "evaluation",
+   "judge",
+   "safety"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 3,
+    "why": "Relevant when an agent uses a judge as a gate."
+   },
+   "eval": {
+    "score": 10,
+    "why": "Directly tests a common assumption behind LLM-as-a-judge."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Aman Singh Thakur",
+   "Rishi Vedula"
+  ],
+  "code": null,
+  "what": "The paper shows that judges can agree with each other more than they agree with people, and offers a measure for it.",
+  "why": "Teams often trust a panel of LLM judges because the judges agree with each other.",
+  "technical": "It adapts Spearman's correction for attenuation into a Shared Judge Divergence Percentage, which separates shared judge bias from noise between human raters.",
+  "changed": "Across seven benchmarks, five show 19% to 48% of shared judge variation that human preference does not explain. Five common fixes did not reduce it consistently.",
+  "implications": "Never report judge agreement alone. Keep 100 or more human-labelled examples and report agreement with those labels next to it.",
+  "limitations": "The estimate assumes human raters share no systematic bias. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.36354"
+   }
+  ]
+ },
+ {
+  "id": "35e7412f86fadf",
+  "headline": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+  "org": "arXiv",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.33907",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "agents",
+   "computer-use"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Names a concrete failure of computer-use agents and a training-free fix."
+   },
+   "eval": {
+    "score": 7,
+    "why": "A good example of isolating one failure mode."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Tianyu Ding",
+   "Jinxin Zhou",
+   "Luming Liang"
+  ],
+  "code": null,
+  "what": "Earlier frames pull an agent's clicks towards where a target used to be. The authors propose a fix that needs no training.",
+  "why": "Computer-use agents get earlier screenshots as context, and that history can hurt.",
+  "technical": "Decoupled Grounding runs the same frozen model twice: once with history to decide what to click, once with only the current screen to decide where.",
+  "changed": "The authors report large accuracy gains across several open-weight models and on real desktop recordings.",
+  "implications": "In your own browser agent, test the same click task with and without earlier screenshots. Separate deciding from locating.",
+  "limitations": "The abstract does not give the exact gains or the extra latency of the second pass. No code link was listed.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.33907"
+   }
+  ]
+ },
+ {
+  "id": "b9525885d6aad2",
+  "headline": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+  "org": "arXiv",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.34253",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "agents",
+   "memory",
+   "rag"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 9,
+    "why": "Targets questions where an agent must recall every relevant memory."
+   },
+   "eval": {
+    "score": 6,
+    "why": "Highlights evidence coverage as a metric, not just top-k accuracy."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Seonho An",
+   "Min-Soo Kim"
+  ],
+  "code": "https://github.com/asmath472/RepeatMem",
+  "what": "RepeatMem is a retrieval module that attaches to an existing agent memory system.",
+  "why": "Some memory questions, such as \"how many times did I…\", are wrong if even one relevant record is missed.",
+  "technical": "It builds key-to-session indexes as sessions arrive, compiles a question into a Boolean selection, expands candidates and fuses them with the native retriever.",
+  "changed": "The authors report better retrieval, coverage and answers on three memory benchmarks and three memory systems, at much lower cost than a full scan.",
+  "implications": "Add counting and \"list all\" questions to your memory tests. Top-k retrieval often fails them silently.",
+  "limitations": "Queries must map to a Boolean program, which may not suit vague questions. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.34253"
+   }
+  ]
+ },
+ {
+  "id": "3cc8ebc403850a",
+  "headline": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+  "org": "arXiv",
+  "published": "2026-12-21T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.33947",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "agents",
+   "coding-agents",
+   "benchmarks"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 8,
+    "why": "Measures long coding tasks close to real product work."
+   },
+   "eval": {
+    "score": 9,
+    "why": "Black-box behavioural testing is a strong pattern for grading open-ended output."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Deyao Hong",
+   "Yixuan Shi",
+   "Yuchun Chen",
+   "Jiayi Jiang",
+   "Chengxing Xie",
+   "and others"
+  ],
+  "code": "https://github.com/Einsia/ProgramBench-Pro",
+  "what": "A benchmark of 37 open-source applications that agents must rebuild from a running reference, without source code.",
+  "why": "Most coding benchmarks give the agent source code or tests, which real rebuild work does not.",
+  "technical": "Agents get eight hours per app across full-stack web, browser, desktop document, desktop media and terminal apps, and hidden behavioural tests grade the result.",
+  "changed": "The best score is 69.1. Seven models score below 35 at their best settings. Multi-agent orchestration improves behavioural coverage.",
+  "implications": "Borrow the grading idea: record the behaviour of a reference app, then test a generated one against it.",
+  "limitations": "37 applications is a small set, and eight-hour runs are costly to repeat. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.33947"
+   }
+  ]
+ },
+ {
+  "id": "8f7b8364c1e771",
+  "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "org": "arXiv",
+  "published": "2026-12-20T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.33656",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "benchmarks",
+   "judge",
+   "rag"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 4,
+    "why": "Affects how you choose embeddings for coding agents."
+   },
+   "eval": {
+    "score": 9,
+    "why": "Shows that missing labels can distort retrieval precision and recall."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No speech or audio component."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Maria Ivanova",
+   "Vitaly Kadulin",
+   "Dmitrii Babaev"
+  ],
+  "code": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+  "what": "An audit of six code retrieval benchmarks, a shared re-labelling protocol, and a new family of embedding models.",
+  "why": "Retrieval benchmarks usually mark one answer as correct and count every other valid answer as an error.",
+  "technical": "One LLM judge re-labels the top 10 results from every model, so all models are scored against the same enlarged set of answers.",
+  "changed": "58.9% to 92.6% of candidates judged relevant were missing from the original labels, across 11,861 query and code pairs.",
+  "implications": "When your RAG recall looks low, label the \"wrong\" results by hand first. Your test set may be the problem.",
+  "limitations": "The new labels depend on one LLM judge, which brings its own bias. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.33656"
+   }
+  ]
+ },
+ {
+  "id": "6c49153606615e",
+  "headline": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+  "org": "arXiv",
+  "published": "2026-12-19T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.32383",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "agents",
+   "voice",
+   "duplex"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 6,
+    "why": "Separates conversation from tool execution."
+   },
+   "eval": {
+    "score": 4,
+    "why": "Evaluates duplex and agentic behaviour together."
+   },
+   "voice": {
+    "score": 10,
+    "why": "Open code for a full-duplex agent that uses tools."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Shoutao Guo",
+   "Mengyu Bu",
+   "Yan Zhou",
+   "Yun Hong",
+   "Yang Feng"
+  ],
+  "code": "https://github.com/ictnlp/LiveAct",
+  "what": "An open framework that separates real-time turn control from slower tool use.",
+  "why": "Voice agents tend to go silent while a tool runs, or talk over the user.",
+  "technical": "A one-second clock decides when to delegate work. The harness does not block, can cancel mid-turn when the user interrupts, and is trained on 1,082 hours of speech.",
+  "changed": "The authors report leading open-source results on duplex agent and dialogue benchmarks, with sub-second steady-state speaking latency.",
+  "implications": "Use the split as a reference design for your own voice agent: a floor controller and a tool worker with a cancel path.",
+  "limitations": "Results are self-reported, and the one-second clock limits how fast it can react. Read from the abstract.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.32383"
+   }
+  ]
+ },
+ {
+  "id": "ca1f0021d3b13d",
+  "headline": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+  "org": "arXiv",
+  "published": "2026-11-07T00:00:00Z",
+  "date_only": true,
+  "url": "https://arxiv.org/abs/2612.35377",
+  "source": "arXiv",
+  "source_id": "editorial",
+  "tier": "official",
+  "confidence": "confirmed",
+  "kind": "paper",
+  "topics": [
+   "voice",
+   "accent"
+  ],
+  "relevance": {
+   "agent": {
+    "score": 1,
+    "why": "Little direct effect on agent design."
+   },
+   "eval": {
+    "score": 9,
+    "why": "Shows that accurate transcription does not prove fair assessment."
+   },
+   "voice": {
+    "score": 10,
+    "why": "Tests speech models across five English accent groups."
+   }
+  },
+  "class": "Interesting research",
+  "class_reason": "Research paper; results have not been independently checked here.",
+  "authors": [
+   "Aruna Srivastava",
+   "Orevaoghene Ahia",
+   "Li Lucy",
+   "Ashley Christendat",
+   "and others"
+  ],
+  "code": "https://github.com/arunasrivastava/ImplicitAccentBias",
+  "what": "A test of six audio language models on American, British, Chinese, Indian and Nigerian English.",
+  "why": "Audio models now score interviews and presentations, not only transcribe them.",
+  "technical": "The authors hold content quality constant and compare delivery scores by accent, then relate scores to acoustic distance from American English.",
+  "changed": "Several models give lower delivery scores to Chinese- and Nigerian-accented speakers, even though transcription is accurate.",
+  "implications": "Break every voice metric down by accent group. An average word error rate can hide a failure for one group.",
+  "limitations": "Five accent groups in one language. Read from the abstract. The paper was first dated 7 November and listed on 22 December.",
+  "basis": "abstract",
+  "analysis_by": "editorial",
+  "first_seen": "2026-12-28T04:30:00Z",
+  "also": [
+   {
+    "name": "Hugging Face paper page",
+    "url": "https://huggingface.co/papers/2612.35377"
+   }
+  ]
+ }
+]

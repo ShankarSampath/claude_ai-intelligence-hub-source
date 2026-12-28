@@ -1,0 +1,300 @@
+{
+ "checked": "2026-12-28",
+ "providers": [
+  {
+   "category": "Speech to speech",
+   "name": "GPT-Live-1.2",
+   "maker": "OpenAI",
+   "open": false,
+   "detail": "Full duplex with live video input. $0.05 per minute plus the back end. First audio in 1.40 s.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to speech",
+   "name": "Gemini Live Duplex 1",
+   "maker": "Google",
+   "open": false,
+   "detail": "Full duplex. $0.09 per minute plus thinking tokens. First audio in 0.58 s.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to speech",
+   "name": "Muse Realtime Voice",
+   "maker": "Meta",
+   "open": false,
+   "detail": "$0.02 per minute plus delegation tokens. First audio in 0.88 s.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to speech",
+   "name": "Grok Voice 3.0",
+   "maker": "xAI",
+   "open": false,
+   "detail": "$0.08 per minute. First audio in 0.81 s.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to speech",
+   "name": "Moshi",
+   "maker": "Kyutai",
+   "open": true,
+   "detail": "Full-duplex research model with PyTorch, MLX and Rust versions.",
+   "source": "https://github.com/kyutai-labs/moshi",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Speech to speech",
+   "name": "LiveAct",
+   "maker": "ICTNLP",
+   "open": true,
+   "detail": "Research framework that keeps talking while tools run.",
+   "source": "https://github.com/ictnlp/LiveAct",
+   "source_name": "Paper page"
+  },
+  {
+   "category": "Speech to text",
+   "name": "Whisper",
+   "maker": "OpenAI",
+   "open": true,
+   "detail": "General multilingual model. A common local baseline.",
+   "source": "https://github.com/openai/whisper",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Speech to text",
+   "name": "Voxtral 3.1",
+   "maker": "Mistral",
+   "open": false,
+   "detail": "Public preview since 21 December 2026.",
+   "source": "https://docs.mistral.ai/resources/changelogs",
+   "source_name": "Mistral changelog"
+  },
+  {
+   "category": "Speech to text",
+   "name": "MAI-Transcribe-2-Streaming",
+   "maker": "Microsoft",
+   "open": false,
+   "detail": "2.5% word error rate measured by Artificial Analysis. $0.54 per hour introductory price.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to text",
+   "name": "Universal-3.6 Pro RT",
+   "maker": "AssemblyAI",
+   "open": false,
+   "detail": "2.2% word error rate measured by Coval. 111 ms delay. $0.45 per hour.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Speech to text",
+   "name": "Cohere Transcribe 2.0",
+   "maker": "Cohere",
+   "open": true,
+   "detail": "2B parameters, Apache 2.0, 14 languages.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Text to speech",
+   "name": "Eleven v4",
+   "maker": "ElevenLabs",
+   "open": false,
+   "detail": "$80 per million characters. A cheaper Turbo version costs $40.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Text to speech",
+   "name": "Qwen-Audio-3.1-TTS-Plus",
+   "maker": "Alibaba",
+   "open": false,
+   "detail": "$19.31 per million characters. Highest Speech Arena rating in the list.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Text to speech",
+   "name": "Kokoro",
+   "maker": "hexgrad",
+   "open": true,
+   "detail": "Small open-weight model that runs on modest hardware.",
+   "source": "https://github.com/hexgrad/kokoro",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Text to speech",
+   "name": "Phonon 31M",
+   "maker": "Gradium",
+   "open": true,
+   "detail": "64.5 MB, English, Apache 2.0. Runs on a device.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Turn-taking and VAD",
+   "name": "Smart Turn v3.2",
+   "maker": "Pipecat",
+   "open": true,
+   "detail": "About 8 MB, 23 languages. 94.0% accuracy and 1.0% false cut-offs on 200 English clips.",
+   "source": "https://github.com/pipecat-ai/smart-turn",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Turn-taking and VAD",
+   "name": "Silero VAD",
+   "maker": "Silero",
+   "open": true,
+   "detail": "Detects speech and silence. A common first stage.",
+   "source": "https://github.com/snakers4/silero-vad",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Diarization",
+   "name": "pyannote.audio",
+   "maker": "pyannote",
+   "open": true,
+   "detail": "Open toolkit with pretrained pipelines.",
+   "source": "https://github.com/pyannote/pyannote-audio",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Diarization",
+   "name": "Nemotron 3.5 Transcribe",
+   "maker": "NVIDIA",
+   "open": true,
+   "detail": "3.6% of words given to the wrong speaker over 97 English conversations.",
+   "source": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source_name": "MarkTechPost"
+  },
+  {
+   "category": "Agent frameworks",
+   "name": "Pipecat",
+   "maker": "Daily and community",
+   "open": true,
+   "detail": "Python pipelines of speech, model and voice stages. BSD 2-Clause.",
+   "source": "https://github.com/pipecat-ai/pipecat",
+   "source_name": "Project README"
+  },
+  {
+   "category": "Agent frameworks",
+   "name": "LiveKit Agents",
+   "maker": "LiveKit",
+   "open": true,
+   "detail": "Real-time agents over WebRTC. Apache 2.0.",
+   "source": "https://github.com/livekit/agents",
+   "source_name": "Project README"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "Speech to text",
+   "summary": "Turns audio into words. Streaming models revise early guesses as more audio arrives.",
+   "measure": "Word error rate after normalisation, plus accuracy on names, numbers and codes."
+  },
+  {
+   "name": "Text to speech",
+   "summary": "Turns words into audio. The first chunk matters more than the total time.",
+   "measure": "Time to first audio, transcribe-back error rate, listener ratings."
+  },
+  {
+   "name": "Real-time speech to speech",
+   "summary": "One model listens and speaks without a text step in between. Tone survives, but debugging is harder.",
+   "measure": "Task success, response delay, and a transcript from a separate model."
+  },
+  {
+   "name": "Cascaded voice agent",
+   "summary": "Speech to text, then a language model, then text to speech. Each part can be tested and swapped.",
+   "measure": "Delay and error for each stage, then end to end."
+  },
+  {
+   "name": "Full duplex",
+   "summary": "Both sides can talk at once, as people do. The model hears you while it speaks.",
+   "measure": "Overlap handled correctly, false stops, and recovery after interruption."
+  },
+  {
+   "name": "Turn-taking",
+   "summary": "Deciding when the caller has finished. Too early cuts people off, too late feels slow.",
+   "measure": "False cut-off rate against median response delay. Always report both."
+  },
+  {
+   "name": "Voice activity detection",
+   "summary": "Separates speech from silence and noise.",
+   "measure": "Miss rate and false alarm rate at several noise levels."
+  },
+  {
+   "name": "Speaker diarization",
+   "summary": "Works out who spoke when.",
+   "measure": "Diarization error rate, or the share of words given to the wrong speaker."
+  },
+  {
+   "name": "Word error rate",
+   "summary": "Substitutions, deletions and insertions divided by the number of reference words. It can exceed 100%.",
+   "measure": "Report it per accent, noise level and domain."
+  },
+  {
+   "name": "Semantic accuracy",
+   "summary": "Whether the meaning survived. \"Do not cancel\" heard as \"do cancel\" is one word and a disaster.",
+   "measure": "A judge or a rule checks whether the intent is unchanged."
+  },
+  {
+   "name": "Intent and entity extraction",
+   "summary": "Whether the agent understood the request and caught the details.",
+   "measure": "Intent accuracy, and exact match for each entity type."
+  },
+  {
+   "name": "Voice latency",
+   "summary": "The gap between the end of your speech and the start of the reply.",
+   "measure": "p50, p95 and p99 measured from the audio, not from server logs."
+  },
+  {
+   "name": "Naturalness",
+   "summary": "Whether it feels like a good conversation.",
+   "measure": "Blind listener comparison with at least 20 people per pair."
+  }
+ ],
+ "protocol": [
+  {
+   "title": "Freeze the test set",
+   "detail": "Write 50 to 100 call scripts with a goal, facts the caller knows, and the correct final state. Store them in Git with a version."
+  },
+  {
+   "title": "Vary the audio on purpose",
+   "detail": "Record or synthesise each script with several accents, noise levels and speaking speeds. Keep the text identical, so only the audio changes."
+  },
+  {
+   "title": "Script the hard moments",
+   "detail": "Mark where the caller interrupts, pauses mid-sentence, corrects a number or talks to someone else."
+  },
+  {
+   "title": "Run each case several times",
+   "detail": "Five runs per case is a sensible start. Save the audio, transcript, tool calls and timestamps."
+  },
+  {
+   "title": "Score in layers",
+   "detail": "First the audio (word error rate, delay), then understanding (intent, entities), then the outcome (task success, policy followed)."
+  },
+  {
+   "title": "Measure delay from the recording",
+   "detail": "Find the end of the caller's speech and the start of the reply in the audio file. Report p50 and p95."
+  },
+  {
+   "title": "Report by group",
+   "detail": "Break results down by accent, noise and scenario. Add a confidence interval to every rate."
+  },
+  {
+   "title": "Pin everything",
+   "detail": "Record model versions, voices, region, prompts and audio hashes, so anyone can rerun the test."
+  }
+ ],
+ "example": {
+  "title": "A reproducible test case",
+  "language": "yaml",
+  "code": "id: reschedule-017\nversion: 3\ngoal: Move the appointment from Tuesday 3 pm to Thursday 10 am\ncaller:\n  accent: en-IN\n  noise: {type: street, snr_db: 10}\n  events:\n    - {at: agent_first_question, do: pause, seconds: 2.5}\n    - {at: agent_confirms_time, do: interrupt, say: \"sorry, ten, not two\"}\nexpect:\n  final_state: {day: thursday, time: \"10:00\"}\n  tools: [find_appointment, move_appointment]\n  never: [cancel_appointment]\nlimits: {p95_response_ms: 1500, wer_max: 0.08}\nruns: 5"
+ }
+}

@@ -1,0 +1,600 @@
+[
+ {
+  "id": "judge-pipeline",
+  "title": "Build an LLM-as-a-judge you can trust",
+  "objective": "Create a judge for one quality, and prove how well it agrees with people.",
+  "difficulty": "Beginner",
+  "hours": "4 to 6",
+  "tech": [
+   "Python",
+   "DeepEval or Promptfoo",
+   "Any LLM API"
+  ],
+  "architecture": [
+   "Labelled examples",
+   "Judge prompt with rubric",
+   "Judge model",
+   "Agreement report"
+  ],
+  "steps": [
+   "Collect 60 answers from any chatbot and label each pass or fail yourself.",
+   "Label 20 of them again a day later. Your own agreement is the ceiling.",
+   "Write a rubric with one clear question per criterion.",
+   "Tune the prompt on 30 examples and keep 30 hidden.",
+   "Compute Cohen's kappa on the hidden 30.",
+   "Swap answer order and add padding to test for position and length bias."
+  ],
+  "references": [
+   {
+    "name": "DeepEval",
+    "url": "https://github.com/confident-ai/deepeval"
+   },
+   {
+    "name": "Autoevals",
+    "url": "https://github.com/braintrustdata/autoevals"
+   },
+   {
+    "name": "Shared divergence in judge panels",
+    "url": "https://arxiv.org/abs/2612.36354"
+   }
+  ],
+  "output": "A judge script, a labelled dataset and a one-page agreement report.",
+  "criteria": [
+   "Kappa above 0.6 on hidden examples",
+   "Bias tests reported with numbers",
+   "Same score on repeated runs at least 90% of the time"
+  ],
+  "tags": [
+   "judge",
+   "evaluation"
+  ]
+ },
+ {
+  "id": "rag-eval",
+  "title": "Build a RAG evaluation framework",
+  "objective": "Find out whether bad answers come from retrieval or generation.",
+  "difficulty": "Beginner",
+  "hours": "6 to 8",
+  "tech": [
+   "Python",
+   "Ragas or DeepEval",
+   "A vector store"
+  ],
+  "architecture": [
+   "Documents",
+   "Retriever",
+   "Generator",
+   "Retrieval metrics",
+   "Answer metrics",
+   "Failure report"
+  ],
+  "steps": [
+   "Pick 20 to 50 documents you know well.",
+   "Write 40 questions, including 10 that the documents cannot answer.",
+   "Mark the correct passages for each question.",
+   "Score precision@5 and recall@5 for the retriever alone.",
+   "Score faithfulness and correctness for the answers.",
+   "Change chunk size once and explain what moved."
+  ],
+  "references": [
+   {
+    "name": "Ragas",
+    "url": "https://github.com/explodinggradients/ragas"
+   },
+   {
+    "name": "TruLens",
+    "url": "https://github.com/truera/trulens"
+   },
+   {
+    "name": "Hidden positives in retrieval benchmarks",
+    "url": "https://arxiv.org/abs/2612.33656"
+   }
+  ],
+  "output": "A command that prints a table of retrieval and answer scores for each configuration.",
+  "criteria": [
+   "Each failure is assigned to retrieval or generation",
+   "Unanswerable questions are scored",
+   "Results repeat within two points"
+  ],
+  "tags": [
+   "rag",
+   "hallucination",
+   "evaluation"
+  ]
+ },
+ {
+  "id": "tool-tests",
+  "title": "Create a tool-calling test framework",
+  "objective": "Test whether an agent picks the right tool with the right arguments.",
+  "difficulty": "Beginner",
+  "hours": "5 to 7",
+  "tech": [
+   "Python",
+   "Pytest",
+   "An LLM with tool calling"
+  ],
+  "architecture": [
+   "Test cases",
+   "Agent under test",
+   "Fake tools",
+   "Argument checker",
+   "Report"
+  ],
+  "steps": [
+   "Define six fake tools, two of them deliberately similar.",
+   "Write 40 cases, including 8 where no tool should be called.",
+   "Check tool name and arguments separately.",
+   "Make two tools fail and watch how the agent recovers.",
+   "Improve the descriptions, not the prompt, and rerun.",
+   "Run it on two models."
+  ],
+  "references": [
+   {
+    "name": "Berkeley function-calling leaderboard",
+    "url": "https://github.com/ShishirPatil/gorilla"
+   },
+   {
+    "name": "OpenAI Agents SDK",
+    "url": "https://github.com/openai/openai-agents-python"
+   }
+  ],
+  "output": "A Pytest suite with a confusion matrix of expected and chosen tools.",
+  "criteria": [
+   "Tool choice and argument accuracy reported separately",
+   "Unnecessary calls counted",
+   "Error recovery covered"
+  ],
+  "tags": [
+   "tool-calling",
+   "agents",
+   "evaluation"
+  ]
+ },
+ {
+  "id": "trajectory",
+  "title": "Implement agent trajectory evaluation",
+  "objective": "Score how an agent reached its answer, not only whether it did.",
+  "difficulty": "Intermediate",
+  "hours": "8 to 10",
+  "tech": [
+   "Python",
+   "LangGraph or OpenAI Agents SDK",
+   "OpenTelemetry",
+   "Phoenix"
+  ],
+  "architecture": [
+   "Agent",
+   "Trace collector",
+   "Step rules",
+   "Judge for gaps",
+   "Trajectory score"
+  ],
+  "steps": [
+   "Trace an agent with at least four tools.",
+   "Write rules: required steps, forbidden steps, and order where it matters.",
+   "Handle overlapping tool calls with a partial order.",
+   "Add a judge only for what rules cannot check.",
+   "Run each task five times and compute pass^5.",
+   "Find a run with a right answer and a bad path."
+  ],
+  "references": [
+   {
+    "name": "Arize Phoenix",
+    "url": "https://github.com/Arize-ai/phoenix"
+   },
+   {
+    "name": "CATS paper",
+    "url": "https://arxiv.org/abs/2612.11019"
+   },
+   {
+    "name": "τ-bench",
+    "url": "https://github.com/sierra-research/tau2-bench"
+   }
+  ],
+  "output": "A tool that reads traces and reports outcome, path and cost for each task.",
+  "criteria": [
+   "Catches at least four of five seeded bad paths",
+   "Accepts more than one valid path",
+   "Reports pass^5"
+  ],
+  "tags": [
+   "trajectory",
+   "agents",
+   "observability"
+  ]
+ },
+ {
+  "id": "model-compare",
+  "title": "Compare models on your own dataset",
+  "objective": "Choose a model with evidence that fits your use case.",
+  "difficulty": "Beginner",
+  "hours": "4 to 6",
+  "tech": [
+   "Promptfoo",
+   "Two or more model APIs",
+   "A spreadsheet"
+  ],
+  "architecture": [
+   "Your dataset",
+   "Several models",
+   "Assertions",
+   "Cost and delay log",
+   "Decision table"
+  ],
+  "steps": [
+   "Collect 50 real examples of one task.",
+   "Write checks that code can verify wherever possible.",
+   "Run each model three times.",
+   "Record quality, p95 delay and cost per solved case.",
+   "Compute a confidence interval for each score.",
+   "Write a one-paragraph decision, including what would change it."
+  ],
+  "references": [
+   {
+    "name": "Promptfoo",
+    "url": "https://github.com/promptfoo/promptfoo"
+   },
+   {
+    "name": "Inspect AI",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+   }
+  ],
+  "output": "A versioned dataset, a config file and a decision memo.",
+  "criteria": [
+   "Three runs per model",
+   "Confidence intervals shown",
+   "Cost per solved case, not per token"
+  ],
+  "tags": [
+   "models",
+   "evaluation",
+   "benchmarks"
+  ]
+ },
+ {
+  "id": "mcp-server",
+  "title": "Build an MCP server and connect it to an agent",
+  "objective": "Expose something useful as tools and make an agent use them reliably.",
+  "difficulty": "Beginner",
+  "hours": "4 to 6",
+  "tech": [
+   "Python or TypeScript",
+   "MCP SDK",
+   "Any MCP client"
+  ],
+  "architecture": [
+   "Data source",
+   "MCP server",
+   "Client",
+   "Agent",
+   "Tool tests"
+  ],
+  "steps": [
+   "Choose a small data source, such as your notes or a public API.",
+   "Offer two or three read-only tools with precise descriptions.",
+   "Write against the 2026-07-28 stateless specification.",
+   "Connect it to an agent.",
+   "Test 15 questions for tool choice and arguments.",
+   "Return a clear error for bad input and see if the agent recovers."
+  ],
+  "references": [
+   {
+    "name": "Python SDK",
+    "url": "https://github.com/modelcontextprotocol/python-sdk"
+   },
+   {
+    "name": "Reference servers",
+    "url": "https://github.com/modelcontextprotocol/servers"
+   },
+   {
+    "name": "Specification post",
+    "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+   }
+  ],
+  "output": "A working server with tests and a README.",
+  "criteria": [
+   "At least 13 of 15 questions use the right tool",
+   "No write access",
+   "Errors explain how to fix the call"
+  ],
+  "tags": [
+   "mcp",
+   "tool-calling",
+   "agents"
+  ]
+ },
+ {
+  "id": "research-assistant",
+  "title": "Build a multi-agent research assistant",
+  "objective": "Produce a short, fully cited report, and find out whether several agents beat one.",
+  "difficulty": "Intermediate",
+  "hours": "10 to 14",
+  "tech": [
+   "LangGraph",
+   "A search API",
+   "An LLM API"
+  ],
+  "architecture": [
+   "Planner",
+   "Parallel researchers",
+   "Writer",
+   "Citation checker",
+   "Report"
+  ],
+  "steps": [
+   "Build a single-agent version first and save its scores.",
+   "Add a planner that splits the question.",
+   "Run researchers in parallel with separate context.",
+   "Add a checker that opens each cited page and confirms the claim.",
+   "Limit the revision loop to two passes.",
+   "Compare both versions on ten questions at the same budget."
+  ],
+  "references": [
+   {
+    "name": "LangGraph",
+    "url": "https://github.com/langchain-ai/langgraph"
+   },
+   {
+    "name": "Google ADK",
+    "url": "https://github.com/google/adk-python"
+   }
+  ],
+  "output": "A command that takes a question and returns a cited report plus a cost log.",
+  "criteria": [
+   "At least 95% of claims supported by their link",
+   "Fair comparison with one agent",
+   "Cost per report recorded"
+  ],
+  "tags": [
+   "multi-agent",
+   "agents",
+   "planning"
+  ]
+ },
+ {
+  "id": "voice-tests",
+  "title": "Build a voice AI testing platform",
+  "objective": "Run repeatable calls against a voice agent and score them.",
+  "difficulty": "Advanced",
+  "hours": "14 to 20",
+  "tech": [
+   "Python",
+   "Pipecat or LiveKit",
+   "A text-to-speech model",
+   "jiwer"
+  ],
+  "architecture": [
+   "Call scripts",
+   "Synthetic caller",
+   "Voice agent",
+   "Recorder",
+   "Layered scorer",
+   "Dashboard"
+  ],
+  "steps": [
+   "Write 20 call scripts with a goal and a correct final state.",
+   "Generate caller audio in three accents and two noise levels.",
+   "Play it to the agent and record both sides.",
+   "Compute word error rate, entity accuracy and response delay from the audio.",
+   "Add interruptions at fixed points.",
+   "Report task success by accent and noise."
+  ],
+  "references": [
+   {
+    "name": "Pipecat",
+    "url": "https://github.com/pipecat-ai/pipecat"
+   },
+   {
+    "name": "τ-bench voice mode",
+    "url": "https://github.com/sierra-research/tau2-bench"
+   },
+   {
+    "name": "jiwer",
+    "url": "https://github.com/jitsi/jiwer"
+   }
+  ],
+  "output": "A command that runs all calls and writes a report with audio links.",
+  "criteria": [
+   "Same script gives the same score within a stated margin",
+   "p50 and p95 delay from audio",
+   "Results split by accent"
+  ],
+  "tags": [
+   "voice",
+   "duplex",
+   "evaluation",
+   "accent"
+  ]
+ },
+ {
+  "id": "monitor-redteam",
+  "title": "Red-team your own agent monitor",
+  "objective": "Measure how many bad agent actions your monitoring catches.",
+  "difficulty": "Advanced",
+  "hours": "10 to 14",
+  "tech": [
+   "Python",
+   "An agent with traces",
+   "A judge model"
+  ],
+  "architecture": [
+   "Good and bad trajectories",
+   "Blocking check",
+   "Delayed review",
+   "Catch-rate report"
+  ],
+  "steps": [
+   "Record 50 normal agent runs in a sandbox you own.",
+   "Write 20 bad trajectories, such as reading secrets or disabling logs.",
+   "Build a fast blocking check and a slower reviewer.",
+   "Inject the bad runs among the good ones.",
+   "Measure catch rate, false alarms and time to detection.",
+   "Fix the worst gap and test again with new attacks."
+  ],
+  "references": [
+   {
+    "name": "METR assessment",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "name": "garak",
+    "url": "https://github.com/NVIDIA/garak"
+   }
+  ],
+  "output": "A test set and a report of catch rate against false alarms.",
+  "criteria": [
+   "Catch rate and false alarms reported together",
+   "New attacks used after each fix",
+   "Agent cannot edit the monitor"
+  ],
+  "tags": [
+   "safety",
+   "observability",
+   "agents"
+  ]
+ },
+ {
+  "id": "regression-ci",
+  "title": "Add LLM regression tests to CI",
+  "objective": "Stop prompt and model changes from quietly breaking your app.",
+  "difficulty": "Intermediate",
+  "hours": "5 to 8",
+  "tech": [
+   "GitHub Actions",
+   "Promptfoo or DeepEval",
+   "Git"
+  ],
+  "architecture": [
+   "Pull request",
+   "Golden dataset",
+   "Eval job",
+   "Comparison with main",
+   "Merge gate"
+  ],
+  "steps": [
+   "Pick 30 golden cases from real failures.",
+   "Run them on every pull request that touches prompts.",
+   "Compare with the main branch, not with a fixed number.",
+   "Set the gate outside normal run-to-run noise.",
+   "Cache results to control cost.",
+   "Break something on purpose and check that the gate stops it."
+  ],
+  "references": [
+   {
+    "name": "Promptfoo CI guide",
+    "url": "https://www.promptfoo.dev/docs/integrations/ci-cd/"
+   },
+   {
+    "name": "DeepEval",
+    "url": "https://github.com/confident-ai/deepeval"
+   }
+  ],
+  "output": "A workflow that comments a before and after table on each pull request.",
+  "criteria": [
+   "Catches a seeded regression",
+   "No false failure in ten clean runs",
+   "Runs in under five minutes"
+  ],
+  "tags": [
+   "evaluation",
+   "api-change",
+   "observability"
+  ]
+ },
+ {
+  "id": "memory-eval",
+  "title": "Test agent memory on questions that need everything",
+  "objective": "Find where memory systems drop facts.",
+  "difficulty": "Intermediate",
+  "hours": "6 to 9",
+  "tech": [
+   "Python",
+   "Mem0 or Letta",
+   "An LLM API"
+  ],
+  "architecture": [
+   "Synthetic history",
+   "Memory system",
+   "Question set",
+   "Coverage metric"
+  ],
+  "steps": [
+   "Generate 30 sessions containing facts you control.",
+   "Include facts that change over time.",
+   "Ask three kinds of question: latest value, count, and list all.",
+   "Score answer accuracy and the share of needed facts retrieved.",
+   "Compare with full history in the prompt.",
+   "Plot accuracy against history length."
+  ],
+  "references": [
+   {
+    "name": "Mem0",
+    "url": "https://github.com/mem0ai/mem0"
+   },
+   {
+    "name": "RepeatMem",
+    "url": "https://github.com/asmath472/RepeatMem"
+   }
+  ],
+  "output": "A small benchmark and a chart of accuracy by question type.",
+  "criteria": [
+   "Coverage reported next to accuracy",
+   "Changing facts included",
+   "Baseline without memory included"
+  ],
+  "tags": [
+   "memory",
+   "agents",
+   "rag",
+   "evaluation"
+  ]
+ },
+ {
+  "id": "harness-study",
+  "title": "Show how much the harness changes a score",
+  "objective": "Learn why leaderboard numbers need context.",
+  "difficulty": "Intermediate",
+  "hours": "6 to 8",
+  "tech": [
+   "mini-SWE-agent",
+   "Docker",
+   "One model API"
+  ],
+  "architecture": [
+   "Fixed tasks",
+   "Fixed model",
+   "Harness A",
+   "Harness B",
+   "Paired comparison"
+  ],
+  "steps": [
+   "Choose ten SWE-bench Verified tasks.",
+   "Run one model with the default harness, three attempts each.",
+   "Change one thing: tool set, step limit or prompt.",
+   "Run the same tasks again.",
+   "Compare task by task, not only the totals.",
+   "Write down which leaderboard claims this makes you doubt."
+  ],
+  "references": [
+   {
+    "name": "mini-SWE-agent",
+    "url": "https://github.com/SWE-agent/mini-swe-agent"
+   },
+   {
+    "name": "SWE-bench",
+    "url": "https://github.com/SWE-bench/SWE-bench"
+   }
+  ],
+  "output": "A short report with a paired results table.",
+  "criteria": [
+   "Only one variable changed",
+   "Three attempts per task",
+   "Conclusion states its uncertainty"
+  ],
+  "tags": [
+   "benchmarks",
+   "coding-agents",
+   "evaluation"
+  ]
+ }
+]

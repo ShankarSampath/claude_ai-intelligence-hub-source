@@ -1,0 +1,242 @@
+[
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "match": "OpenAI",
+  "focus": "GPT models, Codex, the Agents SDK and Agents API, real-time voice",
+  "links": [
+   {
+    "name": "News",
+    "url": "https://openai.com/news/"
+   },
+   {
+    "name": "API changelog",
+    "url": "https://developers.openai.com/api/docs/changelog"
+   },
+   {
+    "name": "Deprecations",
+    "url": "https://developers.openai.com/api/docs/deprecations"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "match": "Anthropic",
+  "focus": "Claude models, Claude Code, the Agent SDK and Managed Agents",
+  "links": [
+   {
+    "name": "News",
+    "url": "https://www.anthropic.com/news"
+   },
+   {
+    "name": "Platform release notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview"
+   },
+   {
+    "name": "Engineering",
+    "url": "https://www.anthropic.com/engineering"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "google",
+  "name": "Google DeepMind",
+  "match": "Google DeepMind",
+  "focus": "Gemini models, Gemini Live voice, the Agent Development Kit",
+  "links": [
+   {
+    "name": "Blog",
+    "url": "https://deepmind.google/blog/"
+   },
+   {
+    "name": "Gemini API changelog",
+    "url": "https://aistudio.google.com/docs/changelog"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "meta",
+  "name": "Meta",
+  "match": "Meta",
+  "focus": "Muse models, real-time voice, open-weight releases",
+  "links": [
+   {
+    "name": "AI at Meta",
+    "url": "https://ai.meta.com/blog/"
+   },
+   {
+    "name": "Developer blog",
+    "url": "https://dev.meta.ai/resources/blog/"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "match": "DeepSeek",
+  "focus": "Low-cost open models with strong agentic coding",
+  "links": [
+   {
+    "name": "Changelog",
+    "url": "https://api-docs.deepseek.com/updates"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "qwen",
+  "name": "Alibaba Qwen",
+  "match": "Alibaba Qwen",
+  "focus": "Qwen4 models, open weights, audio models",
+  "links": [
+   {
+    "name": "Models on Hugging Face",
+    "url": "https://huggingface.co/Qwen"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "mistral",
+  "name": "Mistral",
+  "match": "Mistral",
+  "focus": "Mistral 5 models, Voxtral speech, Studio agents and evaluations",
+  "links": [
+   {
+    "name": "Changelog",
+    "url": "https://docs.mistral.ai/resources/changelogs"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "xai",
+  "name": "xAI",
+  "match": "xAI",
+  "focus": "Grok models and Grok Voice",
+  "links": [
+   {
+    "name": "Release notes",
+    "url": "https://docs.grok.com/developers/release-notes"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "match": "Microsoft",
+  "focus": "Agent Framework, Foundry, speech models, research",
+  "links": [
+   {
+    "name": "Research blog",
+    "url": "https://www.microsoft.com/en-us/research/blog/"
+   },
+   {
+    "name": "Agent Framework blog",
+    "url": "https://devblogs.microsoft.com/agent-framework/"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "nvidia",
+  "name": "NVIDIA",
+  "match": "NVIDIA",
+  "focus": "Nemotron models, inference software, garak security testing",
+  "links": [
+   {
+    "name": "Technical blog",
+    "url": "https://developer.nvidia.com/blog/"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "cohere",
+  "name": "Cohere",
+  "match": "Cohere",
+  "focus": "Enterprise language and speech models",
+  "links": [
+   {
+    "name": "Blog",
+    "url": "https://cohere.com/blog"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "match": "Amazon",
+  "focus": "Nova models, Bedrock, Strands Agents",
+  "links": [
+   {
+    "name": "Machine learning blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "huggingface",
+  "name": "Hugging Face",
+  "match": "Hugging Face",
+  "focus": "The open model hub, smolagents, leaderboards",
+  "links": [
+   {
+    "name": "Blog",
+    "url": "https://huggingface.co/blog"
+   },
+   {
+    "name": "Daily papers",
+    "url": "https://huggingface.co/papers"
+   }
+  ],
+  "feed": true
+ },
+ {
+  "id": "moonshot",
+  "name": "Moonshot AI",
+  "match": "Moonshot AI",
+  "focus": "Kimi models",
+  "links": [
+   {
+    "name": "Platform",
+    "url": "https://platform.moonshot.ai/"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "zai",
+  "name": "Z.ai",
+  "match": "Z.ai",
+  "focus": "GLM models",
+  "links": [
+   {
+    "name": "Site",
+    "url": "https://z.ai"
+   }
+  ],
+  "feed": false
+ },
+ {
+  "id": "minimax",
+  "name": "MiniMax",
+  "match": "MiniMax",
+  "focus": "MiniMax M-series models",
+  "links": [
+   {
+    "name": "Model release notes",
+    "url": "https://platform.minimax.io/docs/release-notes/models"
+   }
+  ],
+  "feed": false
+ }
+]

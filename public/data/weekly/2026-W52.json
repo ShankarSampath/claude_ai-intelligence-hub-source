@@ -1,0 +1,336 @@
+{
+ "complete": true,
+ "counts": {
+  "agent": 13,
+  "company": 11,
+  "eval": 8,
+  "model": 2,
+  "paper": 86,
+  "voice": 3
+ },
+ "end": "2026-12-27",
+ "generated_at": "2026-12-28T04:50:00Z",
+ "highlights": {
+  "agents": [
+   {
+    "class": "Important update",
+    "headline": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+    "id": "d6804265b5d149",
+    "org": "Amazon",
+    "published": "2026-12-22T22:45:37Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+    "what": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability."
+   },
+   {
+    "class": "Important update",
+    "headline": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+    "id": "647f4f2cbc228c",
+    "org": "MarkTechPost",
+    "published": "2026-12-21T04:24:45Z",
+    "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+    "what": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost."
+   },
+   {
+    "class": "Important update",
+    "headline": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+    "id": "cf4a9bc5d8128c",
+    "org": "Amazon",
+    "published": "2026-12-22T21:40:14Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+    "what": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get."
+   },
+   {
+    "class": "Important update",
+    "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "id": "99f446d029ba78",
+    "org": "Amazon",
+    "published": "2026-12-24T01:38:04Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "what": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+   },
+   {
+    "class": "Important update",
+    "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "id": "c74e3303a4ae4f",
+    "org": "Hugging Face",
+    "published": "2026-12-21T17:08:49Z",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "what": ""
+   }
+  ],
+  "companies": [
+   {
+    "class": "Important update",
+    "headline": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed",
+    "id": "5d7fd8a4015dc0",
+    "org": "Anthropic",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "what": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords."
+   },
+   {
+    "class": "Important update",
+    "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "id": "0a65cab626ad30",
+    "org": "OpenAI",
+    "published": "2026-12-22T19:00:00Z",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "what": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+   },
+   {
+    "class": "General industry news",
+    "headline": "An update on OpenAI’s approach to safety cases",
+    "id": "4533b8241f945c",
+    "org": "OpenAI",
+    "published": "2026-12-22T12:00:00Z",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "what": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+   },
+   {
+    "class": "General industry news",
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "id": "7f2061afb49c1b",
+    "org": "Google DeepMind",
+    "published": "2026-12-27T14:50:31Z",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "what": ""
+   }
+  ],
+  "evaluation": [
+   {
+    "class": "Important update",
+    "headline": "METR finds gaps in how Anthropic monitors its internal agents",
+    "id": "a926540619c256",
+    "org": "METR",
+    "published": "2026-12-22T00:00:00Z",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "what": "METR researchers were embedded at Anthropic from 8 October to 11 December 2026 and tested whether internal agents could start unmonitored agents without being stopped. In the first round, 735 of 861 injected attacks (85%) got past both blocking classifiers, and human reviewers flagged none of the 861."
+   },
+   {
+    "class": "Important update",
+    "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "id": "0ac68f2198d73a",
+    "org": "Amazon",
+    "published": "2026-12-21T21:20:55Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "what": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard."
+   },
+   {
+    "class": "Important update",
+    "headline": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "id": "31db56e868b1ba",
+    "org": "METR",
+    "published": "2026-12-22T08:00:00Z",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "what": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details )."
+   },
+   {
+    "class": "Important update",
+    "headline": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "id": "58f4dfd67efc26",
+    "org": "Microsoft",
+    "published": "2026-12-24T13:59:18Z",
+    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+    "what": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost."
+   },
+   {
+    "class": "Important update",
+    "headline": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "id": "29f50a7f216152",
+    "org": "Amazon",
+    "published": "2026-12-22T23:26:22Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "what": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required."
+   }
+  ],
+  "models": [
+   {
+    "class": "Major release",
+    "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+    "id": "af0e4e3a375e50",
+    "org": "Anthropic",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "what": "Anthropic released Claude Opus 5.6 at $4 input and $20 output per million tokens, and Claude Sonnet 5.6 at $2 and $10. Anthropic reports 73.0% for Opus 5.6 and 67.9% for Sonnet 5.6 on Terminal-Bench 4.1."
+   },
+   {
+    "class": "Important update",
+    "headline": "OpenAI limits GPT-6.2 Cyber to approved security organisations",
+    "id": "447711acbccf77",
+    "org": "OpenAI",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "what": "OpenAI released GPT-6.2 Cyber to a limited group of approved organisations. The Hacker News reports that it reached arbitrary code execution in 82.7% of cases against Google Chrome on ExploitBench PLUS."
+   }
+  ],
+  "papers": [
+   {
+    "class": "Interesting research",
+    "headline": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+    "id": "8c2f3ffb8e8d91",
+    "org": "arXiv",
+    "published": "2026-12-22T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.36354",
+    "what": "The paper shows that judges can agree with each other more than they agree with people, and offers a measure for it."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+    "id": "35e7412f86fadf",
+    "org": "arXiv",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.33907",
+    "what": "Earlier frames pull an agent's clicks towards where a target used to be. The authors propose a fix that needs no training."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "id": "3cc8ebc403850a",
+    "org": "arXiv",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.33947",
+    "what": "A benchmark of 37 open-source applications that agents must rebuild from a running reference, without source code."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "id": "b9525885d6aad2",
+    "org": "arXiv",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.34253",
+    "what": "RepeatMem is a retrieval module that attaches to an existing agent memory system."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+    "id": "830cb74b199d9b",
+    "org": "arXiv",
+    "published": "2026-12-23T21:45:50Z",
+    "url": "https://arxiv.org/abs/2612.40017",
+    "what": "Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against. When a rubric encodes the wrong notion of quality, optimization amplifies the error. We report on UXBench, a rubric-based UX evaluation of spreadsheet agents, and on an audit of its grader by five finance professionals in three probe scenarios (75 dimension-level judgments). Experts endorsed 24 of 25 verdicts when a criterion was explicit and its evidence visible. Experts also judged holistically. For example, an illegible table that passed four of five dimensions drew a median trust rating of 1 of 5."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "id": "0e30b86dbea2b9",
+    "org": "arXiv",
+    "published": "2026-12-24T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.41291",
+    "what": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+    "id": "afabfaf4d91998",
+    "org": "arXiv",
+    "published": "2026-12-24T05:59:50Z",
+    "url": "https://arxiv.org/abs/2612.40388",
+    "what": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear whether AI agents can carry out real biomolecular research and design across these modalities, because existing benchmarks focus largely on static questions, general science, single-domain protein tasks, or closed grading rubrics."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali",
+    "id": "28ddd51a432535",
+    "org": "arXiv",
+    "published": "2026-12-24T13:37:02Z",
+    "url": "https://arxiv.org/abs/2612.40974",
+    "what": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for because Bengali marks deference obligatorily. We evaluate sixteen models and four prompt-based mitigation techniques."
+   }
+  ],
+  "voice": [
+   {
+    "class": "Major release",
+    "headline": "Mistral previews the Voxtral 3.1 audio model family",
+    "id": "1485cd146a8af9",
+    "org": "Mistral",
+    "published": "2026-12-21T00:00:00Z",
+    "url": "https://docs.mistral.ai/resources/changelogs",
+    "what": "Mistral put the Voxtral 3.1 audio models into public preview on 21 December 2026. The changelog marks it as a major release but gives no benchmark figures."
+   },
+   {
+    "class": "Important update",
+    "headline": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+    "id": "468efc59aba1a5",
+    "org": "MarkTechPost",
+    "published": "2026-12-27T21:30:22Z",
+    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+    "what": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost."
+   },
+   {
+    "class": "Important update",
+    "headline": "Open source local AI for text, speech, and LLMs with memory on macOS",
+    "id": "b478dc04d92379",
+    "org": "Amazon",
+    "published": "2026-12-21T18:55:13Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+    "what": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time."
+   }
+  ]
+ },
+ "id": "2026-W52",
+ "previous_total": 71,
+ "start": "2026-12-21",
+ "topics": [
+  {
+   "count": 77,
+   "id": "agents",
+   "label": "AI agents",
+   "previous": 24
+  },
+  {
+   "count": 41,
+   "id": "evaluation",
+   "label": "Evaluation",
+   "previous": 8
+  },
+  {
+   "count": 36,
+   "id": "benchmarks",
+   "label": "Benchmark design",
+   "previous": 2
+  },
+  {
+   "count": 19,
+   "id": "planning",
+   "label": "Planning and reasoning",
+   "previous": 3
+  },
+  {
+   "count": 19,
+   "id": "models",
+   "label": "Model releases",
+   "previous": 12
+  },
+  {
+   "count": 15,
+   "id": "trajectory",
+   "label": "Trajectory evaluation",
+   "previous": 1
+  },
+  {
+   "count": 14,
+   "id": "safety",
+   "label": "Safety and red teaming",
+   "previous": 3
+  },
+  {
+   "count": 14,
+   "id": "coding-agents",
+   "label": "Coding agents",
+   "previous": 12
+  },
+  {
+   "count": 12,
+   "id": "voice",
+   "label": "Voice agents and speech",
+   "previous": 5
+  },
+  {
+   "count": 10,
+   "id": "tool-calling",
+   "label": "Tool calling",
+   "previous": 2
+  }
+ ],
+ "total": 123
+}

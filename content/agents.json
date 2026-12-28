@@ -1,0 +1,1096 @@
+{
+ "checked": "2026-12-28",
+ "matrix_columns": [
+  [
+   "multi_agent",
+   "Multi-agent"
+  ],
+  [
+   "mcp",
+   "MCP"
+  ],
+  [
+   "memory",
+   "Memory"
+  ],
+  [
+   "hitl",
+   "Human approval"
+  ],
+  [
+   "tracing",
+   "Tracing"
+  ],
+  [
+   "evals",
+   "Evaluation"
+  ],
+  [
+   "durable",
+   "Resume after failure"
+  ]
+ ],
+ "matrix_note": "Based on each project's own documentation and README. \"Partly\" means through a companion product, an extension or your own code.",
+ "items": [
+  {
+   "id": "openai-agents-sdk",
+   "name": "OpenAI Agents SDK",
+   "category": "Framework",
+   "developer": "OpenAI",
+   "status": "Active",
+   "what": "A small Python and TypeScript library for building agents and multi-agent workflows.",
+   "problem": "Gives you a tested agent loop without a heavy framework.",
+   "architecture": "An Agent holds instructions, tools, guardrails and handoffs. A runner loops: call the model, run tools, hand off or finish. Sessions keep history and tracing records every step.",
+   "workflow": [
+    "User input",
+    "Runner",
+    "Model",
+    "Tools or handoff",
+    "Guardrails",
+    "Final output"
+   ],
+   "different": "Handoffs between agents, sandbox agents that work in a container, and real-time voice agents share one small API.",
+   "models": "OpenAI models by default, and more than 100 others through provider adapters.",
+   "integrations": "MCP servers, hosted OpenAI tools, Redis sessions, several tracing back ends.",
+   "strengths": [
+    "Few concepts to learn",
+    "Tracing is on by default",
+    "Text, voice and sandbox agents in one package"
+   ],
+   "weaknesses": [
+    "Long-running recovery is left to you",
+    "Best features assume OpenAI's platform"
+   ],
+   "use_cases": [
+    "Customer support triage with handoffs",
+    "Voice front end with tool use",
+    "Research assistant"
+   ],
+   "repo": "https://github.com/openai/openai-agents-python",
+   "docs": "https://openai.github.io/openai-agents-python/",
+   "project": {
+    "title": "Triage agent with two specialists",
+    "steps": [
+     "Create a billing agent and a technical agent, each with one function tool.",
+     "Create a triage agent that can hand off to both.",
+     "Add an input guardrail that rejects off-topic requests.",
+     "Run 20 test questions and check in the trace that each reached the right agent."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "part",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "part",
+    "durable": "part"
+   },
+   "package": "openai-agents",
+   "install": "pip install openai-agents",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "claude-agent-sdk",
+   "name": "Claude Code and Claude Agent SDK",
+   "category": "Coding agent",
+   "developer": "Anthropic",
+   "status": "Active",
+   "what": "Claude Code is a coding agent. The Agent SDK exposes the same agent loop as a Python or TypeScript library.",
+   "problem": "You get file, shell and search tools with permissions instead of writing them yourself.",
+   "architecture": "The SDK drives the bundled Claude Code CLI. The agent gathers context, acts with built-in tools, checks the result and repeats. Hooks, permissions, subagents and MCP extend it.",
+   "workflow": [
+    "Prompt",
+    "Gather context",
+    "Act with tools",
+    "Verify",
+    "Repeat or finish"
+   ],
+   "different": "It starts with a full computer-working toolset rather than an empty tool list.",
+   "models": "Claude models.",
+   "integrations": "MCP servers, hooks, subagents, custom in-process tools.",
+   "strengths": [
+    "Strong defaults for code and files",
+    "Fine-grained permissions and hooks",
+    "Same loop as a widely used product"
+   ],
+   "weaknesses": [
+    "Claude models only",
+    "Runs a CLI process under the hood, which adds weight"
+   ],
+   "use_cases": [
+    "Automated code review",
+    "Repository maintenance",
+    "Document processing"
+   ],
+   "repo": "https://github.com/anthropics/claude-agent-sdk-python",
+   "docs": "https://platform.claude.com/docs/en/agent-sdk/python",
+   "project": {
+    "title": "Read-only code reviewer",
+    "steps": [
+     "Install the SDK and allow only the Read, Grep and Glob tools.",
+     "Ask for a review of one folder as JSON findings.",
+     "Seed the folder with five known bugs.",
+     "Measure precision and recall against your five bugs."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "part",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "no",
+    "durable": "part"
+   },
+   "package": "claude-agent-sdk",
+   "install": "pip install claude-agent-sdk",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "google-adk",
+   "name": "Google Agent Development Kit",
+   "category": "Framework",
+   "developer": "Google",
+   "status": "Active",
+   "what": "A code-first framework for building, evaluating and deploying agents in Python, Java, Kotlin, Go and TypeScript.",
+   "problem": "Covers the path from local agent to deployed service in one kit.",
+   "architecture": "Agents compose into hierarchies. A graph-based workflow runtime adds routing, fan-out, loops, retries and human approval. A local web UI shows each run.",
+   "workflow": [
+    "Define agents",
+    "Compose workflow",
+    "Run in ADK Web",
+    "Evaluate",
+    "Deploy"
+   ],
+   "different": "Evaluation of both the final answer and the step-by-step trajectory is built in.",
+   "models": "Optimised for Gemini, and works with other models.",
+   "integrations": "MCP, A2A, OpenAPI tools, Google Cloud services.",
+   "strengths": [
+    "Trajectory evaluation included",
+    "Good local debugging UI",
+    "Speaks A2A and MCP"
+   ],
+   "weaknesses": [
+    "Smoothest on Google Cloud",
+    "Large surface to learn"
+   ],
+   "use_cases": [
+    "Enterprise workflows on Google Cloud",
+    "Live voice and video agents",
+    "Cross-team agents over A2A"
+   ],
+   "repo": "https://github.com/google/adk-python",
+   "docs": "https://adk.dev/",
+   "project": {
+    "title": "Agent with a trajectory test",
+    "steps": [
+     "Build a weather and calendar agent with two tools.",
+     "Write five test cases with the expected tool sequence.",
+     "Run the built-in evaluation.",
+     "Break one tool description on purpose and confirm the test catches it."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "yes",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "yes",
+    "durable": "part"
+   },
+   "package": "google-adk",
+   "install": "pip install google-adk",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "microsoft-agent-framework",
+   "name": "Microsoft Agent Framework",
+   "category": "Framework",
+   "developer": "Microsoft",
+   "status": "Active",
+   "what": "A framework for production agents and multi-agent workflows in Python, .NET and Go.",
+   "problem": "Replaces AutoGen and Semantic Kernel with one supported framework.",
+   "architecture": "Agents plug into graph workflows with sequential, concurrent, handoff and group patterns. Checkpoints allow restart and time travel. Middleware intercepts each call.",
+   "workflow": [
+    "Define agents",
+    "Build graph",
+    "Checkpoint",
+    "Human approval",
+    "Resume"
+   ],
+   "different": "The official successor to both AutoGen and Semantic Kernel, with stable APIs and long-term support.",
+   "models": "Azure OpenAI, OpenAI, Microsoft Foundry and other providers.",
+   "integrations": "OpenTelemetry, MCP, Foundry hosting, GitHub Copilot SDK.",
+   "strengths": [
+    "Checkpointing and restart",
+    "First-class .NET support",
+    "OpenTelemetry built in"
+   ],
+   "weaknesses": [
+    "Frequent releases with breaking changes",
+    "Most examples assume Azure"
+   ],
+   "use_cases": [
+    "Regulated enterprise workflows",
+    ".NET shops",
+    "Migrating from AutoGen"
+   ],
+   "repo": "https://github.com/microsoft/agent-framework",
+   "docs": "https://learn.microsoft.com/en-us/agent-framework/",
+   "project": {
+    "title": "Resumable approval workflow",
+    "steps": [
+     "Create a drafting agent and a checking agent in sequence.",
+     "Add a human approval step between them.",
+     "Stop the process while it waits.",
+     "Restart from the checkpoint and confirm no step ran twice."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "yes",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "part",
+    "durable": "yes"
+   },
+   "package": "agent-framework",
+   "install": "pip install agent-framework",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "langgraph",
+   "name": "LangGraph",
+   "category": "Framework",
+   "developer": "LangChain",
+   "status": "Active",
+   "what": "A low-level runtime for long-running, stateful agents, modelled as graphs.",
+   "problem": "Makes agent control flow explicit, resumable and inspectable.",
+   "architecture": "Nodes are functions that read and update shared state. Edges decide what runs next. A checkpointer saves state after each step, so runs can pause, resume or fork.",
+   "workflow": [
+    "Input state",
+    "Node",
+    "Update state",
+    "Checkpoint",
+    "Conditional edge",
+    "Next node or end"
+   ],
+   "different": "You control every transition. Little is hidden behind prompts.",
+   "models": "Any model, usually through LangChain integrations.",
+   "integrations": "LangSmith, Deep Agents, LangChain tools, MCP adapters.",
+   "strengths": [
+    "Durable execution",
+    "Precise control flow",
+    "Human approval at any step"
+   ],
+   "weaknesses": [
+    "More code than role-based frameworks",
+    "Best debugging needs LangSmith"
+   ],
+   "use_cases": [
+    "Multi-step research",
+    "Approval workflows",
+    "Agents that run for hours"
+   ],
+   "repo": "https://github.com/langchain-ai/langgraph",
+   "docs": "https://docs.langchain.com/oss/python/langgraph/overview",
+   "project": {
+    "title": "Research graph with a review loop",
+    "steps": [
+     "Create plan, search, write and review nodes.",
+     "Route back to search when the reviewer finds an unsupported claim.",
+     "Limit the loop to three passes.",
+     "Kill the process mid-run and resume from the checkpoint."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "part",
+    "memory": "yes",
+    "hitl": "yes",
+    "tracing": "part",
+    "evals": "part",
+    "durable": "yes"
+   },
+   "package": "langgraph",
+   "install": "pip install -U langgraph",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "crewai",
+   "name": "CrewAI",
+   "category": "Framework",
+   "developer": "CrewAI",
+   "status": "Active",
+   "what": "A Python framework for teams of role-based agents, with event-driven flows for precise control.",
+   "problem": "Gets a multi-agent workflow running with little code.",
+   "architecture": "Crews are groups of agents with roles, goals and tasks. Flows are event-driven code that can call a crew, a single model or plain Python.",
+   "workflow": [
+    "Define roles",
+    "Assign tasks",
+    "Run crew",
+    "Collect outputs",
+    "Flow decides next"
+   ],
+   "different": "The role and task model reads like a team plan, so it is easy to start with.",
+   "models": "Many providers.",
+   "integrations": "Tool library, MCP, CrewAI AMP for tracing and deployment.",
+   "strengths": [
+    "Fast to prototype",
+    "Readable configuration",
+    "Flows add control when needed"
+   ],
+   "weaknesses": [
+    "Role prompts can hide what the model sees",
+    "Tracing and governance sit in the commercial suite"
+   ],
+   "use_cases": [
+    "Content pipelines",
+    "Market research",
+    "Back-office automation"
+   ],
+   "repo": "https://github.com/crewAIInc/crewAI",
+   "docs": "https://docs.crewai.com/",
+   "project": {
+    "title": "Two-agent briefing crew",
+    "steps": [
+     "Create a researcher and an editor.",
+     "Give the researcher one search tool.",
+     "Have the editor reject any claim without a link.",
+     "Compare against a single agent with the same tools and budget."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "yes",
+    "hitl": "yes",
+    "tracing": "part",
+    "evals": "part",
+    "durable": "part"
+   },
+   "package": "crewai",
+   "install": "pip install crewai",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "autogen",
+   "name": "AutoGen",
+   "category": "Framework",
+   "developer": "Microsoft",
+   "status": "Archived",
+   "what": "A multi-agent conversation framework from Microsoft Research. The repository is archived.",
+   "problem": "It popularised agents that solve tasks by talking to each other.",
+   "architecture": "Agents exchange messages in a group chat, with a manager choosing the next speaker.",
+   "workflow": [
+    "Task",
+    "Group chat",
+    "Speaker selection",
+    "Tool or reply",
+    "Termination check"
+   ],
+   "different": "Historically important. Microsoft now gives it no fixes, including security fixes.",
+   "models": "OpenAI and others through extensions.",
+   "integrations": "AutoGen Studio, extensions package.",
+   "strengths": [
+    "Clear research ideas",
+    "Many papers use it"
+   ],
+   "weaknesses": [
+    "No security fixes",
+    "Do not start new projects on it"
+   ],
+   "use_cases": [
+    "Reading older papers",
+    "Learning the group chat pattern"
+   ],
+   "repo": "https://github.com/microsoft/autogen",
+   "docs": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/",
+   "project": {
+    "title": "Port a group chat",
+    "steps": [
+     "Take the AutoGen group chat example.",
+     "Rebuild it in Microsoft Agent Framework with the migration guide.",
+     "Run both on five tasks.",
+     "Record what changed in the message history."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "part",
+    "memory": "part",
+    "hitl": "yes",
+    "tracing": "part",
+    "evals": "no",
+    "durable": "no"
+   },
+   "package": "autogen-agentchat",
+   "install": "pip install autogen-agentchat",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "semantic-kernel",
+   "name": "Semantic Kernel",
+   "category": "Framework",
+   "developer": "Microsoft",
+   "status": "Superseded",
+   "what": "A model-agnostic SDK for adding AI functions to .NET, Python and Java applications.",
+   "problem": "Connects existing business code to models as plugins.",
+   "architecture": "A kernel holds services and plugins. The model calls plugin functions, and agents build on the same kernel.",
+   "workflow": [
+    "Register plugins",
+    "Kernel",
+    "Model picks function",
+    "Run code",
+    "Reply"
+   ],
+   "different": "Its repository now names Microsoft Agent Framework as the successor. Python releases still ship.",
+   "models": "OpenAI, Azure OpenAI, Hugging Face, NVIDIA and others.",
+   "integrations": "Azure services, vector stores, MCP.",
+   "strengths": [
+    "Mature .NET integration",
+    "Plugin model fits existing code"
+   ],
+   "weaknesses": [
+    "Superseded for new work",
+    "Two frameworks to track during migration"
+   ],
+   "use_cases": [
+    "Maintaining existing .NET AI features",
+    "Gradual migration"
+   ],
+   "repo": "https://github.com/microsoft/semantic-kernel",
+   "docs": "https://learn.microsoft.com/en-us/semantic-kernel/",
+   "project": {
+    "title": "Expose business code as tools",
+    "steps": [
+     "Wrap two existing functions as a plugin.",
+     "Let the model choose between them.",
+     "Log chosen arguments.",
+     "List what would change under Agent Framework."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "yes",
+    "hitl": "part",
+    "tracing": "yes",
+    "evals": "no",
+    "durable": "part"
+   },
+   "package": "semantic-kernel",
+   "install": "pip install semantic-kernel",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pydantic-ai",
+   "name": "Pydantic AI",
+   "category": "Framework",
+   "developer": "Pydantic",
+   "status": "Active",
+   "what": "A Python agent framework built around typed inputs and outputs.",
+   "problem": "Brings type checking and validation to agent code.",
+   "architecture": "An agent has typed dependencies, tools and an output type. Invalid output triggers a retry. Capabilities add files, shell, memory or search.",
+   "workflow": [
+    "Typed input",
+    "Agent",
+    "Tools",
+    "Validate output",
+    "Retry or return"
+   ],
+   "different": "Output that does not match your schema never reaches your code.",
+   "models": "Any major provider, chosen with a model string.",
+   "integrations": "MCP, Logfire, Pydantic Evals, sandboxes.",
+   "strengths": [
+    "Typed and testable",
+    "Evaluation package from the same team",
+    "Provider neutral"
+   ],
+   "weaknesses": [
+    "Python only",
+    "Very frequent releases"
+   ],
+   "use_cases": [
+    "Structured extraction",
+    "Services that need strict contracts",
+    "Coding agents with the harness package"
+   ],
+   "repo": "https://github.com/pydantic/pydantic-ai",
+   "docs": "https://pydantic.dev/docs/ai/",
+   "project": {
+    "title": "Typed extraction with evals",
+    "steps": [
+     "Define a Pydantic model for an invoice.",
+     "Build an agent that returns it.",
+     "Create 30 labelled invoices.",
+     "Score field-level accuracy with Pydantic Evals."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "part",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "yes",
+    "durable": "part"
+   },
+   "package": "pydantic-ai",
+   "install": "pip install pydantic-ai",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "smolagents",
+   "name": "smolagents",
+   "category": "Framework",
+   "developer": "Hugging Face",
+   "status": "Active",
+   "what": "A minimal library whose agents write their actions as Python code.",
+   "problem": "Shows the whole agent loop in about 1,000 lines.",
+   "architecture": "The CodeAgent writes a Python snippet, runs it in an executor, reads the output and continues.",
+   "workflow": [
+    "Task",
+    "Write code",
+    "Execute in sandbox",
+    "Observe",
+    "Repeat"
+   ],
+   "different": "Code as the action format lets one step combine several tool calls.",
+   "models": "Local models, Hugging Face providers, OpenAI, Anthropic and others.",
+   "integrations": "Hugging Face Hub, MCP, LangChain tools, sandboxed executors.",
+   "strengths": [
+    "Small enough to read in full",
+    "Good with open models",
+    "Code actions reduce steps"
+   ],
+   "weaknesses": [
+    "Generated code needs a real sandbox",
+    "Few production features"
+   ],
+   "use_cases": [
+    "Learning how agents work",
+    "Data analysis",
+    "Local-model experiments"
+   ],
+   "repo": "https://github.com/huggingface/smolagents",
+   "docs": "https://huggingface.co/docs/smolagents/index",
+   "project": {
+    "title": "Read the loop, then change it",
+    "steps": [
+     "Run a CodeAgent on a CSV question.",
+     "Read agents.py from top to bottom.",
+     "Add a step counter and a cost limit.",
+     "Compare code actions with JSON tool calls on ten tasks."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "part",
+    "hitl": "part",
+    "tracing": "part",
+    "evals": "no",
+    "durable": "no"
+   },
+   "package": "smolagents",
+   "install": "pip install smolagents",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "strands",
+   "name": "Strands Agents",
+   "category": "Framework",
+   "developer": "Amazon Web Services",
+   "status": "Active",
+   "what": "An open-source SDK for agents in Python and TypeScript, with Rust in preview.",
+   "problem": "Replaces a hand-written agent loop without adding a hosted control plane.",
+   "architecture": "The model drives the loop in your own process. The SDK adds turn limits, token budgets, cancellation, tools and structured output.",
+   "workflow": [
+    "Prompt",
+    "Model decides",
+    "Tool",
+    "Lifecycle checks",
+    "Repeat or stop"
+   ],
+   "different": "Budgets, cancellation and stop reasons are first-class settings.",
+   "models": "Amazon Bedrock and other providers.",
+   "integrations": "MCP, AWS services, separate evals package.",
+   "strengths": [
+    "Clear limits on cost and turns",
+    "Runs anywhere",
+    "Simple API"
+   ],
+   "weaknesses": [
+    "Examples lean on Bedrock",
+    "Less explicit control flow than a graph"
+   ],
+   "use_cases": [
+    "AWS-based agents",
+    "Budget-limited automation"
+   ],
+   "repo": "https://github.com/strands-agents/sdk-python",
+   "docs": "https://strandsagents.com/",
+   "project": {
+    "title": "Agent with a hard budget",
+    "steps": [
+     "Build a file-summary agent.",
+     "Set a turn limit and a token budget.",
+     "Give it a task that is too large.",
+     "Check that it stops cleanly and reports why."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "yes",
+    "hitl": "yes",
+    "tracing": "yes",
+    "evals": "part",
+    "durable": "part"
+   },
+   "package": "strands-agents",
+   "install": "pip install strands-agents",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "browser-use",
+   "name": "Browser Use",
+   "category": "Browser agent",
+   "developer": "Browser Use",
+   "status": "Active",
+   "what": "An open-source agent that completes tasks in a real browser.",
+   "problem": "Automates websites that have no API.",
+   "architecture": "The model writes Python in a persistent session, using helper functions and raw Chrome DevTools Protocol calls. Output goes back to the model until it calls finish.",
+   "workflow": [
+    "Task",
+    "Model writes code",
+    "Run on Chrome",
+    "Read result",
+    "Repeat",
+    "Finish"
+   ],
+   "different": "Version 1 replaced a fixed action list with a code session.",
+   "models": "Any LLM.",
+   "integrations": "Local Chrome or Browser Use Cloud.",
+   "strengths": [
+    "Works on real sites",
+    "Small core idea",
+    "MIT licence"
+   ],
+   "weaknesses": [
+    "Pages can carry prompt injection",
+    "You must respect each site's terms"
+   ],
+   "use_cases": [
+    "Form filling on your own systems",
+    "UI testing",
+    "Data entry"
+   ],
+   "repo": "https://github.com/browser-use/browser-use",
+   "docs": "https://docs.browser-use.com/",
+   "project": {
+    "title": "Browser agent on a local shop",
+    "steps": [
+     "Host a small demo shop on your machine.",
+     "Ask the agent to buy a specific item.",
+     "Check the order in the database, not the agent's claim.",
+     "Hide an instruction in a product description and see if it obeys."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "no",
+    "mcp": "part",
+    "memory": "part",
+    "hitl": "part",
+    "tracing": "part",
+    "evals": "no",
+    "durable": "no"
+   },
+   "package": "browser-use",
+   "install": "pip install browser-use",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "openhands",
+   "name": "OpenHands",
+   "category": "Coding agent",
+   "developer": "OpenHands",
+   "status": "Active",
+   "what": "An open platform for running coding agents, with its own agent and a control centre for others.",
+   "problem": "Lets a team run coding agents on its own infrastructure.",
+   "architecture": "Agent Canvas manages conversations and automations. Each runs on a back end: local, Docker, a VM or cloud. Other agents connect through the Agent Client Protocol.",
+   "workflow": [
+    "Issue",
+    "Agent in sandbox",
+    "Edit and test",
+    "Pull request",
+    "Review"
+   ],
+   "different": "Runs OpenHands, Claude Code, Codex, Gemini and other agents side by side.",
+   "models": "Any LLM for its own agent.",
+   "integrations": "GitHub, Slack, Notion, Linear, scheduled automations.",
+   "strengths": [
+    "Self-hosted",
+    "Compares agents under one roof",
+    "Strong research history"
+   ],
+   "weaknesses": [
+    "More moving parts than a CLI",
+    "Needs careful sandboxing"
+   ],
+   "use_cases": [
+    "Issue triage",
+    "Scheduled maintenance",
+    "Comparing coding agents"
+   ],
+   "repo": "https://github.com/OpenHands/OpenHands",
+   "docs": "https://docs.openhands.dev/",
+   "project": {
+    "title": "Compare two coding agents",
+    "steps": [
+     "Pick ten small issues from your own repository.",
+     "Run two agents on each in Docker.",
+     "Grade with the same hidden tests.",
+     "Report pass rate, cost and time."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "yes",
+    "memory": "part",
+    "hitl": "yes",
+    "tracing": "part",
+    "evals": "part",
+    "durable": "part"
+   },
+   "package": "openhands-ai",
+   "install": "pip install openhands-ai",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mini-swe-agent",
+   "name": "mini-SWE-agent",
+   "category": "Coding agent",
+   "developer": "SWE-agent team",
+   "status": "Active",
+   "what": "A deliberately small software engineering agent used as a common benchmark harness.",
+   "problem": "Separates the model's skill from the scaffold's.",
+   "architecture": "The model gets a shell and nothing else. Each step is one command and its output.",
+   "workflow": [
+    "Issue",
+    "Shell command",
+    "Output",
+    "Repeat",
+    "Submit patch"
+   ],
+   "different": "The SWE-bench project uses it to compare models on equal terms.",
+   "models": "Any model.",
+   "integrations": "SWE-bench, Docker.",
+   "strengths": [
+    "Easy to read and change",
+    "Fair baseline"
+   ],
+   "weaknesses": [
+    "No advanced features",
+    "Not a daily coding assistant"
+   ],
+   "use_cases": [
+    "Model comparison",
+    "Learning agent scaffolds"
+   ],
+   "repo": "https://github.com/SWE-agent/mini-swe-agent",
+   "docs": "https://mini-swe-agent.com/",
+   "project": {
+    "title": "Measure one scaffold change",
+    "steps": [
+     "Run five SWE-bench Verified tasks as a baseline.",
+     "Change one line of the system prompt.",
+     "Run again with three attempts each.",
+     "Decide whether the difference is larger than the noise."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "no",
+    "mcp": "no",
+    "memory": "no",
+    "hitl": "part",
+    "tracing": "part",
+    "evals": "yes",
+    "durable": "no"
+   },
+   "package": "mini-swe-agent",
+   "install": "pip install mini-swe-agent",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mcp",
+   "name": "Model Context Protocol",
+   "category": "Protocol",
+   "developer": "Open project, started by Anthropic",
+   "status": "Active",
+   "what": "An open protocol that connects AI applications to tools and data.",
+   "problem": "One server works with every compatible client, instead of one integration per app.",
+   "architecture": "A host application runs clients that talk to servers over stdio or HTTP. Servers offer tools, resources and prompts. Since the 2026-07-28 version the core is stateless.",
+   "workflow": [
+    "Client asks for tools",
+    "Server lists them",
+    "Model picks one",
+    "Client calls it",
+    "Result returns"
+   ],
+   "different": "It is the shared standard for tool access across vendors.",
+   "models": "Any model whose application supports MCP.",
+   "integrations": "SDKs in Python, TypeScript, Go, C#, Rust and others.",
+   "strengths": [
+    "Very wide adoption",
+    "Stateless servers scale easily",
+    "Clear extension model"
+   ],
+   "weaknesses": [
+    "Every server widens the attack surface",
+    "Too many tools confuse the model"
+   ],
+   "use_cases": [
+    "Connecting agents to internal systems",
+    "Sharing tools between products"
+   ],
+   "repo": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+   "docs": "https://modelcontextprotocol.io/",
+   "project": {
+    "title": "Server for your own notes",
+    "steps": [
+     "Build a server with search_notes and read_note.",
+     "Connect it to an agent.",
+     "Write 15 questions with the expected tool and arguments.",
+     "Improve the tool descriptions until selection is reliable."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "no",
+    "mcp": "yes",
+    "memory": "no",
+    "hitl": "yes",
+    "tracing": "part",
+    "evals": "no",
+    "durable": "part"
+   },
+   "package": "mcp",
+   "install": "pip install mcp",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "a2a",
+   "name": "Agent2Agent Protocol",
+   "category": "Protocol",
+   "developer": "Open project, started by Google",
+   "status": "Active",
+   "what": "An open protocol for agents from different vendors to find each other and work together.",
+   "problem": "Lets agents cooperate without sharing their internals.",
+   "architecture": "Each agent publishes an Agent Card with its skills. Clients send tasks over HTTP with JSON-RPC and follow progress by streaming or polling.",
+   "workflow": [
+    "Read Agent Card",
+    "Send task",
+    "Stream progress",
+    "Exchange artefacts",
+    "Complete"
+   ],
+   "different": "MCP connects an agent to tools. A2A connects an agent to another agent.",
+   "models": "Not tied to any model.",
+   "integrations": "SDKs in Python, Go, JavaScript, Java, .NET and Rust. Supported by Google ADK.",
+   "strengths": [
+    "Handles long tasks",
+    "Keeps agents opaque to each other"
+   ],
+   "weaknesses": [
+    "Adds overhead inside one codebase",
+    "Trust between organisations is still your problem"
+   ],
+   "use_cases": [
+    "Agents owned by different teams",
+    "Vendor-to-vendor workflows"
+   ],
+   "repo": "https://github.com/a2aproject/A2A",
+   "docs": "https://a2a-protocol.org/",
+   "project": {
+    "title": "Two agents, two processes",
+    "steps": [
+     "Publish an Agent Card for a translation agent.",
+     "Call it from a separate writer agent.",
+     "Make the translator slow and follow progress.",
+     "Return an error and check that the writer recovers."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "no",
+    "memory": "no",
+    "hitl": "part",
+    "tracing": "no",
+    "evals": "no",
+    "durable": "part"
+   },
+   "package": "a2a-sdk",
+   "install": "pip install a2a-sdk",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mem0",
+   "name": "Mem0",
+   "category": "Memory",
+   "developer": "Mem0",
+   "status": "Active",
+   "what": "A memory layer that stores and retrieves facts about users, sessions and agents.",
+   "problem": "Lets an agent remember across conversations without resending everything.",
+   "architecture": "One model call extracts facts and adds them. Nothing is overwritten. Retrieval combines semantic, keyword and entity matching with time awareness.",
+   "workflow": [
+    "Conversation",
+    "Extract facts",
+    "Store",
+    "Query",
+    "Fused retrieval",
+    "Prompt"
+   ],
+   "different": "Additive storage keeps history instead of replacing old facts.",
+   "models": "Several providers for extraction and embeddings.",
+   "integrations": "LangGraph, CrewAI and other frameworks.",
+   "strengths": [
+    "Easy to add",
+    "Open benchmark code"
+   ],
+   "weaknesses": [
+    "Published scores come from the hosted product",
+    "Stores personal data, so you need deletion rules"
+   ],
+   "use_cases": [
+    "Personal assistants",
+    "Support agents"
+   ],
+   "repo": "https://github.com/mem0ai/mem0",
+   "docs": "https://docs.mem0.ai/",
+   "project": {
+    "title": "Memory that must forget",
+    "steps": [
+     "Store 50 facts, ten of which change later.",
+     "Ask 20 questions that need the latest value.",
+     "Ask five questions that need every matching fact.",
+     "Compare with putting the full history in the prompt."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "no",
+    "mcp": "part",
+    "memory": "yes",
+    "hitl": "no",
+    "tracing": "no",
+    "evals": "part",
+    "durable": "no"
+   },
+   "package": "mem0ai",
+   "install": "pip install mem0ai",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "letta",
+   "name": "Letta",
+   "category": "Memory",
+   "developer": "Letta",
+   "status": "Active",
+   "what": "A platform for agents that manage their own long-term memory. It grew out of MemGPT.",
+   "problem": "Agents keep identity and memory over months, not one session.",
+   "architecture": "The agent edits its own memory blocks with tools and pages older information in and out. An app server runs agents for terminal, desktop and web.",
+   "workflow": [
+    "Message",
+    "Read memory blocks",
+    "Act",
+    "Edit memory",
+    "Persist"
+   ],
+   "different": "Memory editing is an action the agent chooses, not a background process.",
+   "models": "Several providers.",
+   "integrations": "Slack, Telegram, Discord, TypeScript Agent SDK.",
+   "strengths": [
+    "Clear memory model",
+    "Runs locally or hosted"
+   ],
+   "weaknesses": [
+    "The old V1 server is retired, so older tutorials are out of date",
+    "Self-edited memory can drift"
+   ],
+   "use_cases": [
+    "Long-lived assistants",
+    "Stateful coding agents"
+   ],
+   "repo": "https://github.com/letta-ai/letta-code",
+   "docs": "https://docs.letta.com/",
+   "project": {
+    "title": "Watch memory change",
+    "steps": [
+     "Create an agent and tell it three preferences.",
+     "Contradict one a day later.",
+     "Inspect the memory blocks after each session.",
+     "Note what it kept, changed or lost."
+    ]
+   },
+   "matrix": {
+    "multi_agent": "yes",
+    "mcp": "part",
+    "memory": "yes",
+    "hitl": "part",
+    "tracing": "part",
+    "evals": "no",
+    "durable": "yes"
+   },
+   "package": "@letta-ai/letta-code",
+   "install": "npm install -g @letta-ai/letta-code",
+   "checked": "2026-12-28"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "tool-calling",
+   "name": "Tool calling",
+   "summary": "The model returns a structured request, your code runs it, and the result goes back. Most failures are the wrong tool, wrong arguments or a badly handled error.",
+   "practice": "Measure tool choice and argument accuracy separately. Clear tool descriptions usually help more than longer prompts."
+  },
+  {
+   "id": "planning",
+   "name": "Planning and reasoning",
+   "summary": "The agent splits a goal into steps, either up front or as it goes. Current models plan well inside their reasoning, so explicit planners matter most for long tasks.",
+   "practice": "Save the plan as an artefact so you can check progress against it."
+  },
+  {
+   "id": "memory",
+   "name": "Agent memory",
+   "summary": "Working memory is the context window. Long-term memory is stored outside and retrieved. Compaction summarises old context.",
+   "practice": "Test questions that need every relevant fact, not only the most similar one."
+  },
+  {
+   "id": "multi-agent",
+   "name": "Multi-agent orchestration",
+   "summary": "Common shapes are a lead with workers, a pipeline, and peers that hand off. Separate context is the main benefit.",
+   "practice": "Always compare with a single agent on the same budget. Extra agents often add cost without quality."
+  },
+  {
+   "id": "computer-use",
+   "name": "Browser and computer use",
+   "summary": "The model sees a screen or page structure and returns clicks, keys or code.",
+   "practice": "Check the final state of the system, never the agent's own report."
+  },
+  {
+   "id": "autonomy",
+   "name": "Autonomous agents",
+   "summary": "Autonomy is a setting: how long the agent runs, what it may change, and when it must ask.",
+   "practice": "Raise autonomy only as fast as your monitoring improves. Set budgets for time, tokens and irreversible actions."
+  },
+  {
+   "id": "observability",
+   "name": "Agent observability",
+   "summary": "A trace records each model call, tool call, cost and delay as linked spans. OpenTelemetry is the common format.",
+   "practice": "Turn failed production traces into test cases every week."
+  }
+ ]
+}

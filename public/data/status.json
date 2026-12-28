@@ -1,0 +1,473 @@
+{
+ "archive": [
+  "2026-07",
+  "2026-06"
+ ],
+ "generated_at": "2026-12-28T04:49:36Z",
+ "sections": {
+  "agents": "2026-12-28T04:49:36Z",
+  "benchmarks": "2026-12-28T04:49:36Z",
+  "briefing": "2026-12-28T04:49:36Z",
+  "companies": "2026-12-28T04:49:36Z",
+  "evaluation": "2026-12-28T04:49:36Z",
+  "models": "2026-12-28T04:49:36Z",
+  "papers": "2026-12-28T04:49:36Z",
+  "radar": null,
+  "voice": "2026-12-28T04:49:36Z"
+ },
+ "sources": {
+  "agent-framework-blog": {
+   "count": 3,
+   "error": null,
+   "failures": 0,
+   "id": "agent-framework-blog",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Microsoft Agent Framework Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "agents",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://devblogs.microsoft.com/agent-framework/feed/"
+  },
+  "arxiv": {
+   "count": 40,
+   "error": null,
+   "failures": 0,
+   "id": "arxiv",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "arXiv API",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "papers",
+    "evaluation",
+    "voice"
+   ],
+   "tier": "data",
+   "url": "https://export.arxiv.org/api/query"
+  },
+  "aws-ml": {
+   "count": 10,
+   "error": null,
+   "failures": 0,
+   "id": "aws-ml",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "AWS Machine Learning Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+  },
+  "bens-bites": {
+   "count": 0,
+   "error": null,
+   "failures": 0,
+   "id": "bens-bites",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Ben's Bites",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "press",
+   "url": "https://www.bensbites.com/feed"
+  },
+  "claude-platform": {
+   "count": 33,
+   "error": null,
+   "failures": 0,
+   "id": "claude-platform",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Claude Platform release notes",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "briefing",
+    "models",
+    "agents",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  },
+  "deepmind-blog": {
+   "count": 12,
+   "error": null,
+   "failures": 0,
+   "id": "deepmind-blog",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Google DeepMind Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "briefing",
+    "companies",
+    "models"
+   ],
+   "tier": "official",
+   "url": "https://deepmind.google/blog/rss.xml"
+  },
+  "github-api": {
+   "count": 0,
+   "error": "langchain-ai/langgraph: HTTP 403 from api.github.com; openai/openai-agents-python: HTTP 403 from api.github.com; microsoft/agent-framework: HTTP 403 from api.github.com",
+   "failures": 2,
+   "id": "github-api",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": null,
+   "name": "GitHub REST API",
+   "note": null,
+   "ok": false,
+   "schedule": "daily",
+   "sections": [
+    "radar",
+    "agents"
+   ],
+   "tier": "data",
+   "url": ""
+  },
+  "google-ai-blog": {
+   "count": 19,
+   "error": null,
+   "failures": 0,
+   "id": "google-ai-blog",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Google Blog: AI",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "briefing",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://blog.google/technology/ai/rss/"
+  },
+  "hacker-news": {
+   "count": 2,
+   "error": null,
+   "failures": 0,
+   "id": "hacker-news",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Hacker News (Algolia API)",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "data",
+   "url": "https://hn.algolia.com/api/v1/search_by_date"
+  },
+  "hf-daily-papers": {
+   "count": 51,
+   "error": null,
+   "failures": 0,
+   "id": "hf-daily-papers",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Hugging Face Daily Papers",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "papers"
+   ],
+   "tier": "data",
+   "url": "https://huggingface.co/api/daily_papers"
+  },
+  "huggingface-blog": {
+   "count": 10,
+   "error": null,
+   "failures": 0,
+   "id": "huggingface-blog",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Hugging Face Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "briefing",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://huggingface.co/blog/feed.xml"
+  },
+  "latent-space": {
+   "count": 0,
+   "error": "The network proxy refused www.latent.space",
+   "failures": 2,
+   "id": "latent-space",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": null,
+   "name": "Latent Space",
+   "note": null,
+   "ok": false,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "press",
+   "url": "https://www.latent.space/feed"
+  },
+  "litellm-registry": {
+   "count": 249,
+   "error": null,
+   "failures": 0,
+   "id": "litellm-registry",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "LiteLLM model registry",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "models"
+   ],
+   "tier": "data",
+   "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json"
+  },
+  "llm-analysis": {
+   "count": 0,
+   "error": null,
+   "failures": 0,
+   "id": "llm-analysis",
+   "last_attempt": null,
+   "last_success": null,
+   "name": "Claude analysis (optional)",
+   "note": "Not configured. Add the ANTHROPIC_API_KEY secret to turn it on.",
+   "ok": null,
+   "schedule": "daily",
+   "sections": [],
+   "tier": "data",
+   "url": "https://platform.claude.com/docs/en/api/overview"
+  },
+  "marktechpost": {
+   "count": 6,
+   "error": null,
+   "failures": 0,
+   "id": "marktechpost",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "MarkTechPost",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "press",
+   "url": "https://www.marktechpost.com/feed/"
+  },
+  "mcp-blog": {
+   "count": 1,
+   "error": null,
+   "failures": 0,
+   "id": "mcp-blog",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Model Context Protocol Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "agents"
+   ],
+   "tier": "official",
+   "url": "https://blog.modelcontextprotocol.io/index.xml"
+  },
+  "metr": {
+   "count": 7,
+   "error": null,
+   "failures": 0,
+   "id": "metr",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "METR",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "evaluation"
+   ],
+   "tier": "official",
+   "url": "https://metr.org/feed.xml"
+  },
+  "microsoft-research": {
+   "count": 0,
+   "error": null,
+   "failures": 0,
+   "id": "microsoft-research",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Microsoft Research",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://www.microsoft.com/en-us/research/feed/"
+  },
+  "nvidia-developer": {
+   "count": 9,
+   "error": null,
+   "failures": 0,
+   "id": "nvidia-developer",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "NVIDIA Technical Blog",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing",
+    "companies"
+   ],
+   "tier": "official",
+   "url": "https://developer.nvidia.com/blog/feed"
+  },
+  "openai-news": {
+   "count": 45,
+   "error": null,
+   "failures": 0,
+   "id": "openai-news",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "OpenAI News",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "briefing",
+    "companies",
+    "models"
+   ],
+   "tier": "official",
+   "url": "https://openai.com/news/rss.xml"
+  },
+  "package-indexes": {
+   "count": 37,
+   "error": null,
+   "failures": 0,
+   "id": "package-indexes",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "PyPI and npm",
+   "note": null,
+   "ok": true,
+   "schedule": "frequent",
+   "sections": [
+    "agents",
+    "evaluation",
+    "voice"
+   ],
+   "tier": "data",
+   "url": ""
+  },
+  "simon-willison": {
+   "count": 2,
+   "error": null,
+   "failures": 0,
+   "id": "simon-willison",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "Simon Willison",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "community",
+   "url": "https://simonwillison.net/atom/everything/"
+  },
+  "swebench-leaderboard": {
+   "count": 4,
+   "error": null,
+   "failures": 0,
+   "id": "swebench-leaderboard",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "SWE-bench leaderboard data",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "benchmarks"
+   ],
+   "tier": "data",
+   "url": "https://www.swebench.com/"
+  },
+  "tldr-ai": {
+   "count": 5,
+   "error": null,
+   "failures": 0,
+   "id": "tldr-ai",
+   "last_attempt": "2026-12-28T04:49:36Z",
+   "last_success": "2026-12-28T04:49:36Z",
+   "name": "TLDR AI",
+   "note": null,
+   "ok": true,
+   "schedule": "daily",
+   "sections": [
+    "briefing"
+   ],
+   "tier": "press",
+   "url": "https://tldr.tech/api/rss/ai"
+  }
+ },
+ "topics": {
+  "a2a": "A2A",
+  "accent": "Speech accuracy and fairness",
+  "agents": "AI agents",
+  "api-change": "API and pricing changes",
+  "benchmarks": "Benchmark design",
+  "coding-agents": "Coding agents",
+  "computer-use": "Browser and computer use",
+  "duplex": "Real-time and full duplex",
+  "evaluation": "Evaluation",
+  "frameworks": "Agent frameworks",
+  "hallucination": "Hallucination and faithfulness",
+  "judge": "LLM-as-a-judge",
+  "mcp": "MCP",
+  "memory": "Agent memory",
+  "models": "Model releases",
+  "multi-agent": "Multi-agent orchestration",
+  "observability": "Observability",
+  "planning": "Planning and reasoning",
+  "rag": "RAG and retrieval",
+  "safety": "Safety and red teaming",
+  "serving": "Serving and infrastructure",
+  "tool-calling": "Tool calling",
+  "trajectory": "Trajectory evaluation",
+  "voice": "Voice agents and speech"
+ }
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "claude-opus-5-6",
+  "name": "Claude Opus 5.6",
+  "org": "Anthropic",
+  "released": "2026-12-21",
+  "release_source": "https://platform.claude.com/docs/en/release-notes/overview",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Thinking is always on. Effort is the main control."
+ },
+ {
+  "id": "claude-sonnet-5-6",
+  "name": "Claude Sonnet 5.6",
+  "org": "Anthropic",
+  "released": "2026-12-21",
+  "release_source": "https://platform.claude.com/docs/en/release-notes/overview",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Default effort is medium."
+ },
+ {
+  "id": "claude-fable-5-2",
+  "name": "Claude Fable 5.2",
+  "org": "Anthropic",
+  "released": "2026-11-09",
+  "release_source": "https://platform.claude.com/docs/en/release-notes/overview",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Anthropic's highest-priced general model."
+ },
+ {
+  "id": "claude-haiku-5-5",
+  "name": "Claude Haiku 5.5",
+  "org": "Anthropic",
+  "released": "2026-10-07",
+  "release_source": "https://platform.claude.com/docs/en/release-notes/overview",
+  "license": "Proprietary",
+  "type": "General, small",
+  "notes": "Listed price is for prompts up to 100K tokens. Longer prompts cost more."
+ },
+ {
+  "id": "gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "org": "OpenAI",
+  "released": "2026-12-11",
+  "release_source": "https://developers.openai.com/api/docs/changelog",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Persistent mode in beta runs up to 24 hours per turn. Prompts above 272K tokens cost more.",
+  "caps": [
+   "audio_in",
+   "video_in"
+  ]
+ },
+ {
+  "id": "gpt-6.2-sol",
+  "name": "GPT-6.2 Sol",
+  "org": "OpenAI",
+  "released": "2026-11-17",
+  "release_source": "https://www.naumanchaudhry.me/blog/ai-model-releases",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Release date from a third-party index of official pages."
+ },
+ {
+  "id": "gpt-6.1-terra",
+  "name": "GPT-6.1 Terra",
+  "org": "OpenAI",
+  "released": "2026-10-26",
+  "release_source": "https://developers.openai.com/api/docs/changelog",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": ""
+ },
+ {
+  "id": "gpt-6-luna",
+  "name": "GPT-6 Luna",
+  "org": "OpenAI",
+  "released": "2026-09-22",
+  "release_source": "https://www.naumanchaudhry.me/blog/ai-model-releases",
+  "license": "Proprietary",
+  "type": "General, small",
+  "notes": "Release date from a third-party index of official pages."
+ },
+ {
+  "id": "gpt-live-1.2",
+  "name": "GPT-Live-1.2",
+  "org": "OpenAI",
+  "released": "2026-12-18",
+  "release_source": "https://developers.openai.com/api/docs/changelog",
+  "license": "Proprietary",
+  "type": "Voice, real-time",
+  "notes": "Billed per minute, so token prices do not apply.",
+  "caps": [
+   "audio_in",
+   "audio_out",
+   "video_in"
+  ]
+ },
+ {
+  "id": "gemini-4-helium",
+  "name": "Gemini Helium",
+  "org": "Google DeepMind",
+  "released": "2026-12-18",
+  "release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "The model ID follows the registry's naming.",
+  "context": 1000000,
+  "price_in": 1.5,
+  "price_out": 7.5,
+  "caps": [
+   "tools",
+   "vision",
+   "reasoning"
+  ],
+  "registry_id": "gemini-helium"
+ },
+ {
+  "id": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "org": "Google DeepMind",
+  "released": "2026-11-18",
+  "release_source": "https://www.naumanchaudhry.me/blog/ai-model-releases",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Release date from a third-party index of official pages."
+ },
+ {
+  "id": "gemini-4-argon",
+  "name": "Gemini 4 Argon",
+  "org": "Google DeepMind",
+  "released": "2026-10-13",
+  "release_source": "https://aistudio.google.com/docs/changelog",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Aimed at complex coding, agentic, maths and science tasks."
+ },
+ {
+  "id": "gemini-live-duplex-1",
+  "name": "Gemini Live Duplex 1",
+  "org": "Google DeepMind",
+  "released": "2026-12-16",
+  "release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "license": "Proprietary",
+  "type": "Voice, full duplex",
+  "notes": "Billed per minute, so token prices do not apply.",
+  "caps": [
+   "audio_in",
+   "audio_out"
+  ]
+ },
+ {
+  "id": "deepseek-flash",
+  "name": "DeepSeek V4.1 Flash (1214)",
+  "org": "DeepSeek",
+  "released": "2026-12-14",
+  "release_source": "https://api-docs.deepseek.com/updates",
+  "license": "See model card",
+  "type": "General, reasoning",
+  "notes": "The API name stays the same when the model behind it changes."
+ },
+ {
+  "id": "deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "org": "DeepSeek",
+  "released": "2026-08-13",
+  "release_source": "https://api-docs.deepseek.com/updates",
+  "license": "See model card",
+  "type": "General, reasoning",
+  "notes": "Peak and off-peak prices differ."
+ },
+ {
+  "id": "qwen4-max",
+  "name": "Qwen4 Max",
+  "org": "Alibaba Qwen",
+  "released": "2026-11-16",
+  "release_source": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": ""
+ },
+ {
+  "id": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "org": "Alibaba Qwen",
+  "released": "2026-12",
+  "release_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "license": "Apache-2.0",
+  "type": "General, open weights",
+  "notes": "35B parameters, 3B active. The card gives the month but not the launch day.",
+  "weights": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "context": 1048576,
+  "caps": [
+   "vision",
+   "video_in",
+   "tools",
+   "reasoning"
+  ]
+ },
+ {
+  "id": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "org": "Mistral",
+  "released": "2026-12-17",
+  "release_source": "https://docs.mistral.ai/resources/changelogs",
+  "license": "See model card",
+  "type": "General",
+  "notes": "Public preview."
+ },
+ {
+  "id": "mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "org": "Mistral",
+  "released": "2026-12-17",
+  "release_source": "https://docs.mistral.ai/resources/changelogs",
+  "license": "See model card",
+  "type": "General, small",
+  "notes": "Public preview."
+ },
+ {
+  "id": "mistral-large-4",
+  "name": "Mistral Large 4",
+  "org": "Mistral",
+  "released": "2026-10-06",
+  "release_source": "https://docs.mistral.ai/resources/changelogs",
+  "license": "See model card",
+  "type": "General, reasoning",
+  "notes": "Public preview."
+ },
+ {
+  "id": "grok-4.7",
+  "name": "Grok 4.7",
+  "org": "xAI",
+  "released": "2026-09-21",
+  "release_source": "https://docs.grok.com/developers/release-notes",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": "Costs double above 200K prompt tokens."
+ },
+ {
+  "id": "muse-wonder-1.0",
+  "name": "Muse Wonder",
+  "org": "Meta",
+  "released": "2026-10-12",
+  "release_source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+  "license": "Proprietary",
+  "type": "General, reasoning",
+  "notes": ""
+ },
+ {
+  "id": "muse-realtime-voice-1.0",
+  "name": "Muse Realtime Voice",
+  "org": "Meta",
+  "released": "2026-12-17",
+  "release_source": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+  "license": "Proprietary",
+  "type": "Voice, real-time",
+  "notes": "Billed per minute, so token prices do not apply.",
+  "caps": [
+   "audio_in",
+   "audio_out"
+  ]
+ }
+]

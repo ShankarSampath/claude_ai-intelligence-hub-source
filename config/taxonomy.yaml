@@ -1,0 +1,47 @@
+# Transparent relevance rules. Each topic adds its weight to a role's score when
+# it matches: full weight in the headline, half in the body. Scores cap at 10.
+topics:
+  - {id: agents, label: AI agents, weights: {agent: 5, eval: 2, voice: 1}, patterns: ['\bagents?\b', '\bagentic\b', 'autonomous (?:coding|research|system)']}
+  - {id: frameworks, label: Agent frameworks, weights: {agent: 5, eval: 1, voice: 0}, patterns: ['langgraph', 'crewai', 'autogen', 'semantic kernel', 'agents? sdk', 'agent framework', '\badk\b', 'pydantic.?ai', 'smolagents', 'strands agents', 'managed agents']}
+  - {id: multi-agent, label: Multi-agent orchestration, weights: {agent: 4, eval: 2, voice: 0}, patterns: ['multi-?agent', 'orchestrat', 'sub-?agents?', 'agent teams?', 'swarm']}
+  - {id: mcp, label: MCP, weights: {agent: 5, eval: 1, voice: 0}, patterns: ['\bmcp\b', 'model context protocol']}
+  - {id: a2a, label: A2A, weights: {agent: 4, eval: 0, voice: 0}, patterns: ['\ba2a\b', 'agent2agent', 'agent-to-agent']}
+  - {id: tool-calling, label: Tool calling, weights: {agent: 4, eval: 3, voice: 1}, patterns: ['tool[- ](?:calls?|calling|use|using|selection|search)', 'function[- ]calling', 'async tools?', 'custom tools?']}
+  - {id: computer-use, label: Browser and computer use, weights: {agent: 4, eval: 2, voice: 0}, patterns: ['computer[- ]use', 'browser[- ](?:use|agent)', 'gui (?:agent|grounding)', 'osworld', 'webarena']}
+  - {id: coding-agents, label: Coding agents, weights: {agent: 4, eval: 2, voice: 0}, patterns: ['coding agents?', 'claude code', '\bcodex\b', 'swe-?bench', 'terminal-?bench', 'software engineering agent']}
+  - {id: memory, label: Agent memory, weights: {agent: 4, eval: 1, voice: 0}, patterns: ['agent memory', 'long-term memory', 'memory (?:store|system|module|retrieval)', 'context (?:engineering|management|compaction)', 'compaction']}
+  - {id: planning, label: Planning and reasoning, weights: {agent: 3, eval: 2, voice: 0}, patterns: ['\bplanning\b', '\breasoning\b', 'chain[- ]of[- ]thought', 'test-time (?:compute|scaling)']}
+  - {id: observability, label: Observability, weights: {agent: 3, eval: 4, voice: 1}, patterns: ['observability', '\btracing\b', 'opentelemetry', '\btelemetry\b', 'monitoring']}
+  - {id: evaluation, label: Evaluation, weights: {agent: 2, eval: 6, voice: 1}, patterns: ['\bevals?\b', 'evaluat(?:e|es|ing|ion|ions|or|ors)\b', 'assess(?:ment|ing)', 'measuring']}
+  - {id: benchmarks, label: Benchmark design, weights: {agent: 2, eval: 5, voice: 1}, patterns: ['benchmark', '\w+-?bench\b', 'leaderboard', 'contamination']}
+  - {id: trajectory, label: Trajectory evaluation, weights: {agent: 3, eval: 4, voice: 0}, patterns: ['trajector(?:y|ies)', 'multi-turn', 'rollouts?']}
+  - {id: judge, label: LLM-as-a-judge, weights: {agent: 1, eval: 6, voice: 0}, patterns: ['llm[- ]?(?:as[- ]?a[- ]?)?judges?', 'judge (?:model|panel)s?', 'as judges?', 'reward model', 'rubric']}
+  - {id: hallucination, label: Hallucination and faithfulness, weights: {agent: 1, eval: 5, voice: 0}, patterns: ['hallucinat', 'faithful', 'factuality', 'grounded(?:ness)?', 'citation']}
+  - {id: rag, label: RAG and retrieval, weights: {agent: 2, eval: 4, voice: 0}, patterns: ['\brag\b', 'retrieval', 'embeddings?', 'rerank', 'vector (?:db|search|store)']}
+  - {id: safety, label: Safety and red teaming, weights: {agent: 2, eval: 4, voice: 0}, patterns: ['red[- ]team', 'jailbreak', 'prompt injection', 'guardrails?', 'safeguards?', 'alignment', 'sabotage', 'reward hacking']}
+  - {id: voice, label: Voice agents and speech, weights: {agent: 1, eval: 1, voice: 7}, patterns: ['\bvoice\b', '\bspeech\b', 'spoken', '\basr\b', '\btts\b', 'text-to-speech', 'speech-to-text', 'transcri(?:be|ption)', 'audio (?:model|language model)']}
+  - {id: duplex, label: Real-time and full duplex, weights: {agent: 1, eval: 1, voice: 5}, patterns: ['full[- ]duplex', '\bduplex\b', 'turn[- ](?:taking|detection)', 'barge-?in', 'realtime (?:api|voice|agent)', 'speech-to-speech', 'voice activity', 'diariz']}
+  - {id: accent, label: Speech accuracy and fairness, weights: {agent: 0, eval: 2, voice: 4}, patterns: ['word error rate', '\bwer\b', '\baccents?\b', 'dialect']}
+  - {id: models, label: Model releases, weights: {agent: 3, eval: 3, voice: 1}, patterns: ['claude (?:opus|sonnet|haiku|fable|mythos)', '\bgpt-?\d', '\bgemini \d?', 'deepseek-?v?\d', '\bqwen-?\d', '\bllama\b', '\bmuse \w+', '\bgrok \d', 'open[- ]weights?', 'new model', 'model release']}
+  - {id: serving, label: Serving and infrastructure, weights: {agent: 2, eval: 1, voice: 1}, patterns: ['\bvllm\b', 'inference (?:engine|server|speed)', 'throughput', 'latency', 'kv cache', 'prompt cach', 'quantiz']}
+  - {id: api-change, label: API and pricing changes, weights: {agent: 3, eval: 2, voice: 1}, patterns: ['deprecat', 'breaking change', 'retire(?:d|ment)', '\bpricing\b', 'price', '/mtok', 'rate limits?', 'sdk']}
+
+# Company names used by the filter. The first entry that matches wins when a
+# feed is not already tied to one organisation.
+organisations:
+  OpenAI: ['openai', 'chatgpt', '\bgpt-?\d', '\bcodex\b']
+  Anthropic: ['anthropic', '\bclaude\b']
+  Google DeepMind: ['deepmind', '\bgemini\b', '\bgoogle\b', '\bgemma\b']
+  Meta: ['\bmeta\b', '\bllama\b', '\bmuse (?:spark|ember|wonder|realtime|glimmer|image|network)']
+  DeepSeek: ['deepseek']
+  Alibaba Qwen: ['\bqwen', 'alibaba']
+  Mistral: ['mistral', 'voxtral']
+  xAI: ['\bxai\b', '\bgrok\b']
+  Microsoft: ['microsoft', 'azure', 'semantic kernel', 'autogen']
+  NVIDIA: ['nvidia', 'nemotron']
+  Cohere: ['cohere']
+  Amazon: ['amazon', '\baws\b', 'bedrock', 'strands agents']
+  Hugging Face: ['hugging ?face', 'smolagents']
+  Moonshot AI: ['moonshot', '\bkimi\b']
+  Z.ai: ['\bz\.ai\b', '\bglm-?\d']
+  MiniMax: ['minimax']
