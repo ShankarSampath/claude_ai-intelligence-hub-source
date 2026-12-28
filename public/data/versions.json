@@ -5,9 +5,9 @@
   "version": "2.1.358"
  },
  "@letta-ai/letta-code": {
-  "released": "2026-12-28T01:47:24Z",
-  "url": "https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.126",
-  "version": "0.34.126"
+  "released": "2026-12-28T06:36:17Z",
+  "url": "https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.127",
+  "version": "0.34.127"
  },
  "@openai/codex": {
   "released": "2026-12-23T01:52:57Z",
@@ -150,9 +150,9 @@
   "version": "0.128.0"
  },
  "pydantic-ai": {
-  "released": "2026-12-23T00:23:47Z",
-  "url": "https://pypi.org/project/pydantic-ai/2.84.0/",
-  "version": "2.84.0"
+  "released": "2026-12-28T17:33:21Z",
+  "url": "https://pypi.org/project/pydantic-ai/2.85.0/",
+  "version": "2.85.0"
  },
  "ragas": {
   "released": "2026-11-14T03:08:42Z",

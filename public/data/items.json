@@ -2,6 +2,39 @@
  {
   "also": [],
   "analysis_by": "rules",
+  "class": "General industry news",
+  "class_reason": "Limited overlap with your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-28T17:54:00Z",
+  "headline": "6 ways to stick to your 2027 resolutions with Search",
+  "id": "f5faf6a29b7428",
+  "kind": "company",
+  "org": "Google DeepMind",
+  "published": "2026-12-28T16:00:00Z",
+  "relevance": {
+   "agent": {
+    "score": 0,
+    "why": "No AI Agent Engineer topics matched."
+   },
+   "eval": {
+    "score": 0,
+    "why": "No AI Evaluation Engineer topics matched."
+   },
+   "voice": {
+    "score": 0,
+    "why": "No Voice AI Engineer topics matched."
+   }
+  },
+  "source": "Google Blog: AI",
+  "source_id": "google-ai-blog",
+  "tier": "official",
+  "topics": [],
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "what": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+ },
+ {
+  "also": [],
+  "analysis_by": "rules",
   "class": "Important update",
   "class_reason": "Strong match with your focus areas, but reported second hand.",
   "confidence": "reported",
@@ -5862,10 +5895,6 @@
  {
   "also": [
    {
-    "name": "Latent Space",
-    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
-   },
-   {
     "name": "Claude Platform release notes",
     "url": "https://platform.claude.com/docs/en/release-notes/overview"
    }
@@ -10206,10 +10235,6 @@
    {
     "name": "OpenAI API changelog",
     "url": "https://developers.openai.com/api/docs/changelog"
-   },
-   {
-    "name": "Latent Space",
-    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
    }
   ],
   "analysis_by": "editorial",

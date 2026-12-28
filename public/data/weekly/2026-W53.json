@@ -1,0 +1,31 @@
+{
+ "complete": false,
+ "counts": {
+  "company": 1
+ },
+ "end": "2027-01-03",
+ "generated_at": "2026-12-28T17:54:08Z",
+ "highlights": {
+  "agents": [],
+  "companies": [
+   {
+    "class": "General industry news",
+    "headline": "6 ways to stick to your 2027 resolutions with Search",
+    "id": "f5faf6a29b7428",
+    "org": "Google DeepMind",
+    "published": "2026-12-28T16:00:00Z",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "what": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+   }
+  ],
+  "evaluation": [],
+  "models": [],
+  "papers": [],
+  "voice": []
+ },
+ "id": "2026-W53",
+ "previous_total": 138,
+ "start": "2026-12-28",
+ "topics": [],
+ "total": 1
+}
