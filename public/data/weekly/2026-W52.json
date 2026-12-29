@@ -5,12 +5,12 @@
   "company": 11,
   "eval": 8,
   "model": 2,
-  "paper": 86,
+  "paper": 106,
   "release": 13,
   "voice": 3
  },
  "end": "2026-12-27",
- "generated_at": "2026-12-29T02:29:34Z",
+ "generated_at": "2026-12-29T08:52:04Z",
  "highlights": {
   "agents": [
    {
@@ -212,15 +212,6 @@
    },
    {
     "class": "Interesting research",
-    "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-    "id": "0e30b86dbea2b9",
-    "org": "arXiv",
-    "published": "2026-12-24T00:00:00Z",
-    "url": "https://arxiv.org/abs/2612.41291",
-    "what": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist."
-   },
-   {
-    "class": "Interesting research",
     "headline": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
     "id": "afabfaf4d91998",
     "org": "arXiv",
@@ -236,6 +227,15 @@
     "published": "2026-12-24T13:37:02Z",
     "url": "https://arxiv.org/abs/2612.40974",
     "what": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for because Bengali marks deference obligatorily. We evaluate sixteen models and four prompt-based mitigation techniques."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "id": "4a07b4f1e9c762",
+    "org": "arXiv",
+    "published": "2026-12-25T00:00:00Z",
+    "url": "https://arxiv.org/abs/2612.41976",
+    "what": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks."
    }
   ],
   "voice": [
@@ -269,50 +269,56 @@
   ]
  },
  "id": "2026-W52",
- "previous_total": 92,
+ "previous_total": 93,
  "start": "2026-12-21",
  "topics": [
   {
-   "count": 84,
+   "count": 96,
    "id": "agents",
    "label": "AI agents",
    "previous": 36
   },
   {
-   "count": 46,
+   "count": 54,
    "id": "evaluation",
    "label": "Evaluation",
    "previous": 11
   },
   {
-   "count": 36,
+   "count": 44,
    "id": "benchmarks",
    "label": "Benchmark design",
-   "previous": 3
+   "previous": 4
   },
   {
-   "count": 20,
+   "count": 24,
+   "id": "planning",
+   "label": "Planning and reasoning",
+   "previous": 4
+  },
+  {
+   "count": 22,
    "id": "models",
    "label": "Model releases",
    "previous": 15
   },
   {
    "count": 19,
-   "id": "planning",
-   "label": "Planning and reasoning",
-   "previous": 4
+   "id": "coding-agents",
+   "label": "Coding agents",
+   "previous": 14
   },
   {
-   "count": 15,
+   "count": 19,
    "id": "safety",
    "label": "Safety and red teaming",
    "previous": 6
   },
   {
-   "count": 15,
-   "id": "coding-agents",
-   "label": "Coding agents",
-   "previous": 14
+   "count": 16,
+   "id": "voice",
+   "label": "Voice agents and speech",
+   "previous": 6
   },
   {
    "count": 15,
@@ -321,17 +327,11 @@
    "previous": 1
   },
   {
-   "count": 13,
-   "id": "voice",
-   "label": "Voice agents and speech",
-   "previous": 6
-  },
-  {
-   "count": 10,
+   "count": 12,
    "id": "tool-calling",
    "label": "Tool calling",
    "previous": 4
   }
  ],
- "total": 138
+ "total": 158
 }

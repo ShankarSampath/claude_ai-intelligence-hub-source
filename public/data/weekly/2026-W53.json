@@ -1,13 +1,71 @@
 {
  "complete": false,
  "counts": {
-  "company": 1
+  "agent": 3,
+  "company": 2,
+  "paper": 30,
+  "release": 2
  },
  "end": "2027-01-03",
- "generated_at": "2026-12-29T02:29:34Z",
+ "generated_at": "2026-12-29T08:52:04Z",
  "highlights": {
-  "agents": [],
+  "agents": [
+   {
+    "class": "Major release",
+    "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "id": "5e92d153291233",
+    "org": "Amazon",
+    "published": "2026-12-28T17:08:11Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "what": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session."
+   },
+   {
+    "class": "Important update",
+    "headline": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "id": "0d71e95ac188e1",
+    "org": "Amazon",
+    "published": "2026-12-28T18:05:17Z",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "what": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity."
+   },
+   {
+    "class": "Major release",
+    "headline": "pydantic-ai v2.85.0 released",
+    "id": "2ab83cf628909b",
+    "org": "Pydantic",
+    "published": "2026-12-28T17:07:56Z",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+    "what": "What's Changed 🚀 Features [voice-authority] Add a private excerpt hook to render_relabeled_history_as_data for term-aware cuts by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19388 Add DurableTraits.deferred_replay_patches, asked as the run starts for a capability loaded on demand, including one in a deferred group by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19534 Add RunContext.run_error, so on_deactivate can tell how the run ended by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19545 Keep DynamicWorkflow and RepoContext run-scoped parts across a compaction with lifetime='run' by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19720 Let a…"
+   },
+   {
+    "class": "General industry news",
+    "headline": "What Is MCP? How It Works, What It Costs and Where It Fails",
+    "id": "6157da31756bcf",
+    "org": "MarkTechPost",
+    "published": "2026-12-28T16:51:35Z",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+    "what": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost."
+   },
+   {
+    "class": "General industry news",
+    "headline": "phoenix arize-phoenix-v23.4.0 released",
+    "id": "aa6c67d99baf9f",
+    "org": "Arize AI",
+    "published": "2026-12-28T18:37:46Z",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
+    "what": "[23.4.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.3.0...arize-phoenix-v23.4.0) (2026-12-28) Features cli: show supported fields and formats in px profile edit ([19071](https://github.com/Arize-ai/phoenix/issues/19071)) ([b366d79](https://github.com/Arize-ai/phoenix/commit/b366d79ae32405059ef16f72e98f88f784fe27cb)) Bug Fixes cost: update built-in model token prices ([19140](https://github.com/Arize-ai/phoenix/issues/19140)) ([281badc](https://github.com/Arize-ai/phoenix/commit/281badc1ebfa189cfb717fa55d64e00dc230a350)) cost: update built-in model token prices ([19197](https://github.com/Arize-ai/phoenix/issues/19197))…"
+   }
+  ],
   "companies": [
+   {
+    "class": "General industry news",
+    "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+    "id": "e756f8266735ab",
+    "org": "Google DeepMind",
+    "published": "2026-12-29T03:48:13Z",
+    "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+    "what": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost."
+   },
    {
     "class": "General industry news",
     "headline": "6 ways to stick to your 2027 resolutions with Search",
@@ -20,12 +78,146 @@
   ],
   "evaluation": [],
   "models": [],
-  "papers": [],
+  "papers": [
+   {
+    "class": "Interesting research",
+    "headline": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "id": "449486adc93a48",
+    "org": "arXiv",
+    "published": "2026-12-28T02:59:08Z",
+    "url": "https://arxiv.org/abs/2612.44151",
+    "what": "Long-horizon agents accumulate massive state-action trajectories, yet flat retrieval severs state structure and transition causality while coding agents incur high latency. Meanwhile, rewriting logs into prose via a compact controller introduces structural omission and false premise refutation. We therefore propose SPECTRA, a long-horizon agentic memory framework that reformulates memory retrieval from lossy prose summarization into structured pointer evidence compilation."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+    "id": "e8b64cd8c5046d",
+    "org": "arXiv",
+    "published": "2026-12-28T06:38:34Z",
+    "url": "https://arxiv.org/abs/2612.44333",
+    "what": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "Towards Measuring Secure Agent Deployment In The Indian Institutional Context",
+    "id": "20981c7a97983b",
+    "org": "arXiv",
+    "published": "2026-12-28T06:59:26Z",
+    "url": "https://arxiv.org/abs/2612.44360",
+    "what": "Agentic benchmarks are based on multi-turn QA framework for assessing model capabilities under agentic workload. Current benchmarks are primarily designed with tool-call-user interaction as the primary modality while neglecting subtle contextual, task-specific requirements, and linguistic differences for workflows. These limitations translate to an underestimation of the downside risk of large- scale deployment of agentic systems in digital public infrastructure. We present three proof-of-concept Inspect environments covering a range of specific Indian institutional use cases (Govt."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "RespExBench: From User Behavior to Response Experience Evaluation",
+    "id": "fddb210674b42c",
+    "org": "arXiv",
+    "published": "2026-12-28T08:53:46Z",
+    "url": "https://arxiv.org/abs/2612.44511",
+    "what": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective response."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents",
+    "id": "ebae6cfe253c24",
+    "org": "arXiv",
+    "published": "2026-12-28T11:52:10Z",
+    "url": "https://arxiv.org/abs/2612.44715",
+    "what": "Can a multimodal agent read a handwritten word when neither the pen tip nor the writing is visible? To answer this question, we introduce PEN-EVAL, a benchmark in which agents infer English words from videos showing only the upper part of a pen and part of the writer's hand. The benchmark comprises 100 recordings of words ranging from 2 to 15 letters and spanning three capitalization patterns. Of the five models we evaluated as agents, only GPT-6.3 Astra recovered any complete words. In a paired evaluation with the clips in shuffled order, it reproduced both spelling and capitalization for 84\\% of words in the audio condition and 93\\% in the silent condition."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+    "id": "9d88d3da6349ce",
+    "org": "arXiv",
+    "published": "2026-12-28T13:54:41Z",
+    "url": "https://arxiv.org/abs/2612.44868",
+    "what": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly reproducible. To address this limitation, we screen seven open-weight LLMs as candidate judges and find that Qwen3.5-35B-A3B is significantly closer to the existing protocol than every other candidate on the per-response verdict."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "LiveTrainBench: Evaluating AI Agents as Online Training Supervisors",
+    "id": "df1e16d473957f",
+    "org": "arXiv",
+    "published": "2026-12-28T15:21:34Z",
+    "url": "https://arxiv.org/abs/2612.44999",
+    "what": "Deep neural network training often encounters mid-run instabilities and regime shifts, including language-model curvature spikes, noisy-label memorization, long-tail classifier skew, continual plasticity loss, and stiff PDE plateaus, that fixed pre-run recipes struggle to handle. We introduce LiveTrainBench (LIVETRAIN), an OSsandboxed benchmark that evaluates closed- and open-weight agents as online training supervisors under a fixed single-run compute budget across eight diverse workloads and six dimensions of control."
+   },
+   {
+    "class": "Interesting research",
+    "headline": "RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs",
+    "id": "aa6eb39525c884",
+    "org": "arXiv",
+    "published": "2026-12-28T15:27:20Z",
+    "url": "https://arxiv.org/abs/2612.45009",
+    "what": "How much does a note saved at first success help a frozen language model solve the problem again or handle a variant? RTS-Bench clears history before each trial and randomizes memory interventions at the same solved checkpoint. Task-specific notes improve five-trial repeatability over length-matched shuffled notes on two Qwen models; the pooled Phi-4-mini estimate is inconclusive. On a shared roster, neither Qwen model shows a Holm-adjusted advantage over shuffle for failure-only Reflexion, frozen-bank ExpeL, or A-MEM with within-task updates, and ExpeL lowers Qwen4 end-to-end retention relative to stateless search."
+   }
+  ],
   "voice": []
  },
  "id": "2026-W53",
- "previous_total": 138,
+ "previous_total": 158,
  "start": "2026-12-28",
- "topics": [],
- "total": 1
+ "topics": [
+  {
+   "count": 21,
+   "id": "agents",
+   "label": "AI agents",
+   "previous": 96
+  },
+  {
+   "count": 19,
+   "id": "evaluation",
+   "label": "Evaluation",
+   "previous": 54
+  },
+  {
+   "count": 18,
+   "id": "benchmarks",
+   "label": "Benchmark design",
+   "previous": 44
+  },
+  {
+   "count": 10,
+   "id": "models",
+   "label": "Model releases",
+   "previous": 22
+  },
+  {
+   "count": 6,
+   "id": "coding-agents",
+   "label": "Coding agents",
+   "previous": 19
+  },
+  {
+   "count": 6,
+   "id": "planning",
+   "label": "Planning and reasoning",
+   "previous": 24
+  },
+  {
+   "count": 4,
+   "id": "frameworks",
+   "label": "Agent frameworks",
+   "previous": 3
+  },
+  {
+   "count": 4,
+   "id": "memory",
+   "label": "Agent memory",
+   "previous": 11
+  },
+  {
+   "count": 4,
+   "id": "trajectory",
+   "label": "Trajectory evaluation",
+   "previous": 15
+  },
+  {
+   "count": 3,
+   "id": "safety",
+   "label": "Safety and red teaming",
+   "previous": 19
+  }
+ ],
+ "total": 37
 }
