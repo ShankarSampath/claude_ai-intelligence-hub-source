@@ -2,12 +2,12 @@
  "complete": false,
  "counts": {
   "agent": 3,
-  "company": 2,
+  "company": 4,
   "paper": 30,
   "release": 2
  },
  "end": "2027-01-03",
- "generated_at": "2026-12-29T12:40:46Z",
+ "generated_at": "2026-12-29T20:48:57Z",
  "highlights": {
   "agents": [
    {
@@ -68,12 +68,30 @@
    },
    {
     "class": "General industry news",
+    "headline": "The latest AI news we announced in December 2026",
+    "id": "9a549b33cdab3f",
+    "org": "Google DeepMind",
+    "published": "2026-12-29T15:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "what": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+   },
+   {
+    "class": "General industry news",
     "headline": "6 ways to stick to your 2027 resolutions with Search",
     "id": "f5faf6a29b7428",
     "org": "Google DeepMind",
     "published": "2026-12-28T16:00:00Z",
     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "what": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+   },
+   {
+    "class": "General industry news",
+    "headline": "60 of our biggest announcements in 2026",
+    "id": "e920c3f5126357",
+    "org": "Google DeepMind",
+    "published": "2026-12-29T15:00:00Z",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "what": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
    }
   ],
   "evaluation": [],
@@ -177,7 +195,7 @@
    "previous": 44
   },
   {
-   "count": 10,
+   "count": 11,
    "id": "models",
    "label": "Model releases",
    "previous": 22
@@ -219,5 +237,5 @@
    "previous": 19
   }
  ],
- "total": 37
+ "total": 39
 }
