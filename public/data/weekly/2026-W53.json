@@ -1,13 +1,14 @@
 {
  "complete": false,
  "counts": {
-  "agent": 3,
+  "agent": 6,
   "company": 4,
-  "paper": 30,
-  "release": 2
+  "paper": 83,
+  "release": 5,
+  "voice": 1
  },
  "end": "2027-01-03",
- "generated_at": "2026-12-30T02:44:53Z",
+ "generated_at": "2026-12-30T08:41:41Z",
  "highlights": {
   "agents": [
    {
@@ -38,6 +39,15 @@
     "what": "What's Changed 🚀 Features [voice-authority] Add a private excerpt hook to render_relabeled_history_as_data for term-aware cuts by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19388 Add DurableTraits.deferred_replay_patches, asked as the run starts for a capability loaded on demand, including one in a deferred group by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19534 Add RunContext.run_error, so on_deactivate can tell how the run ended by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19545 Keep DynamicWorkflow and RepoContext run-scoped parts across a compaction with lifetime='run' by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19720 Let a…"
    },
    {
+    "class": "Major release",
+    "headline": "phoenix arize-phoenix-evals-v5.2.0 released",
+    "id": "bd8cc76c94ba7f",
+    "org": "Arize AI",
+    "published": "2026-12-29T18:55:45Z",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
+    "what": "[5.2.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-evals-v5.1.2...arize-phoenix-evals-v5.2.0) (2026-12-29) Features evals: add score_names to evaluators ([19120](https://github.com/Arize-ai/phoenix/issues/19120)) ([8d8c09a](https://github.com/Arize-ai/phoenix/commit/8d8c09a6754b4a30fa9fa0c8edc3ed5253ad9436)) Bug Fixes evals: detect f-string templates with format specs and indexing ([18946](https://github.com/Arize-ai/phoenix/issues/18946)) ([a0c0d11](https://github.com/Arize-ai/phoenix/commit/a0c0d11e8b823e2c7262d28a1693e20fb7090936)) evals: render template variables the way evaluators expect ([18945](https://github.com/Arize-ai/phoenix/issues/18945))…"
+   },
+   {
     "class": "General industry news",
     "headline": "What Is MCP? How It Works, What It Costs and Where It Fails",
     "id": "6157da31756bcf",
@@ -45,15 +55,6 @@
     "published": "2026-12-28T16:51:35Z",
     "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
     "what": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost."
-   },
-   {
-    "class": "General industry news",
-    "headline": "phoenix arize-phoenix-v23.4.0 released",
-    "id": "aa6c67d99baf9f",
-    "org": "Arize AI",
-    "published": "2026-12-28T18:37:46Z",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
-    "what": "[23.4.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.3.0...arize-phoenix-v23.4.0) (2026-12-28) Features cli: show supported fields and formats in px profile edit ([19071](https://github.com/Arize-ai/phoenix/issues/19071)) ([b366d79](https://github.com/Arize-ai/phoenix/commit/b366d79ae32405059ef16f72e98f88f784fe27cb)) Bug Fixes cost: update built-in model token prices ([19140](https://github.com/Arize-ai/phoenix/issues/19140)) ([281badc](https://github.com/Arize-ai/phoenix/commit/281badc1ebfa189cfb717fa55d64e00dc230a350)) cost: update built-in model token prices ([19197](https://github.com/Arize-ai/phoenix/issues/19197))…"
    }
   ],
   "companies": [
@@ -170,72 +171,82 @@
     "what": "How much does a note saved at first success help a frozen language model solve the problem again or handle a variant? RTS-Bench clears history before each trial and randomizes memory interventions at the same solved checkpoint. Task-specific notes improve five-trial repeatability over length-matched shuffled notes on two Qwen models; the pooled Phi-4-mini estimate is inconclusive. On a shared roster, neither Qwen model shows a Holm-adjusted advantage over shuffle for failure-only Reflexion, frozen-bank ExpeL, or A-MEM with within-task updates, and ExpeL lowers Qwen4 end-to-end retention relative to stateless search."
    }
   ],
-  "voice": []
+  "voice": [
+   {
+    "class": "General industry news",
+    "headline": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+    "id": "b1bc8ef704b773",
+    "org": "MarkTechPost",
+    "published": "2026-12-29T22:26:25Z",
+    "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+    "what": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost."
+   }
+  ]
  },
  "id": "2026-W53",
- "previous_total": 158,
+ "previous_total": 168,
  "start": "2026-12-28",
  "topics": [
   {
-   "count": 21,
+   "count": 65,
    "id": "agents",
    "label": "AI agents",
-   "previous": 96
+   "previous": 102
   },
   {
-   "count": 19,
+   "count": 46,
    "id": "evaluation",
    "label": "Evaluation",
-   "previous": 54
+   "previous": 55
   },
   {
-   "count": 18,
+   "count": 43,
    "id": "benchmarks",
    "label": "Benchmark design",
-   "previous": 44
+   "previous": 45
   },
   {
-   "count": 11,
-   "id": "models",
-   "label": "Model releases",
-   "previous": 22
-  },
-  {
-   "count": 6,
+   "count": 17,
    "id": "coding-agents",
    "label": "Coding agents",
    "previous": 19
   },
   {
-   "count": 6,
-   "id": "planning",
-   "label": "Planning and reasoning",
-   "previous": 24
+   "count": 16,
+   "id": "models",
+   "label": "Model releases",
+   "previous": 23
   },
   {
-   "count": 4,
-   "id": "frameworks",
-   "label": "Agent frameworks",
-   "previous": 3
-  },
-  {
-   "count": 4,
-   "id": "memory",
-   "label": "Agent memory",
-   "previous": 11
-  },
-  {
-   "count": 4,
+   "count": 14,
    "id": "trajectory",
    "label": "Trajectory evaluation",
-   "previous": 15
+   "previous": 18
   },
   {
-   "count": 3,
-   "id": "safety",
-   "label": "Safety and red teaming",
-   "previous": 19
+   "count": 14,
+   "id": "planning",
+   "label": "Planning and reasoning",
+   "previous": 26
+  },
+  {
+   "count": 11,
+   "id": "voice",
+   "label": "Voice agents and speech",
+   "previous": 16
+  },
+  {
+   "count": 10,
+   "id": "multi-agent",
+   "label": "Multi-agent orchestration",
+   "previous": 10
+  },
+  {
+   "count": 9,
+   "id": "rag",
+   "label": "RAG and retrieval",
+   "previous": 11
   }
  ],
- "total": 39
+ "total": 99
 }

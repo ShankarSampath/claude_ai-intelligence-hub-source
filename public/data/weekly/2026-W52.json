@@ -5,12 +5,12 @@
   "company": 11,
   "eval": 8,
   "model": 2,
-  "paper": 106,
+  "paper": 116,
   "release": 13,
   "voice": 3
  },
  "end": "2026-12-27",
- "generated_at": "2026-12-30T02:44:53Z",
+ "generated_at": "2026-12-30T08:41:41Z",
  "highlights": {
   "agents": [
    {
@@ -269,38 +269,44 @@
   ]
  },
  "id": "2026-W52",
- "previous_total": 93,
+ "previous_total": 95,
  "start": "2026-12-21",
  "topics": [
   {
-   "count": 96,
+   "count": 102,
    "id": "agents",
    "label": "AI agents",
-   "previous": 36
+   "previous": 37
   },
   {
-   "count": 54,
+   "count": 55,
    "id": "evaluation",
    "label": "Evaluation",
    "previous": 11
   },
   {
-   "count": 44,
+   "count": 45,
    "id": "benchmarks",
    "label": "Benchmark design",
    "previous": 4
   },
   {
-   "count": 24,
+   "count": 26,
    "id": "planning",
    "label": "Planning and reasoning",
    "previous": 4
   },
   {
-   "count": 22,
+   "count": 23,
    "id": "models",
    "label": "Model releases",
    "previous": 15
+  },
+  {
+   "count": 20,
+   "id": "safety",
+   "label": "Safety and red teaming",
+   "previous": 6
   },
   {
    "count": 19,
@@ -309,29 +315,23 @@
    "previous": 14
   },
   {
-   "count": 19,
-   "id": "safety",
-   "label": "Safety and red teaming",
-   "previous": 6
-  },
-  {
-   "count": 16,
-   "id": "voice",
-   "label": "Voice agents and speech",
-   "previous": 6
-  },
-  {
-   "count": 15,
+   "count": 18,
    "id": "trajectory",
    "label": "Trajectory evaluation",
    "previous": 1
   },
   {
+   "count": 16,
+   "id": "voice",
+   "label": "Voice agents and speech",
+   "previous": 7
+  },
+  {
    "count": 12,
-   "id": "tool-calling",
-   "label": "Tool calling",
-   "previous": 4
+   "id": "hallucination",
+   "label": "Hallucination and faithfulness",
+   "previous": 0
   }
  ],
- "total": 158
+ "total": 168
 }
