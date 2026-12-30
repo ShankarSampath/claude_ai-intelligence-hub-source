@@ -5,9 +5,9 @@
   "version": "2.1.358"
  },
  "@letta-ai/letta-code": {
-  "released": "2026-12-29T11:20:47Z",
-  "url": "https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.129",
-  "version": "0.34.129"
+  "released": "2026-12-29T23:59:05Z",
+  "url": "https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.130",
+  "version": "0.34.130"
  },
  "@openai/codex": {
   "released": "2026-12-23T01:52:57Z",
@@ -75,9 +75,9 @@
   "version": "2.17.1"
  },
  "inspect-ai": {
-  "released": "2026-12-16T15:46:19Z",
-  "url": "https://pypi.org/project/inspect-ai/0.3.298/",
-  "version": "0.3.298"
+  "released": "2026-12-29T21:38:29Z",
+  "url": "https://pypi.org/project/inspect-ai/0.3.299/",
+  "version": "0.3.299"
  },
  "jiwer": {
   "released": "2025-06-19T16:05:21Z",
