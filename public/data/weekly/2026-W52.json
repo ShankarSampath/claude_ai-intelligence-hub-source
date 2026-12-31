@@ -5,12 +5,12 @@
   "company": 11,
   "eval": 8,
   "model": 2,
-  "paper": 116,
+  "paper": 120,
   "release": 13,
   "voice": 3
  },
  "end": "2026-12-27",
- "generated_at": "2026-12-31T02:49:05Z",
+ "generated_at": "2026-12-31T08:38:07Z",
  "highlights": {
   "agents": [
    {
@@ -269,23 +269,23 @@
   ]
  },
  "id": "2026-W52",
- "previous_total": 95,
+ "previous_total": 96,
  "start": "2026-12-21",
  "topics": [
   {
-   "count": 102,
+   "count": 104,
    "id": "agents",
    "label": "AI agents",
    "previous": 37
   },
   {
-   "count": 55,
+   "count": 56,
    "id": "evaluation",
    "label": "Evaluation",
    "previous": 11
   },
   {
-   "count": 45,
+   "count": 48,
    "id": "benchmarks",
    "label": "Benchmark design",
    "previous": 4
@@ -304,15 +304,15 @@
   },
   {
    "count": 20,
-   "id": "safety",
-   "label": "Safety and red teaming",
-   "previous": 6
-  },
-  {
-   "count": 19,
    "id": "coding-agents",
    "label": "Coding agents",
    "previous": 14
+  },
+  {
+   "count": 20,
+   "id": "safety",
+   "label": "Safety and red teaming",
+   "previous": 7
   },
   {
    "count": 18,
@@ -327,11 +327,11 @@
    "previous": 7
   },
   {
-   "count": 12,
+   "count": 13,
    "id": "hallucination",
    "label": "Hallucination and faithfulness",
-   "previous": 0
+   "previous": 1
   }
  ],
- "total": 168
+ "total": 172
 }

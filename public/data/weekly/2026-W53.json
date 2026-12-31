@@ -1,14 +1,15 @@
 {
  "complete": false,
  "counts": {
-  "agent": 6,
+  "agent": 11,
   "company": 4,
-  "paper": 83,
-  "release": 5,
-  "voice": 1
+  "model": 1,
+  "paper": 138,
+  "release": 8,
+  "voice": 2
  },
  "end": "2027-01-03",
- "generated_at": "2026-12-31T02:49:05Z",
+ "generated_at": "2026-12-31T08:38:07Z",
  "highlights": {
   "agents": [
    {
@@ -30,6 +31,24 @@
     "what": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity."
    },
    {
+    "class": "Important update",
+    "headline": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+    "id": "98a336085a968c",
+    "org": "Google DeepMind",
+    "published": "2026-12-30T18:15:29Z",
+    "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+    "what": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost."
+   },
+   {
+    "class": "Major release",
+    "headline": "phoenix @arizeai/phoenix-evals@2.10.0 released",
+    "id": "1a6f47882f5f37",
+    "org": "Arize AI",
+    "published": "2026-12-30T23:22:29Z",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai/phoenix-evals%402.10.0",
+    "what": "Minor Changes - 9d85306: Report decision-model classifications with the DECISION evaluation kind. A ClassificationEvaluator backed by a decision model (isDecisionModel) previously inherited kind: \"LLM\", so its annotations logged to Phoenix as annotatorKind: \"LLM\", indistinguishable from an LLM judge. The kind is now derived from the judge type at construction — \"DECISION\" for a decision model, \"LLM\" otherwise — and EvaluationKind gains the \"DECISION\" member. This requires a Phoenix server that supports the DECISION annotator kind. Patch Changes - 6e7e90d: Accept the ai 7 and @ai-sdk/otel 1 releases in a range instead of pinning one release each."
+   },
+   {
     "class": "Major release",
     "headline": "pydantic-ai v2.85.0 released",
     "id": "2ab83cf628909b",
@@ -37,24 +56,6 @@
     "published": "2026-12-28T17:07:56Z",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
     "what": "What's Changed 🚀 Features [voice-authority] Add a private excerpt hook to render_relabeled_history_as_data for term-aware cuts by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19388 Add DurableTraits.deferred_replay_patches, asked as the run starts for a capability loaded on demand, including one in a deferred group by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19534 Add RunContext.run_error, so on_deactivate can tell how the run ended by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19545 Keep DynamicWorkflow and RepoContext run-scoped parts across a compaction with lifetime='run' by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19720 Let a…"
-   },
-   {
-    "class": "Major release",
-    "headline": "phoenix arize-phoenix-evals-v5.2.0 released",
-    "id": "bd8cc76c94ba7f",
-    "org": "Arize AI",
-    "published": "2026-12-29T18:55:45Z",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
-    "what": "[5.2.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-evals-v5.1.2...arize-phoenix-evals-v5.2.0) (2026-12-29) Features evals: add score_names to evaluators ([19120](https://github.com/Arize-ai/phoenix/issues/19120)) ([8d8c09a](https://github.com/Arize-ai/phoenix/commit/8d8c09a6754b4a30fa9fa0c8edc3ed5253ad9436)) Bug Fixes evals: detect f-string templates with format specs and indexing ([18946](https://github.com/Arize-ai/phoenix/issues/18946)) ([a0c0d11](https://github.com/Arize-ai/phoenix/commit/a0c0d11e8b823e2c7262d28a1693e20fb7090936)) evals: render template variables the way evaluators expect ([18945](https://github.com/Arize-ai/phoenix/issues/18945))…"
-   },
-   {
-    "class": "General industry news",
-    "headline": "What Is MCP? How It Works, What It Costs and Where It Fails",
-    "id": "6157da31756bcf",
-    "org": "MarkTechPost",
-    "published": "2026-12-28T16:51:35Z",
-    "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-    "what": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost."
    }
   ],
   "companies": [
@@ -96,7 +97,17 @@
    }
   ],
   "evaluation": [],
-  "models": [],
+  "models": [
+   {
+    "class": "Important update",
+    "headline": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+    "id": "b621589c2f84b9",
+    "org": "Alibaba Qwen",
+    "published": "2026-12-31T08:32:43Z",
+    "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+    "what": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost."
+   }
+  ],
   "papers": [
    {
     "class": "Interesting research",
@@ -180,73 +191,82 @@
     "published": "2026-12-29T22:26:25Z",
     "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
     "what": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost."
+   },
+   {
+    "class": "General industry news",
+    "headline": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+    "id": "c27b678ff4cda7",
+    "org": "Alibaba Qwen",
+    "published": "2026-12-31T06:33:49Z",
+    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+    "what": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
    }
   ]
  },
  "id": "2026-W53",
- "previous_total": 168,
+ "previous_total": 172,
  "start": "2026-12-28",
  "topics": [
   {
-   "count": 65,
+   "count": 108,
    "id": "agents",
    "label": "AI agents",
-   "previous": 102
+   "previous": 104
   },
   {
-   "count": 46,
+   "count": 64,
    "id": "evaluation",
    "label": "Evaluation",
-   "previous": 55
+   "previous": 56
   },
   {
-   "count": 43,
+   "count": 60,
    "id": "benchmarks",
    "label": "Benchmark design",
-   "previous": 45
+   "previous": 48
   },
   {
-   "count": 17,
-   "id": "coding-agents",
-   "label": "Coding agents",
-   "previous": 19
-  },
-  {
-   "count": 16,
-   "id": "models",
-   "label": "Model releases",
-   "previous": 23
-  },
-  {
-   "count": 14,
-   "id": "trajectory",
-   "label": "Trajectory evaluation",
-   "previous": 18
-  },
-  {
-   "count": 14,
+   "count": 31,
    "id": "planning",
    "label": "Planning and reasoning",
    "previous": 26
   },
   {
-   "count": 11,
+   "count": 25,
+   "id": "models",
+   "label": "Model releases",
+   "previous": 23
+  },
+  {
+   "count": 25,
+   "id": "trajectory",
+   "label": "Trajectory evaluation",
+   "previous": 18
+  },
+  {
+   "count": 20,
+   "id": "coding-agents",
+   "label": "Coding agents",
+   "previous": 20
+  },
+  {
+   "count": 19,
+   "id": "tool-calling",
+   "label": "Tool calling",
+   "previous": 12
+  },
+  {
+   "count": 17,
+   "id": "hallucination",
+   "label": "Hallucination and faithfulness",
+   "previous": 13
+  },
+  {
+   "count": 16,
    "id": "voice",
    "label": "Voice agents and speech",
    "previous": 16
-  },
-  {
-   "count": 10,
-   "id": "multi-agent",
-   "label": "Multi-agent orchestration",
-   "previous": 10
-  },
-  {
-   "count": 9,
-   "id": "rag",
-   "label": "RAG and retrieval",
-   "previous": 11
   }
  ],
- "total": 99
+ "total": 164
 }
