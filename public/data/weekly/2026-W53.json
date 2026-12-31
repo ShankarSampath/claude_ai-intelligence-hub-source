@@ -1,7 +1,7 @@
 {
  "complete": false,
  "counts": {
-  "agent": 11,
+  "agent": 12,
   "company": 4,
   "model": 1,
   "paper": 138,
@@ -9,7 +9,7 @@
   "voice": 2
  },
  "end": "2027-01-03",
- "generated_at": "2026-12-31T12:25:19Z",
+ "generated_at": "2026-12-31T20:34:53Z",
  "highlights": {
   "agents": [
    {
@@ -208,7 +208,7 @@
  "start": "2026-12-28",
  "topics": [
   {
-   "count": 108,
+   "count": 109,
    "id": "agents",
    "label": "AI agents",
    "previous": 104
@@ -268,5 +268,5 @@
    "previous": 16
   }
  ],
- "total": 164
+ "total": 165
 }

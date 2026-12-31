@@ -2126,6 +2126,41 @@
   "what": "We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisions in a scheduler that an LLM writes. In ScheduleBench, a model writes a scheduler and its schedulability test from a written specification. ScheduleBench then generates task sets on which common tests fail, decides each with an exact oracle that does not depend on the specification, scores only the decisions the specification determines, and runs every program in the same containerized environment."
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Important update",
+  "class_reason": "Official update in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-31T20:34:45Z",
+  "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "id": "f346c9de2763d9",
+  "kind": "agent",
+  "org": "Hugging Face",
+  "published": "2026-12-30T00:00:00Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched AI agents in the headline."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "Hugging Face Blog",
+  "source_id": "huggingface-blog",
+  "tier": "official",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "what": ""
+ },
+ {
   "abstract": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
   "also": [],
   "analysis_by": "rules",
