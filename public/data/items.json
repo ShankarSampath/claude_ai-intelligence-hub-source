@@ -1686,6 +1686,41 @@
   "what": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass."
  },
  {
+  "also": [],
+  "analysis_by": "rules",
+  "class": "Important update",
+  "class_reason": "Official update in one of your focus areas.",
+  "confidence": "confirmed",
+  "first_seen": "2026-12-31T20:34:45Z",
+  "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "id": "f346c9de2763d9",
+  "kind": "agent",
+  "org": "Hugging Face",
+  "published": "2026-12-31T00:00:00Z",
+  "relevance": {
+   "agent": {
+    "score": 5,
+    "why": "Matched AI agents in the headline."
+   },
+   "eval": {
+    "score": 2,
+    "why": "Matched AI agents in the headline."
+   },
+   "voice": {
+    "score": 1,
+    "why": "Matched AI agents in the headline."
+   }
+  },
+  "source": "Hugging Face Blog",
+  "source_id": "huggingface-blog",
+  "tier": "official",
+  "topics": [
+   "agents"
+  ],
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "what": ""
+ },
+ {
   "abstract": "Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.",
   "also": [],
   "analysis_by": "rules",
@@ -4241,41 +4276,6 @@
   "upvotes": 0,
   "url": "https://arxiv.org/abs/2612.49042",
   "what": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%."
- },
- {
-  "also": [],
-  "analysis_by": "rules",
-  "class": "Important update",
-  "class_reason": "Official update in one of your focus areas.",
-  "confidence": "confirmed",
-  "first_seen": "2026-12-31T20:34:45Z",
-  "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-  "id": "f346c9de2763d9",
-  "kind": "agent",
-  "org": "Hugging Face",
-  "published": "2026-12-30T00:00:00Z",
-  "relevance": {
-   "agent": {
-    "score": 5,
-    "why": "Matched AI agents in the headline."
-   },
-   "eval": {
-    "score": 2,
-    "why": "Matched AI agents in the headline."
-   },
-   "voice": {
-    "score": 1,
-    "why": "Matched AI agents in the headline."
-   }
-  },
-  "source": "Hugging Face Blog",
-  "source_id": "huggingface-blog",
-  "tier": "official",
-  "topics": [
-   "agents"
-  ],
-  "url": "https://huggingface.co/blog/agentic-resource-discovery",
-  "what": ""
  },
  {
   "abstract": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
