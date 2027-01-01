@@ -535,22 +535,6 @@
   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
   "retires": null
  },
- "codestral-2508": {
-  "caps": [
-   "structured",
-   "tools"
-  ],
-  "context": 256000,
-  "id": "codestral-2508",
-  "max_output": 128000,
-  "mode": "chat",
-  "org": "Mistral",
-  "price_cached": 0.03,
-  "price_in": 0.3,
-  "price_out": 0.9,
-  "price_source": "https://docs.mistral.ai/models/model-cards/codestral-25-08",
-  "retires": "2026-12-31"
- },
  "command-a-03-2025": {
   "caps": [
    "structured",

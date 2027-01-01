@@ -3055,26 +3055,6 @@
  {
   "caps": [
    "structured",
-   "tools"
-  ],
-  "context": 256000,
-  "first_seen": "2026-12-28",
-  "id": "codestral-2508",
-  "in_registry": true,
-  "max_output": 128000,
-  "mode": "chat",
-  "name": "codestral-2508",
-  "org": "Mistral",
-  "price_cached": 0.03,
-  "price_in": 0.3,
-  "price_out": 0.9,
-  "price_source": "https://docs.mistral.ai/models/model-cards/codestral-25-08",
-  "retires": "2026-12-31",
-  "tracked": false
- },
- {
-  "caps": [
-   "structured",
    "tools",
    "vision"
   ],
