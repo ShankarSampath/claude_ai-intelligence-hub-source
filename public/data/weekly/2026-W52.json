@@ -5,12 +5,12 @@
   "company": 11,
   "eval": 8,
   "model": 2,
-  "paper": 120,
+  "paper": 124,
   "release": 13,
   "voice": 3
  },
  "end": "2026-12-27",
- "generated_at": "2027-01-01T02:47:25Z",
+ "generated_at": "2027-01-01T08:56:28Z",
  "highlights": {
   "agents": [
    {
@@ -269,29 +269,29 @@
   ]
  },
  "id": "2026-W52",
- "previous_total": 96,
+ "previous_total": 97,
  "start": "2026-12-21",
  "topics": [
   {
-   "count": 104,
+   "count": 107,
    "id": "agents",
    "label": "AI agents",
-   "previous": 37
+   "previous": 38
   },
   {
-   "count": 56,
+   "count": 57,
    "id": "evaluation",
    "label": "Evaluation",
    "previous": 11
   },
   {
-   "count": 48,
+   "count": 50,
    "id": "benchmarks",
    "label": "Benchmark design",
    "previous": 4
   },
   {
-   "count": 26,
+   "count": 27,
    "id": "planning",
    "label": "Planning and reasoning",
    "previous": 4
@@ -303,19 +303,19 @@
    "previous": 15
   },
   {
-   "count": 20,
+   "count": 21,
    "id": "coding-agents",
    "label": "Coding agents",
    "previous": 14
   },
   {
-   "count": 20,
+   "count": 21,
    "id": "safety",
    "label": "Safety and red teaming",
    "previous": 7
   },
   {
-   "count": 18,
+   "count": 20,
    "id": "trajectory",
    "label": "Trajectory evaluation",
    "previous": 1
@@ -324,7 +324,7 @@
    "count": 16,
    "id": "voice",
    "label": "Voice agents and speech",
-   "previous": 7
+   "previous": 8
   },
   {
    "count": 13,
@@ -333,5 +333,5 @@
    "previous": 1
   }
  ],
- "total": 172
+ "total": 176
 }
