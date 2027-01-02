@@ -2325,9 +2325,9 @@
   "mode": "chat",
   "name": "gemini-3.7-flash",
   "org": "Google DeepMind",
-  "price_cached": 0.075,
-  "price_in": 0.75,
-  "price_out": 3.75,
+  "price_cached": 0.15,
+  "price_in": 1.5,
+  "price_out": 7.5,
   "price_source": "https://ai.google.dev/gemini-api/docs/deprecations",
   "retires": null,
   "tracked": false
